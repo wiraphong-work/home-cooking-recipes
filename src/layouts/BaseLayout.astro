@@ -18,6 +18,7 @@ const {
 } = Astro.props;
 
 const canonicalURL = new URL(Astro.url.pathname, Astro.site).toString();
+const shareImage = new URL(image, Astro.site).toString();
 ---
 <!doctype html>
 <html lang="th">
@@ -37,14 +38,14 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site).toString();
   <meta property="og:url" content={canonicalURL} />
   <meta property="og:title" content={title} />
   <meta property="og:description" content={description} />
-  <meta property="og:image" content={image} />
+  <meta property="og:image" content={shareImage} />
 
   <!-- Twitter -->
   <meta property="twitter:card" content="summary_large_image" />
   <meta property="twitter:url" content={canonicalURL} />
   <meta property="twitter:title" content={title} />
   <meta property="twitter:description" content={description} />
-  <meta property="twitter:image" content={image} />
+  <meta property="twitter:image" content={shareImage} />
 
   <!-- ฟอนต์ไทย -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />

@@ -36,7 +36,7 @@ const jsonLd = {
   "@type": "Recipe",
   "name": data.title,
   "description": data.description,
-  "image": [data.image],
+  "image": [new URL(data.image, Astro.site).toString()],
   "datePublished": data.publishDate.toISOString(),
   "recipeCategory": data.category,
   "recipeCuisine": "ไทย",
