@@ -1,7 +1,7 @@
 ---
 title: "ข้าวเหนียวมะม่วง น้ำกะทิหอมหวาน มะม่วงน้ำดอกไม้สุก"
 description: "สูตรข้าวเหนียวมะม่วงสีนวล นุ่มเหนียวกำลังดี ราดน้ำกะทิหวานเค็มมัน เคียงมะม่วงน้ำดอกไม้สุกเหลืองทอง"
-image: "https://images.unsplash.com/photo-1626197031507-c17099753214?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/khao-niao-mamuang.webp"
 prepTime: "PT4H"
 cookTime: "PT30M"
 totalTime: "PT4H30M"

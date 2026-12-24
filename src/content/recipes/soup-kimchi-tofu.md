@@ -1,7 +1,7 @@
 ---
 title: "ซุปกิมจิเต้าหู้อ่อนเกาหลี สไตล์ทันบัม สูตร Itaewon Class ตามรอย"
 description: "สูตรซุปกิมจิเต้าหู้อ่อนเกาหลีฉบับซุนดูบุจิเก ร้อนซดอุ่นถึงท้อง รสจัดจ้านครบเครื่อง"
-image: "https://cms.dmpcdn.com/food/2020/07/26/ca498e30-cf21-11ea-8433-c5d4d14f3a3c_original.jpg"
+image: "/home-cooking-recipes/images/covers/soup-kimchi-tofu.webp"
 prepTime: "PT10M"
 cookTime: "PT15M"
 totalTime: "PT25M"

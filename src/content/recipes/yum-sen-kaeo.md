@@ -1,7 +1,7 @@
 ---
 title: "ยำเส้นแก้ว สูตรกุ้งสด ทำง่าย อร่อยได้ ดีต่อสุขภาพ"
 description: "สูตรยำเส้นแก้วใส่กุ้งสด ปูอัด หมูสับ น้ำยำสูตรลับ เปรี้ยวหวานนัว ลดน้ำหนักก็กินได้"
-image: "https://cms.dmpcdn.com/food/2022/11/27/942d2980-6dfb-11ed-9dc7-c3572bb409e1_webp_original.jpg"
+image: "/home-cooking-recipes/images/covers/yum-sen-kaeo.webp"
 prepTime: "PT15M"
 cookTime: "PT10M"
 totalTime: "PT25M"

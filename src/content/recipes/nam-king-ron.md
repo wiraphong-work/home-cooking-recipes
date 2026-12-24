@@ -1,7 +1,7 @@
 ---
 title: "น้ำขิงร้อน สูตรสมุนไพร ใส่น้ำตาลกรวด แก้หวัดท้องอืด"
 description: "สูตรน้ำขิงสมุนไพรอุ่นกาย แก้หวัด ลดท้องอืด ใส่อบเชยพันธุ์ดี รสชุ่มคอกลมกล่อม"
-image: "https://images.unsplash.com/photo-1606471191009-63994c53433b?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/nam-king-ron.webp"
 prepTime: "PT10M"
 cookTime: "PT20M"
 totalTime: "PT30M"

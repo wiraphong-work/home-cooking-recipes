@@ -1,7 +1,7 @@
 ---
 title: "กุ้งทอดเกลือ สูตรเนื้อหวานกรอบเด้ง อร่อยแบบร้านดัง"
 description: "สูตรกุ้งทอดเกลือเนื้อหวานเด้ง เนยกระเทียมหอม รสเค็มกำลังพอดี ทำง่าย 15 นาทีเสร็จ"
-image: "https://cms.dmpcdn.com/food/2022/07/07/8038caf0-fde0-11ec-b5e0-5f8883ae8101_original.jpg"
+image: "/home-cooking-recipes/images/covers/goong-tod-gluea.webp"
 prepTime: "PT10M"
 cookTime: "PT10M"
 totalTime: "PT20M"

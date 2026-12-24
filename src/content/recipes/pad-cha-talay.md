@@ -1,7 +1,7 @@
 ---
 title: "ผัดฉ่าทะเล รวมมิตร เผ็ดร้อนหอมกระชาย เครื่องเน้นๆ"
 description: "สูตรผัดฉ่าทะเลรวมมิตร ใส่กุ้ง ปลาหมึก หอย เผ็ดจัดจ้าน หอมกระชายและพริกไทยอ่อน เมนูกับแกล้มเด็ด"
-image: "https://images.unsplash.com/photo-1611270629569-8b357cb88da9?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/pad-cha-talay.webp"
 prepTime: "PT15M"
 cookTime: "PT10M"
 totalTime: "PT25M"

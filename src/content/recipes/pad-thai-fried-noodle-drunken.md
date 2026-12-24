@@ -1,7 +1,7 @@
 ---
 title: "เส้นใหญ่ผัดขี้เมา หมูสับเผ็ดร้อน ใบกะเพราหอมจัด"
 description: "สูตรเส้นใหญ่ผัดขี้เมาหมูสับ เผ็ดเครื่องเน้น หอมใบกะเพรา กระชาย พริกไทยอ่อน เส้นนุ่มซอสเคลือบ ทำง่าย 15 นาที"
-image: "https://images.unsplash.com/photo-1626804475297-41608ea09aeb?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/pad-thai-fried-noodle-drunken.webp"
 prepTime: "PT10M"
 cookTime: "PT5M"
 totalTime: "PT15M"

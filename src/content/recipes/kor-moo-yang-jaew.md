@@ -1,7 +1,7 @@
 ---
 title: "คอหมูย่าง น้ำจิ้มแจ่วสูตรอีสาน หมักนมสดนุ่มจนใจสั่น"
 description: "คอหมูย่างหอมเตา ผิวเงา เนื้อนุ่ม หมักด้วยนมสดและรากผักชี กินคู่น้ำจิ้มแจ่วร้อนๆ ฉ่ำๆ"
-image: "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/kor-moo-yang-jaew.webp"
 prepTime: "PT15M"
 cookTime: "PT20M"
 totalTime: "PT35M"

@@ -1,7 +1,7 @@
 ---
 title: "แกงเหลืองปลาใต้ สูตรเผ็ดร้อนแซ่บถึงใจ คนใต้ห้ามพลาด"
 description: "แกงเหลืองสูตรปักษ์ใต้แท้ๆ ใส่ขมิ้นสด พริกแกงเข้มข้น ปลาเนื้อแน่น ใส่หน่อไม้ดอง รสเปรี้ยวเค็มเผ็ดสะใจ กินกับข้าวสวยร้อนๆ"
-image: "https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/kaeng-lueang-pla-tai.webp"
 prepTime: "PT15M"
 cookTime: "PT25M"
 totalTime: "PT40M"

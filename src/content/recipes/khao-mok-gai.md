@@ -1,7 +1,7 @@
 ---
 title: "ข้าวหมกไก่ สูตรมุสลิมหอมเครื่องเทศ พร้อมน้ำจิ้มอาจาด"
 description: "ข้าวหมกไก่หอมเนยใส เครื่องเทศครบ ไก่นุ่ม ข้าวร่วน สูตรต้นตำรับมุสลิมไทย พร้อมเทคนิคหุงในหม้อข้าวบ้าน"
-image: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/khao-mok-gai.webp"
 prepTime: "PT20M"
 cookTime: "PT45M"
 totalTime: "PT1H5M"

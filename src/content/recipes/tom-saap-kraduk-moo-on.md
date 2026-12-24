@@ -1,7 +1,7 @@
 ---
 title: "ต้มแซ่บกระดูกหมูอ่อน สูตรอีสานแท้ น้ำซุปใสรสจัดจ้าน เปรี้ยวเผ็ดร้อน"
 description: "ต้มแซ่บกระดูกหมูอ่อนสูตรอีสานต้นตำรับ น้ำซุปใสไม่ใส่กะทิ รสเปรี้ยวเผ็ดเค็มจัดจ้าน หอมใบมะกรูดและตะไคร้ แซ่บถึงใจ"
-image: "https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/tom-saap-kraduk-moo-on.webp"
 prepTime: "PT15M"
 cookTime: "PT60M"
 totalTime: "PT75M"

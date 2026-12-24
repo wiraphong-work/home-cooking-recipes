@@ -1,7 +1,7 @@
 ---
 title: "ข้าวเกรียบปากหม้อ ขนมไทยโบราณ สูตรไส้หมูสับถั่วลิสง"
 description: "ข้าวเกรียบปากหม้อแผ่นบาง ใสเหนียวห่อไส้หมูสับผัดกับถั่วลิสงและไชโป๊หวาน เสิร์ฟพร้อมผักเครื่องเคียงและน้ำจิ้มหวานเปรี้ยว"
-image: "https://images.unsplash.com/photo-1606471191009-63994c53433b?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/khao-griab-pak-mor.webp"
 prepTime: "PT30M"
 cookTime: "PT40M"
 totalTime: "PT70M"

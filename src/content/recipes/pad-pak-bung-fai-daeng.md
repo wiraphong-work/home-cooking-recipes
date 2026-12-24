@@ -1,7 +1,7 @@
 ---
 title: "ผัดผักบุ้งไฟแดง สูตรร้านข้าวต้มกรอบเขียวไม่คล้ำ"
 description: "สูตรผัดผักบุ้งไฟแรงๆ กรอบกริบ น้ำซอสเข้มเคลือบใบ หอมเต้าเจี้ยวกระเทียมแบบร้านข้าวต้มดัง ทำเองที่บ้านได้ใน 10 นาที"
-image: "https://images.unsplash.com/photo-1559314809-0d155014e29e?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/pad-pak-bung-fai-daeng.webp"
 prepTime: "PT5M"
 cookTime: "PT5M"
 totalTime: "PT10M"

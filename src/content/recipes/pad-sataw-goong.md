@@ -1,7 +1,7 @@
 ---
 title: "ผัดสะตอกุ้งสด สูตรปักษ์ใต้ พริกแกงเผ็ดร้อน กุ้งฉ่ำหวานหอมกะปิ"
 description: "ผัดสะตอกุ้งสดสไตล์ปักษ์ใต้ พริกแกงรสจัดจ้าน สะตอหอมเฉพาะตัว กุ้งเด้งสด ผัดให้เครื่องเข้าเนื้อ เผ็ดร้อนเรียกน้ำตา"
-image: "https://images.unsplash.com/photo-1611270629569-8b357cb88da9?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/pad-sataw-goong.webp"
 prepTime: "PT15M"
 cookTime: "PT10M"
 totalTime: "PT25M"

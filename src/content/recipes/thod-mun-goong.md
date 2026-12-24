@@ -1,7 +1,7 @@
 ---
 title: "ทอดมันกุ้ง สูตรร้านอาหาร เนื้อเด้ง ไม่อมน้ำมัน"
 description: "สูตรทอดมันกุ้งสด เด้งกรุบ ไม่มีกลิ่นคาว ทอดเหลืองกรอบ เสิร์ฟพร้อมน้ำจิ้มบ๊วยเปรี้ยวหวาน"
-image: "https://images.unsplash.com/photo-1574484284002-952d92456975?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/thod-mun-goong.webp"
 prepTime: "PT20M"
 cookTime: "PT15M"
 totalTime: "PT35M"

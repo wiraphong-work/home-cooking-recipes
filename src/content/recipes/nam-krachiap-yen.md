@@ -1,7 +1,7 @@
 ---
 title: "น้ำกระเจี๊ยบเย็น สูตรต้มเข้มข้นไม่ฝาด เพิ่มเก๊กฮวยและใบเตยหอม สีแดงทับทิมใสคล้ายแก้ว"
 description: "สูตรน้ำกระเจี๊ยบต้มเข้ม กลีบดอกแห้งคุณภาพดี ผสมเก๊กฮวยและใบเตยช่วยหอมตัดความฝาด หวานพอดี สีแดงทับทิมใส ดื่มเย็นๆ สดชื่นลดความดัน บำรุงเลือด"
-image: "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/nam-krachiap-yen.webp"
 prepTime: "PT10M"
 cookTime: "PT25M"
 totalTime: "PT35M"

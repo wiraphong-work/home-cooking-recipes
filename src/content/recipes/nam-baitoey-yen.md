@@ -1,7 +1,7 @@
 ---
 title: "น้ำใบเตยเย็น สูตรหอมเข้มข้น สมุนไพรไทยลดความดัน"
 description: "น้ำใบเตยเย็นสูตรต้มสด หอมกลิ่นใบเตยธรรมชาติ ดื่มสดชื่นช่วยลดความดัน บำรุงหัวใจ ทำง่ายๆ ที่บ้าน"
-image: "https://images.unsplash.com/photo-1601567080437-2bdc1c43cb96?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/nam-baitoey-yen.webp"
 prepTime: "PT10M"
 cookTime: "PT20M"
 totalTime: "PT30M"

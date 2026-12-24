@@ -1,7 +1,7 @@
 ---
 title: "ไข่เจียวผัดผงกะหรี่ สูตรหอมเครื่องเทศ ใส่นมข้นจืด นุ่มเนียน"
 description: "สูตรไข่เจียวผัดผงกะหรี่ ใส่หอมใหญ่ ผัดเครื่องหอม ราดน้ำซอสนมข้นเข้มข้น"
-image: "https://cms.dmpcdn.com/food/2023/05/28/ed4cd620-fcfb-11ed-9e60-e545e3104322_webp_original.webp"
+image: "/home-cooking-recipes/images/covers/khai-jiao-karee.webp"
 prepTime: "PT10M"
 cookTime: "PT15M"
 totalTime: "PT25M"

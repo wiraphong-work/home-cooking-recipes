@@ -1,7 +1,7 @@
 ---
 title: "ต้มโคล้งปลาสลิด สูตรโบราณ น้ำซุปใสรสจัดจ้าน หอมควันไฟแบบดั้งเดิม"
 description: "สูตรต้มโคล้งปลาสลิดแห้งย่างไฟ น้ำซุปใสเปรี้ยวเค็มเผ็ดกลมกล่อม หอมพริกแห้งคั่วและหอมแดงเผา รสจัดแบบครัวไทยภาคกลาง อร่อยร้อนๆ ทานคู่ข้าวสวย"
-image: "https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/tom-khlong-pla-salid.webp"
 prepTime: "PT15M"
 cookTime: "PT20M"
 totalTime: "PT35M"

@@ -1,7 +1,7 @@
 ---
 title: "เต้าส่วนเปียก สูตรโบราณ ถั่วเขียวเลาะเปลือก ราดน้ำกะทิหอมมัน"
 description: "เต้าส่วนเปียกสูตรโบราณ ถั่วเขียวเลาะเปลือกต้มจนนุ่ม ราดน้ำกะทิเค็มหวานหอมใบเตย ของหวานคลาสสิคไทยที่ทำง่ายแต่หากินยาก"
-image: "https://images.unsplash.com/photo-1626197031507-c17099753214?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/tao-suan-pieak.webp"
 prepTime: "PT15M"
 cookTime: "PT40M"
 totalTime: "PT55M"

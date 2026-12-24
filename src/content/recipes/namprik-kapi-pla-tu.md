@@ -1,7 +1,7 @@
 ---
 title: "น้ำพริกกะปิปลาทูทอด ผักลวก สูตรชาววัง"
 description: "น้ำพริกกะปิรสจัด หอมกะปิแท้ คลุกข้าวสวยร้อนๆ กับปลาทูทอดและผักลวก เมนูสามัญประจำบ้านที่อร่อยไม่มีวันเบื่อ"
-image: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/namprik-kapi-pla-tu.webp"
 prepTime: "PT15M"
 cookTime: "PT15M"
 totalTime: "PT30M"

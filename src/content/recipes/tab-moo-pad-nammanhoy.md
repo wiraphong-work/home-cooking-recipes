@@ -1,7 +1,7 @@
 ---
 title: "ตับหมูผัดน้ำมันหอย สูตรไม่คาว นุ่มฉ่ำเคลือบซอสมัน"
 description: "ตับหมูผัดน้ำมันหอยสูตรหมักนุ่มไม่คาว เคล็ดลับลวกน้ำขิงก่อนผัด ซอสเข้มข้นเคลือบทุกชิ้น โรยพริกไทยและต้นหอม"
-image: "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/tab-moo-pad-nammanhoy.webp"
 prepTime: "PT20M"
 cookTime: "PT10M"
 totalTime: "PT30M"

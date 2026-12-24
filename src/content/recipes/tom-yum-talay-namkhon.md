@@ -1,7 +1,7 @@
 ---
 title: "ต้มยำทะเลน้ำข้น สูตรไม่ใส่นม น้ำซุปเข้มข้นหอมมัน รสจัดจ้าน"
 description: "สูตรต้มยำทะเลน้ำข้นแบบไม่ใส่นม ใช้หัวกะทิให้หอมมัน รสเปรี้ยวเผ็ดถึงเครื่อง"
-image: "https://cms.dmpcdn.com/food/2025/12/30/37c24ee0-e554-11f0-bebf-310d7f6da28d_webp_original.webp"
+image: "/home-cooking-recipes/images/covers/tom-yum-talay-namkhon.webp"
 prepTime: "PT15M"
 cookTime: "PT25M"
 totalTime: "PT40M"

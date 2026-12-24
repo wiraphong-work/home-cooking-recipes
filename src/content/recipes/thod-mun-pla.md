@@ -1,7 +1,7 @@
 ---
 title: "ทอดมันปลากราย เด้งเหนียว หอมใบมะกรูด อาจาดถั่วลิสง"
 description: "สูตรทอดมันปลากรายเด้งเหนียวแบบดั้งเดิม ใส่ใบมะกรูดและถั่วฝักยาวซอย ทอดเหลืองกรอบ เคียงอาจาดเปรี้ยวหวาน"
-image: "https://images.unsplash.com/photo-1626804475297-41608ea09aeb?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/thod-mun-pla.webp"
 prepTime: "PT20M"
 cookTime: "PT15M"
 totalTime: "PT35M"

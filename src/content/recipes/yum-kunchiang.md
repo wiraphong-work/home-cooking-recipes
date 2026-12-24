@@ -1,7 +1,7 @@
 ---
 title: "ยำกุนเชียง สูตรเปรี้ยวเผ็ดจัดจ้าน เมนูแซ่บแกล้มเหล้า"
 description: "ยำกุนเชียงทอดกรอบ ใส่หอมแดง พริกขี้หนู ผักชี ราดน้ำยำเปรี้ยวเผ็ดสะใจ เมนูทำง่ายใน 15 นาที กินเป็นกับข้าวหรือกับแกล้มก็เด็ด"
-image: "https://images.unsplash.com/photo-1606471191009-63994c53433b?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/yum-kunchiang.webp"
 prepTime: "PT8M"
 cookTime: "PT7M"
 totalTime: "PT15M"

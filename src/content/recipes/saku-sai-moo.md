@@ -1,7 +1,7 @@
 ---
 title: "สาคูไส้หมู สูตรชาววัง แป้งใสเหนียวนุ่ม ไส้หวานเค็มถั่วลิสง"
 description: "สูตรสาคูไส้หมูแบบโบราณ แป้งสาคูใสเหนียวนุ่ม ห่อไส้หมูสับผัดหอมรากผักชี ถั่วลิสงคั่ว น้ำตาลปี๊บ เสิร์ฟกับผักกาดหอมและพริกขี้หนู"
-image: "https://images.unsplash.com/photo-1626197031507-c17099753214?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/saku-sai-moo.webp"
 prepTime: "PT40M"
 cookTime: "PT35M"
 totalTime: "PT75M"

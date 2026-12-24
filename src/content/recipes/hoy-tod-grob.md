@@ -1,7 +1,7 @@
 ---
 title: "หอยทอดกรอบ สูตรเยาวราช ขอบกรอบในนุ่ม"
 description: "หอยทอดกรอบขอบกรอบเป๊าะ ใจกลางนุ่มฉ่ำ หอมหอยนางรมสด เสิร์ฟพร้อมซอสศรีราชา ทำเองได้เหมือนเยาวราช"
-image: "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/hoy-tod-grob.webp"
 prepTime: "PT15M"
 cookTime: "PT15M"
 totalTime: "PT30M"

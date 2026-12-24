@@ -1,7 +1,7 @@
 ---
 title: "ขนมเบื้องญวน สูตรแป้งกรอบ ไส้กุ้งหมูสับมะพร้าวอ่อน"
 description: "ขนมเบื้องญวนสไตล์โบราณ แป้งสีเหลืองทองกรอบนอกนุ่มใน ไส้กุ้งหมูสับ มะพร้าวอ่อน กินคู่ผักสดและน้ำจิ้มเปรี้ยวหวาน"
-image: "https://images.unsplash.com/photo-1606471191009-63994c53433b?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/khanom-bueang-yuan.webp"
 prepTime: "PT25M"
 cookTime: "PT30M"
 totalTime: "PT55M"

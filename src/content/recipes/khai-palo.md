@@ -1,7 +1,7 @@
 ---
 title: "ไข่พะโล้หมูสามชั้น สูตรน้ำตาลโตนดหอมเครื่องเทศ"
 description: "ไข่พะโล้น้ำซุปเข้มข้นหวานหอม หมูสามชั้นเปื่อยนุ่ม สูตรโบราณกินกับข้าวสวยร้อนๆ"
-image: "/home-cooking-recipes/images/recipes/khai-palo-cover.jpg"
+image: "/home-cooking-recipes/images/covers/khai-palo.webp"
 prepTime: "PT15M"
 cookTime: "PT90M"
 totalTime: "PT1H45M"
@@ -75,5 +75,3 @@ tips: "เคล็ดลับพะโล้สีเข้มสวยแล�
 ---
 
 ไข่พะโล้คือเมนูคลาสสิคที่อยู่คู่ครัวไทยมานาน สูตรนี้ใช้ผงพะโล้สำเร็จรูปร่วมกับสามเกลอ (กระเทียม-รากผักชี-พริกไทย) เพื่อให้กลิ่นหอมแบบโบราณ ตุ๋นนานๆ ให้หมูเปื่อยและไข่ซึมรสจัดเต็ม
-
-![ขั้นตอนการทำไข่พะโล้หมูสามชั้น](/home-cooking-recipes/images/recipes/khai-palo-steps.webp)

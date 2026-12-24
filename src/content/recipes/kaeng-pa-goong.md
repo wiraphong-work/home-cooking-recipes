@@ -1,7 +1,7 @@
 ---
 title: "แกงป่ากุ้งใส่ผักรวม สูตรน้ำใสรสจัด ไม่ใส่กะทิ"
 description: "สูตรแกงป่ากุ้งสด เผ็ดร้อนแบบไทยโบราณ ไม่มีกะทิ กลิ่นกระชายหอมเข้มข้น"
-image: "https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/kaeng-pa-goong.webp"
 prepTime: "PT15M"
 cookTime: "PT20M"
 totalTime: "PT35M"

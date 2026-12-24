@@ -1,7 +1,7 @@
 ---
 title: "ไก่ทอดหาดใหญ่ สูตรหนังกรอบนาน หอมสมุนไพรใต้ โรยหอมเจียวกระเทียม"
 description: "ไก่ทอดสูตรชาวใต้ หมักด้วยรากผักชีและพริกไทย ทอดออกมาเหลืองกรอบ โรยหอมเจียวกระเทียมเจียวสุดอร่อย กินเล่นกินเป็นกับข้าวก็ได้"
-image: "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/gai-tod-hatyai.webp"
 prepTime: "PT30M"
 cookTime: "PT15M"
 totalTime: "PT45M"

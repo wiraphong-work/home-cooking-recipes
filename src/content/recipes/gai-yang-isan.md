@@ -1,7 +1,7 @@
 ---
 title: "ไก่ย่างเขาสวนกวาง สูตรอีสานต้นตำรับ หอมเครื่องสมุนไพร เนื้อนุ่มฉ่ำ"
 description: "วิธีทำไก่ย่างอีสานสูตรหมักรากผักชี กระเทียม พริกไทยดำ ย่างถ่านหอมกรุ่น พร้อมน้ำจิ้มแจ่วรสจัด"
-image: "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/gai-yang-isan.webp"
 prepTime: "PT20M"
 cookTime: "PT45M"
 totalTime: "PT1H5M"

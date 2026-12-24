@@ -1,7 +1,7 @@
 ---
 title: "ข้าวแช่ชาววัง สูตรโบราณ น้ำลอยดอกมะลิหอม เครื่องเคียง 7 อย่าง"
 description: "สูตรข้าวแช่ตำรับชาววัง ข้าวสวยขัดน้ำดอกมะลิเย็นเฉียบ เสิร์ฟกับลูกกะปิทอด หมูฝอยหวาน หัวไชโป๊วผัดไข่ พริกหยวกสอดไส้ และผักแกะสลัก เหมาะสำหรับวันร้อน"
-image: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/khao-chae-chao-wang.webp"
 prepTime: "PT60M"
 cookTime: "PT60M"
 totalTime: "PT120M"

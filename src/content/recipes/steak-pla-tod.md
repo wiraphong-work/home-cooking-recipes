@@ -1,7 +1,7 @@
 ---
 title: "สเต๊กปลาทอด พร้อมน้ำสลัดครีมแอปเปิ้ล สูตรร้านดัง ทำขายได้"
 description: "สูตรสเต๊กปลาดอลลี่ทอดกรอบ น้ำสลัดครีมแอปเปิ้ลโฮมเมด เปรี้ยวหวานนุ่มลิ้น"
-image: "https://cms.dmpcdn.com/food/2022/03/24/2fd53890-ab57-11ec-ad32-31ed4c4e2e03_webp_original.jpg"
+image: "/home-cooking-recipes/images/covers/steak-pla-tod.webp"
 prepTime: "PT20M"
 cookTime: "PT15M"
 totalTime: "PT35M"

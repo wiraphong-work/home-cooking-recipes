@@ -1,7 +1,7 @@
 ---
 title: "ขนมกล้วยใบเตยนึ่ง สูตรโบราณ หอมหวานนุ่มลิ้น"
 description: "ขนมกล้วยใบเตยสูตรโบราณ ใช้กล้วยน้ำว้าสุกงอม ผสมแป้งข้าวเจ้าและมะพร้าวขูด นึ่งหอมใบเตย หวานธรรมชาติไม่เลี่ยน"
-image: "https://images.unsplash.com/photo-1606471191009-63994c53433b?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/khanom-kluai-baitoey.webp"
 prepTime: "PT20M"
 cookTime: "PT30M"
 totalTime: "PT50M"

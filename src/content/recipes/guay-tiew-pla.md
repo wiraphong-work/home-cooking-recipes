@@ -1,7 +1,7 @@
 ---
 title: "ก๋วยเตี๋ยวปลา สูตรน้ำซุปใสสีทอง หอมกลมกล่อม ไม่ต้องปรุงเพิ่ม"
 description: "สูตรก๋วยเตี๋ยวปลาน้ำใส น้ำซุปกระดูกเล้งเคี่ยวสีทอง รสกลมกล่อม ทำขายได้"
-image: "https://cms.dmpcdn.com/food/2021/11/24/c139bff0-4ce2-11ec-ad7a-cbe6f82aaad4_webp_original.jpg"
+image: "/home-cooking-recipes/images/covers/guay-tiew-pla.webp"
 prepTime: "PT30M"
 cookTime: "PT180M"
 totalTime: "PT210M"

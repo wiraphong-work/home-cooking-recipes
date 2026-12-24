@@ -1,7 +1,7 @@
 ---
 title: "น้ำอัญชันมะนาว สูตรน้ำสมุนไพรเปลี่ยนสี ทำง่ายเย็นชื่นใจ"
 description: "สูตรน้ำอัญชันมะนาวเปลี่ยนสีจากม่วงเป็นชมพู หวานเปรี้ยวเย็นสดชื่น ดื่มได้ทุกวัน"
-image: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/nam-anchan-manao.webp"
 prepTime: "PT5M"
 cookTime: "PT10M"
 totalTime: "PT15M"

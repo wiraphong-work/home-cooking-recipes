@@ -7,6 +7,7 @@ import FavoriteButton from '../../components/FavoriteButton.astro';
 import RelatedRecipes from '../../components/RelatedRecipes.astro';
 import NutritionFacts from '../../components/NutritionFacts.astro';
 import { getCollection } from 'astro:content';
+import stepImages from '../../data/stepImages.json';
 
 export async function getStaticPaths() {
   const recipes = await getCollection('recipes');
@@ -20,6 +21,17 @@ const { recipe } = Astro.props;
 const { Content } = await recipe.render();
 const data = recipe.data;
 const base = import.meta.env.BASE_URL;
+
+// จับคู่ภาพกับขั้นตอน (ขั้นที่ไม่มีภาพจะแสดงแค่ข้อความ)
+type StepGroup = { steps: number[]; image?: string };
+const pictured = ((stepImages as Record<string, StepGroup[]>)[recipe.slug] ?? [])
+  .map((g) => ({ ...g, steps: g.steps.filter((n) => n <= data.steps.length) }))
+  .filter((g) => g.steps.length > 0);
+const covered = new Set(pictured.flatMap((g) => g.steps));
+const stepGroups: StepGroup[] = [
+  ...pictured,
+  ...data.steps.map((_, i) => i + 1).filter((n) => !covered.has(n)).map((n) => ({ steps: [n] })),
+].sort((a, b) => a.steps[0] - b.steps[0]);
 
 function formatTime(isoDuration: string): string {
   const match = isoDuration.match(/PT(?:(\d+)H)?(?:(\d+)M)?/);
@@ -117,9 +129,21 @@ const jsonLd = {
 
         <section class="steps">
           <h2>ขั้นตอนการทำ</h2>
-          <ol>
-            {data.steps.map((step) => (
-              <li data-step-text={step}>{step}</li>
+          <ol class="step-list">
+            {stepGroups.map((g) => (
+              <li class:list={['step-row', { 'no-image': !g.image }]}>
+                {g.image && (
+                  <img src={`${base}images/steps/${g.image}`} alt={`ภาพขั้นตอนที่ ${g.steps.join('-')} ${data.title}`} width="720" height="540" loading="lazy" decoding="async" />
+                )}
+                <div class="step-texts">
+                  {g.steps.map((n) => (
+                    <div class="step-item">
+                      <span class="step-num">{n}</span>
+                      <div data-step-text={data.steps[n - 1]}>{data.steps[n - 1]}</div>
+                    </div>
+                  ))}
+                </div>
+              </li>
             ))}
           </ol>
         </section>
@@ -150,6 +174,35 @@ const jsonLd = {
 </BaseLayout>
 
 <style>
+  /* ภาพคู่กับขั้นตอน */
+  .steps .step-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; }
+  .steps .step-row {
+    display: grid;
+    grid-template-columns: minmax(0, 260px) minmax(0, 1fr);
+    align-items: center;
+    padding: 0;
+    overflow: hidden;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+  }
+  .steps .step-row.no-image { grid-template-columns: minmax(0, 1fr); }
+  .step-row img { width: 100%; height: auto; display: block; }
+  .step-texts { display: grid; gap: 0.9rem; padding: 1rem 1.25rem; }
+  .step-item { display: grid; grid-template-columns: 2.1rem minmax(0, 1fr); gap: 0.8rem; line-height: 1.75; }
+  .step-num {
+    width: 2.1rem;
+    height: 2.1rem;
+    line-height: 2.1rem;
+    text-align: center;
+    border-radius: 50%;
+    font-weight: 700;
+    color: #fff;
+    background: #c2410c;
+  }
+  @media (max-width: 640px) {
+    .steps .step-row { grid-template-columns: minmax(0, 1fr); }
+    .step-texts { padding: 0.9rem 0.9rem 1.1rem; }
+  }
   .recipe-actions {
     display: flex;
     flex-wrap: wrap;

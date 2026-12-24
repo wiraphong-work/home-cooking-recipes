@@ -1,7 +1,7 @@
 ---
 title: "ยำมะเขือย่าง ไข่ต้มยางมะตูม สูตรน้ำยำเด็ด รสแซ่บนัว"
 description: "สูตรยำมะเขือย่างไข่ยางมะตูม กุ้งลวกสด น้ำยำกลมกล่อม ทำง่าย กินคล่อง ลดน้ำหนักได้"
-image: "https://cms.dmpcdn.com/food/2025/12/30/f4796930-e52a-11f0-bebf-310d7f6da28d_webp_original.webp"
+image: "/home-cooking-recipes/images/covers/yum-makua-yang.webp"
 prepTime: "PT15M"
 cookTime: "PT15M"
 totalTime: "PT30M"

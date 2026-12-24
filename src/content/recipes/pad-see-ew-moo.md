@@ -1,7 +1,7 @@
 ---
 title: "ผัดซีอิ๊วหมูเส้นใหญ่ หอมกระทะ ผัดคะน้ากรอบเขียว"
 description: "สูตรผัดซีอิ๊วเส้นใหญ่หมูสไลด์ หอมกลิ่นกระทะ เส้นนุ่มซอสเข้ม คะน้ากรอบเขียวสด ทำได้ใน 15 นาที"
-image: "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/pad-see-ew-moo.webp"
 prepTime: "PT10M"
 cookTime: "PT5M"
 totalTime: "PT15M"

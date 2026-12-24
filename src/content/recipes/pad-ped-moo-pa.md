@@ -1,7 +1,7 @@
 ---
 title: "ผัดเผ็ดหมูป่าใบกะเพรา สูตรร้านอาหารป่า เข้มข้นถึงเครื่อง"
 description: "ผัดเผ็ดหมูป่าสูตรร้านอาหารป่าเชียงราย เผ็ดร้อนถึงเครื่อง หอมใบกะเพราและพริกแกงเข้มข้น กินกับข้าวสวยร้อนๆ"
-image: "https://images.unsplash.com/photo-1559314809-0d155014e29e?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/pad-ped-moo-pa.webp"
 prepTime: "PT15M"
 cookTime: "PT15M"
 totalTime: "PT30M"

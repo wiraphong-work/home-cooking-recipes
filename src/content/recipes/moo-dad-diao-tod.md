@@ -1,7 +1,7 @@
 ---
 title: "หมูแดดเดียวทอด สูตรหมักไม่คาว เนื้อนุ่ม หอมกระเทียม กรอบนอกนุ่มใน"
 description: "หมูแดดเดียวทอดสูตรโบราณ หมักด้วยน้ำปลา ซีอิ๊ว และผงปรุงรส ตากแดดเดียวให้พอแห้ง ทอดน้ำมันร้อนกำลังดี กรอบนอกนุ่มใน หอมกลิ่นกระเทียมและพริกไทย"
-image: "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/moo-dad-diao-tod.webp"
 prepTime: "PT20M"
 cookTime: "PT15M"
 totalTime: "PT35M"

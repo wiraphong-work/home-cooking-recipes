@@ -1,7 +1,7 @@
 ---
 title: "ปูผัดผงกะหรี่ สูตรร้านซีฟู้ด ปูเนื้อแน่น น้ำซอสครีมหอมเข้มข้น"
 description: "สูตรปูผัดผงกะหรี่แบบโฮมเมด ปูม้าสดเนื้อหวาน ซอสครีมนมหอม ทำง่ายได้รสร้านดัง"
-image: "https://cms.dmpcdn.com/food/2025/12/30/3617ac20-e554-11f0-bebf-310d7f6da28d_webp_original.webp"
+image: "/home-cooking-recipes/images/covers/poo-pad-pong-karee.webp"
 prepTime: "PT20M"
 cookTime: "PT15M"
 totalTime: "PT35M"

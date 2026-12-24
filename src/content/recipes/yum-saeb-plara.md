@@ -1,7 +1,7 @@
 ---
 title: "ยำแซ่บรวมมิตรน้ำยำปลาร้า สูตรน้ำตาลเคี่ยว แซ่บนัวจัดจ้าน"
 description: "สูตรยำรวมมิตรปลาร้าน้ำตาลเคี่ยวแบบสายอีสาน ใส่ปูม้า กุ้ง ไข่เค็ม ครบเครื่องแซ่บลืม"
-image: "https://cms.dmpcdn.com/food/2025/12/30/392a1c40-e554-11f0-944a-b70f6fbdcead_webp_original.webp"
+image: "/home-cooking-recipes/images/covers/yum-saeb-plara.webp"
 prepTime: "PT20M"
 cookTime: "PT15M"
 totalTime: "PT35M"

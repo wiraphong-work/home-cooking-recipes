@@ -1,7 +1,7 @@
 ---
 title: "ผัดหมี่โคราช สูตรดั้งเดิม เส้นจันท์เหนียวนุ่ม น้ำซอสมะขามเปียกหวานเค็ม"
 description: "ผัดหมี่โคราชสูตรโบราณ เส้นจันท์เหนียวนุ่ม ซอสมะขามเปียกหวานเปรี้ยวเค็ม ใส่เต้าหู้ทอด ถั่วงอก กุยช่าย หอมเฉพาะตัว"
-image: "https://images.unsplash.com/photo-1626804475297-41608ea09aeb?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/pad-mee-korat.webp"
 prepTime: "PT15M"
 cookTime: "PT15M"
 totalTime: "PT30M"

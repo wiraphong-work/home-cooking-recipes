@@ -1,7 +1,7 @@
 ---
 title: "ผัดพริกขิงปลาทูทอด สูตรร้านข้าวแกง หอมเครื่องแกง"
 description: "ผัดพริกขิงปลาทูทอดกรอบใส่ถั่วฝักยาว หอมพริกขิงและใบมะกรูด รสชาติเข้มข้นถูกใจ ทำกับข้าวง่ายๆ 25 นาที"
-image: "https://images.unsplash.com/photo-1611270629569-8b357cb88da9?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/pad-prik-king-pla-tu.webp"
 prepTime: "PT10M"
 cookTime: "PT15M"
 totalTime: "PT25M"

@@ -1,7 +1,7 @@
 ---
 title: "ปลาดุกฟูยำมะม่วง สูตรปลาดุกทอดฟูกรอบ ยำมะม่วงเปรี้ยวจี๊ด"
 description: "ปลาดุกย่างฉีกฟู ทอดในน้ำมันร้อนจนกรอบฟู กินคู่ยำมะม่วงดิบรสเปรี้ยวเผ็ดหวาน เคล็ดลับฟูสวยเหมือนร้านอาหารไทยต้นตำรับ"
-image: "https://images.unsplash.com/photo-1574484284002-952d92456975?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/pla-duk-foo-yum-mamuang.webp"
 prepTime: "PT20M"
 cookTime: "PT25M"
 totalTime: "PT45M"

@@ -1,7 +1,7 @@
 ---
 title: "แกงโฮะหมูสามชั้น สูตรล้านนาแท้ ผัดเข้าเนื้อ หอมเครื่องแกง รสเข้มข้น"
 description: "แกงโฮะอาหารเหนือคลาสสิก รวมเครื่องแกงฮังเลกับวุ้นเส้น หน่อไม้ และผักหลายชนิด ผัดจนแห้ง รสจัดจ้านกลมกล่อม กินกับข้าวสวยร้อน ๆ อร่อยเป็นเอกลักษณ์ของล้านนา"
-image: "https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/kaeng-ho-moo-sam-chan.webp"
 prepTime: "PT25M"
 cookTime: "PT30M"
 totalTime: "PT55M"

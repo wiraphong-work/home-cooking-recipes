@@ -1,7 +1,7 @@
 ---
 title: "ขนมชั้นใบเตย 9 ชั้น สูตรโบราณเหนียวนุ่มลอกชั้นได้สวย"
 description: "ขนมชั้นใบเตยเก้าชั้นสีเขียวขาวสลับสวย เหนียวนุ่มหอมใบเตยสด ลอกชั้นได้ทุกชั้น สูตรโบราณวัดเส้นแป้งเป๊ะ นึ่งทีละชั้นแบบดั้งเดิม"
-image: "https://images.unsplash.com/photo-1601567080437-2bdc1c43cb96?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/khanom-chan-baitoey.webp"
 prepTime: "PT30M"
 cookTime: "PT45M"
 totalTime: "PT75M"

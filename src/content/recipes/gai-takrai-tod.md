@@ -1,7 +1,7 @@
 ---
 title: "ไก่ตะไคร้ทอด สูตรกรอบนอกหอมตะไคร้ ทำขายก็ดี กินเองก็อร่อย"
 description: "ไก่ทอดหมักตะไคร้แบบโบราณ หอมเครื่องเทศไทย ผิวกรอบสีน้ำตาลทอง เนื้อในนุ่มฉ่ำ เสิร์ฟกับข้าวเหนียวร้อนๆ เข้ากันสุดๆ"
-image: "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/gai-takrai-tod.webp"
 prepTime: "PT20M"
 cookTime: "PT15M"
 totalTime: "PT35M"

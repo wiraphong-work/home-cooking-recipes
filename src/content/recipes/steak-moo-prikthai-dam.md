@@ -1,7 +1,7 @@
 ---
 title: "สเต๊กหมูพริกไทยดำ ซอสเกรวี่ สูตรร้านดัง ทำง่ายขายได้"
 description: "สูตรสเต๊กหมูสันคอนุ่มฉ่ำ ซอสเกรวี่พริกไทยดำหอมเข้มข้น สูตรร้านดัง ทำง่ายที่บ้าน"
-image: "https://cms.dmpcdn.com/food/2021/08/17/704e3180-ff3e-11eb-9056-fd4921c8888d_original.jpg"
+image: "/home-cooking-recipes/images/covers/steak-moo-prikthai-dam.webp"
 prepTime: "PT20M"
 cookTime: "PT15M"
 totalTime: "PT35M"

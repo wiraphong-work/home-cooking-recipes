@@ -1,7 +1,7 @@
 ---
 title: "กล้วยทอดงาดำ สูตรกรอบนาน 24 ชั่วโมง เคล็ดลับแป้งสองชนิด"
 description: "กล้วยทอดน้ำว้าสูตรแป้งกรอบนานไม่อมน้ำมัน ผสมงาดำคั่วและมะพร้าวขูด หอมหวานเค็มกลมกล่อม กินคู่กาแฟยามบ่าย"
-image: "https://images.unsplash.com/photo-1574484284002-952d92456975?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/kluai-tod-nga-dam.webp"
 prepTime: "PT15M"
 cookTime: "PT20M"
 totalTime: "PT35M"

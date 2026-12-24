@@ -1,7 +1,7 @@
 ---
 title: "บะหมี่เกี๊ยวกุ้งน้ำใส สูตรน้ำซุปกระดูกใสหวานนัว เกี๊ยวเด้งกุ้งกรอบ"
 description: "บะหมี่เกี๊ยวกุ้งสูตรน้ำใส ต้มกระดูกไก่นาน 2 ชั่วโมง รสซุปหวานธรรมชาติ เกี๊ยวห่อกุ้งสดเด้ง บะหมี่ไข่เหนียวนุ่มไม่อืด พร้อมน้ำกระเทียมเจียวหอม ๆ"
-image: "https://images.unsplash.com/photo-1626804475297-41608ea09aeb?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/bamee-kiao-goong-nam-sai.webp"
 prepTime: "PT30M"
 cookTime: "PT15M"
 totalTime: "PT45M"

@@ -1,7 +1,7 @@
 ---
 title: "เย็นตาโฟทรงเครื่อง สูตรน้ำซอสชมพูเข้มข้นเหมือนร้านดัง"
 description: "ก๋วยเตี๋ยวสีชมพูแสนเลื่องชื่อ น้ำซอสเย็นตาโฟเข้มข้นจากเต้าหู้ยี้แดง โรยลูกชิ้นปลา หมึก เลือดหมู และผักบุ้งกรอบ เปรี้ยว หวาน เค็ม กลมกล่อมในชามเดียว"
-image: "https://images.unsplash.com/photo-1626804475297-41608ea09aeb?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/yen-ta-fo-song-krueang.webp"
 prepTime: "PT20M"
 cookTime: "PT40M"
 totalTime: "PT60M"

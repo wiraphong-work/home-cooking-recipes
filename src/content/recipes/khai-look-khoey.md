@@ -1,7 +1,7 @@
 ---
 title: "ไข่ลูกเขย สูตรโบราณ ราดน้ำมะขามเปรี้ยวหวาน โรยหอมเจียวกรอบ"
 description: "ไข่ต้มทอดกรอบนอกนุ่มใน ราดด้วยซอสมะขามเปียกรสเปรี้ยวหวานเค็มกลมกล่อม โรยหอมเจียวพริกแห้งทอด เมนูง่ายแต่ทำให้สามีติดใจจนได้ฉายาไข่ลูกเขย"
-image: "https://images.unsplash.com/photo-1559314809-0d155014e29e?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/khai-look-khoey.webp"
 prepTime: "PT10M"
 cookTime: "PT15M"
 totalTime: "PT25M"

@@ -1,7 +1,7 @@
 ---
 title: "ปีกไก่ทอดหนังกรอบ สูตรไม่ผสมแป้ง เทคนิคให้หนังกรอบเหมือน KFC"
 description: "สูตรปีกไก่ทอดหนังกรอบไม่ใส่แป้ง รสมือร้านดัง เทคนิคทอดหนังกรอบทนนาน เนื้อในนุ่มฉ่ำ"
-image: "https://cms.dmpcdn.com/food/2021/04/13/1cab0110-9c39-11eb-8b27-db7c51a78b67_original.jpg"
+image: "/home-cooking-recipes/images/covers/peek-gai-tod-nang-grob.webp"
 prepTime: "PT15M"
 cookTime: "PT15M"
 totalTime: "PT30M"

@@ -1,7 +1,7 @@
 ---
 title: "ขนมเปียกปูนใบเตยกะทิสด สูตรโบราณกินกับมะพร้าวอ่อน"
 description: "ขนมเปียกปูนสีเขียวสดใบเตยแท้ เหนียวนุ่มลื่นปาก ราดกะทิหวานมันเค็มเล็กน้อย โรยมะพร้าวอ่อนเส้นเย็นชื่นใจ"
-image: "https://images.unsplash.com/photo-1626197031507-c17099753214?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/khanom-piek-poon-baitoey.webp"
 prepTime: "PT20M"
 cookTime: "PT30M"
 totalTime: "PT50M"

@@ -1,7 +1,7 @@
 ---
 title: "ชาไทยเย็น สูตรร้านดัง หวานมันกลมกล่อม ใช้ผงชาตรามือ"
 description: "สูตรชาไทยเย็นข้นหอม สีส้มสวย รสนุ่มกลมกล่อม สอนเทคนิคชงและขย้ำให้สีออกเข้ม ทำขายได้กำไรดี"
-image: "https://images.unsplash.com/photo-1558857563-b371033873b8?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/cha-thai-yen.webp"
 prepTime: "PT5M"
 cookTime: "PT10M"
 totalTime: "PT15M"

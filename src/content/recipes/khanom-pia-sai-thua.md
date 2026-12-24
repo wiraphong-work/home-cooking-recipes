@@ -1,7 +1,7 @@
 ---
 title: "ขนมเปี๊ยะไส้ถั่วกวน สูตรแป้งบางไส้นุ่ม ขนมไหว้เจ้า"
 description: "ขนมเปี๊ยะแป้งบางหลายชั้น ไส้ถั่วกวนนุ่มหอม หวานพอดี ใส่ไข่เค็ม ใจกลางหอมมัน เหมาะสำหรับเทศกาลและไหว้พระจันทร์"
-image: "https://images.unsplash.com/photo-1601567080437-2bdc1c43cb96?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/khanom-pia-sai-thua.webp"
 prepTime: "PT40M"
 cookTime: "PT25M"
 totalTime: "PT1H5M"

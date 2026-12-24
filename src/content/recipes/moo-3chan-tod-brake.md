@@ -1,7 +1,7 @@
 ---
 title: "หมูสามชั้นทอดเบรคแตก สูตรเปลือกกรอบ เนื้อใน นุ่ม ของกินเล่นวันหยุด"
 description: "สูตรหมูสามชั้นทอดเบรคแตก หนังกรอบเปลือกบาง เนื้อในนุ่มฉ่ำ พร้อมน้ำจิ้มแจ่ว"
-image: "https://cms.dmpcdn.com/food/2022/11/29/487b8f50-6f99-11ed-9118-8db2b07a1303_webp_original.jpg"
+image: "/home-cooking-recipes/images/covers/moo-3chan-tod-brake.webp"
 prepTime: "PT15M"
 cookTime: "PT15M"
 totalTime: "PT30M"

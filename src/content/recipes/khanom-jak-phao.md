@@ -1,7 +1,7 @@
 ---
 title: "ขนมจากเผาใบจาก สูตรโบราณ มะพร้าวขูดน้ำตาลปี๊บ หอมควันใบจาก"
 description: "ขนมจากย่างใบจากสูตรชาวบ้านปักษ์ใต้ ไส้มะพร้าวข้นเหนียวจากน้ำตาลปี๊บและงาดำ ห่อใบจากย่างถ่านหอมเฉพาะตัว"
-image: "https://images.unsplash.com/photo-1601567080437-2bdc1c43cb96?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/khanom-jak-phao.webp"
 prepTime: "PT30M"
 cookTime: "PT25M"
 totalTime: "PT55M"

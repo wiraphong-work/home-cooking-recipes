@@ -1,7 +1,7 @@
 ---
 title: "ไก่กอและ สูตรปักษ์ใต้ ราดน้ำกะทิข้นมัน"
 description: "สูตรไก่กอและย่างปักษ์ใต้แท้ๆ ราดน้ำกะทิข้นเข้มหอมเครื่องเทศ หวานเค็มกลมกล่อม"
-image: "https://images.unsplash.com/photo-1569562211093-4ed0d0758f12?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/gai-kor-lae.webp"
 prepTime: "PT30M"
 cookTime: "PT45M"
 totalTime: "PT75M"

@@ -1,7 +1,7 @@
 ---
 title: "ขนมจีนซาวน้ำ สูตรชาววัง หอมขิงสับปะรด ราดน้ำกะทิหวานเย็น"
 description: "ขนมจีนเส้นนุ่มราดน้ำกะทิหวาน โรยกุ้งแห้ง สับปะรดสับ ขิงอ่อน กระเทียม เผ็ดอ่อนๆ จากพริก เมนูคลายร้อนของชาววังโบราณ"
-image: "https://images.unsplash.com/photo-1626804475297-41608ea09aeb?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/khanom-jeen-sao-nam.webp"
 prepTime: "PT30M"
 cookTime: "PT15M"
 totalTime: "PT45M"

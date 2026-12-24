@@ -1,7 +1,7 @@
 ---
 title: "ขนมจีนน้ำเงี้ยว สูตรเชียงราย น้ำใสหอมดอกงิ้ว เลือดหมูนุ่ม"
 description: "สูตรขนมจีนน้ำเงี้ยวแบบล้านนา น้ำซุปกระดูกหมูใสหอมเครื่องเทศและดอกงิ้ว ใส่เลือดหมูและซี่โครงตุ๋นนุ่ม กินกับเส้นขนมจีนและผักสด"
-image: "https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/khanom-jeen-nam-ngiao.webp"
 prepTime: "PT25M"
 cookTime: "PT90M"
 totalTime: "PT115M"

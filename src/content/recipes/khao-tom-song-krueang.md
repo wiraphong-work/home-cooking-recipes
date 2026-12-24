@@ -1,7 +1,7 @@
 ---
 title: "ข้าวต้มทรงเครื่อง สูตรอาหารเช้า ใส่หมูสับ กุ้ง ไข่เค็ม เครื่องครบเซต"
 description: "ข้าวต้มน้ำใสเครื่องเยอะ ใส่หมูสับ กุ้งสด ไข่เค็ม โรยกระเทียมเจียวขิงอ่อน หอมพริกไทย เมนูอาหารเช้าทำง่ายอิ่มอร่อย"
-image: "https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/khao-tom-song-krueang.webp"
 prepTime: "PT15M"
 cookTime: "PT20M"
 totalTime: "PT35M"

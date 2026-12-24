@@ -1,7 +1,7 @@
 ---
 title: "ใบเหลียงผัดไข่ สูตรเมนูใต้ ราคาประหยัด ใครกินก็ติดใจ"
 description: "สูตรใบเหลียงผัดไข่ เมนูใต้ทำง่ายงบน้อย ผักหวานนุ่ม ไข่ฟู หอมกระเทียม"
-image: "https://cms.dmpcdn.com/food/2020/07/27/7dab37d0-cfb3-11ea-81db-d9fea682a09c_original.jpg"
+image: "/home-cooking-recipes/images/covers/bai-liang-pad-khai.webp"
 prepTime: "PT5M"
 cookTime: "PT10M"
 totalTime: "PT15M"

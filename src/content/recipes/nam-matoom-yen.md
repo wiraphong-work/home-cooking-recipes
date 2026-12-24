@@ -1,7 +1,7 @@
 ---
 title: "น้ำมะตูมเย็นชื่นใจ สูตรหอมเข้มข้นแบบโบราณ"
 description: "เครื่องดื่มสมุนไพรไทยหอมเข้ม สีน้ำตาลทองสวย ดื่มแล้วชื่นคอ ช่วยย่อย แก้ร้อนใน ทำเก็บไว้ดื่มได้ทั้งสัปดาห์"
-image: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/nam-matoom-yen.webp"
 prepTime: "PT5M"
 cookTime: "PT25M"
 totalTime: "PT30M"

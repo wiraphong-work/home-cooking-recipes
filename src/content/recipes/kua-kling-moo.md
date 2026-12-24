@@ -1,7 +1,7 @@
 ---
 title: "คั่วกลิ้งหมูสับใบมะกรูด สูตรปักษ์ใต้แท้รสจัดจ้าน"
 description: "เมนูปักษ์ใต้แท้ๆ คั่วกลิ้งหมูสับเผ็ดร้อนหอมเครื่องแกง ใส่ใบมะกรูดหั่นฝอยให้หอมตลบอบอวล กินกับข้าวสวยร้อนๆ และผักสด อร่อยไม่ต้องไปไกลถึงสตูล"
-image: "https://images.unsplash.com/photo-1559314809-0d155014e29e?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/kua-kling-moo.webp"
 prepTime: "PT15M"
 cookTime: "PT15M"
 totalTime: "PT30M"

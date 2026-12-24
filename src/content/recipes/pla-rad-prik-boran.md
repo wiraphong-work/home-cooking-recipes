@@ -1,7 +1,7 @@
 ---
 title: "ปลาราดพริก สูตรโบราณ ทอดกรอบทั้งตัว ราดน้ำพริกเปรี้ยวหวานเผ็ดแซ่บ"
 description: "ปลาทับทิมทอดกรอบทั้งตัว ราดด้วยน้ำพริกขลุกขลิกรสเปรี้ยวหวานเผ็ด สูตรร้านอาหารไทยโบราณ ปลากรอบนานทุกชิ้น น้ำราดข้นกลมกล่อม"
-image: "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/pla-rad-prik-boran.webp"
 prepTime: "PT15M"
 cookTime: "PT25M"
 totalTime: "PT40M"

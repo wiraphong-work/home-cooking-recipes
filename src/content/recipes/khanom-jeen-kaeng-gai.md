@@ -1,7 +1,7 @@
 ---
 title: "ขนมจีนแกงไก่ สูตรน้ำแกงข้นนัว เคล็ดลับแกงหอมเข้มข้น"
 description: "ขนมจีนน้ำแกงไก่กะทิข้น สีน้ำตาลแดงสวย หอมเครื่องแกงและกะทิสด เนื้อไก่นุ่ม กินคู่ผักสด ข้าวซอย-ขนมจีนแบบใต้-เหนือผสมกัน"
-image: "https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/khanom-jeen-kaeng-gai.webp"
 prepTime: "PT20M"
 cookTime: "PT45M"
 totalTime: "PT1H5M"

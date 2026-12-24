@@ -1,7 +1,7 @@
 ---
 title: "ปาท่องโก๋น้ำเต้าหู้ สูตรพองฟู ไส้กลวง กินคู่น้ำเต้าหู้ร้อนๆ"
 description: "ปาท่องโก๋แบบเช้าตลาดสด เปลือกกรอบใน นุ่มฟู ไส้กลวง คู่น้ำเต้าหู้ร้อนหวานมัน หอมงาดำคั่ว"
-image: "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/patongko-namtaohoo.webp"
 prepTime: "PT60M"
 cookTime: "PT30M"
 totalTime: "PT90M"

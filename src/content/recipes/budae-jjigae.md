@@ -1,7 +1,7 @@
 ---
 title: "บูเดชิเก หม้อไฟเกาหลี สูตรน้ำซุปเข้มข้น ครบเครื่องเหมือนร้านดัง"
 description: "สูตรบูเดชิเก หม้อไฟเกาหลีฉบับโฮมเมด ใส่มาม่า ไส้กรอก ชีส น้ำซุปเข้มข้น ทำง่ายกว่าที่คิด"
-image: "https://cms.dmpcdn.com/food/2020/07/27/38dc06d0-cfb7-11ea-81db-d9fea682a09c_original.jpg"
+image: "/home-cooking-recipes/images/covers/budae-jjigae.webp"
 prepTime: "PT15M"
 cookTime: "PT15M"
 totalTime: "PT30M"

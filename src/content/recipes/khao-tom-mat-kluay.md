@@ -1,7 +1,7 @@
 ---
 title: "ข้าวต้มมัดกล้วยใบตอง สูตรโบราณ หวานหอมกะทิข้น ใบตองส่งกลิ่นเย้ายวน"
 description: "ข้าวเหนียวมูนกะทิห่อกล้วยน้ำว้าสุก ใส่ถั่วดำ มัดด้วยใบตองหอมสด นึ่งจนสุกหอมกรุ่น ขนมไทยโบราณคู่งานบุญ"
-image: "https://images.unsplash.com/photo-1606471191009-63994c53433b?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/khao-tom-mat-kluay.webp"
 prepTime: "PT45M"
 cookTime: "PT1H"
 totalTime: "PT1H45M"

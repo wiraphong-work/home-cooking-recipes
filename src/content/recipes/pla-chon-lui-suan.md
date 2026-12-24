@@ -1,7 +1,7 @@
 ---
 title: "ปลาช่อนลุยสวน สูตรโบราณ น้ำจิ้มแจ่วหอมสมุนไพร"
 description: "ปลาช่อนนึ่งเนื้อหวาน ห่อด้วยผักสด ๆ จากสวน จิ้มน้ำแจ่วเปรี้ยวเค็มเผ็ดจัดจ้าน เป็นเมนูสุขภาพที่อร่อยจนต้องห่อต่อ"
-image: "https://images.unsplash.com/photo-1611270629569-8b357cb88da9?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/pla-chon-lui-suan.webp"
 prepTime: "PT20M"
 cookTime: "PT15M"
 totalTime: "PT35M"

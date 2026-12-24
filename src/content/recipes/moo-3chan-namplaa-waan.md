@@ -1,7 +1,7 @@
 ---
 title: "หมูสามชั้นทอดกรอบคั่วน้ำปลาหวาน สูตรกรอบกรุบ หวานเค็มลงตัว"
 description: "สูตรหมูสามชั้นทอดกรอบคั่วน้ำปลาหวาน ของกินเล่นรสเด็ด เปลือกกรอบในนุ่ม คาราเมลเคลือบทั่ว"
-image: "https://cms.dmpcdn.com/food/2021/12/01/a3464c60-5274-11ec-b60d-71a2549d5a43_webp_original.jpg"
+image: "/home-cooking-recipes/images/covers/moo-3chan-namplaa-waan.webp"
 prepTime: "PT15M"
 cookTime: "PT25M"
 totalTime: "PT40M"

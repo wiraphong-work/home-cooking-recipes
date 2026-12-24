@@ -1,7 +1,7 @@
 ---
 title: "แสร้งว่ากุ้ง สูตรชาววังโบราณ เปรี้ยวเค็มหวานครบรส กินกับผักสด"
 description: "อาหารชาววังโบราณ ยำกุ้งสดกับเครื่องเปรี้ยวเค็มหวาน หอมตะไคร้ ขิงอ่อน เสิร์ฟพร้อมผักสดและถั่วลิสงคั่ว"
-image: "https://images.unsplash.com/photo-1611270629569-8b357cb88da9?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/saeng-wa-goong.webp"
 prepTime: "PT20M"
 cookTime: "PT10M"
 totalTime: "PT30M"

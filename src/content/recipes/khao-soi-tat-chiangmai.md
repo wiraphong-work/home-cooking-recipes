@@ -1,7 +1,7 @@
 ---
 title: "ข้าวซอยตัด ขนมหวานเชียงใหม่ สูตรกรอบเหนียวพอดี หอมงาดำ"
 description: "ข้าวซอยตัด ขนมพื้นเมืองเชียงใหม่สูตรโบราณ ทำจากแป้งข้าวเหนียว น้ำตาลปี๊บ และงาดำคั่ว เคี่ยวจนเหนียว ตัดเป็นชิ้นพอดีคำ รสหวานหอมและกินคู่กับชาร้อน อร่อยไม่เลี่ยน"
-image: "https://images.unsplash.com/photo-1626197031507-c17099753214?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/khao-soi-tat-chiangmai.webp"
 prepTime: "PT15M"
 cookTime: "PT40M"
 totalTime: "PT55M"

@@ -1,7 +1,7 @@
 ---
 title: "ผัดพริกแกงปลาดุกฟู กรอบนอกนุ่มในรสจัด"
 description: "สูตรผัดพริกแกงปลาดุกฟูทอดกรอบ ผัดกับพริกแกงเผ็ดและถั่วฝักยาว เผ็ดหอมจัดจ้าน เสิร์ฟกับข้าวสวยร้อน"
-image: "https://images.unsplash.com/photo-1625938144755-652e08e359b7?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/pad-prik-gaeng-pla-duk.webp"
 prepTime: "PT10M"
 cookTime: "PT15M"
 totalTime: "PT25M"

@@ -1,7 +1,7 @@
 ---
 title: "ขนมเบื้องไทยโบราณ ไส้หวานฝอยทอง สูตรแป้งกรอบนานไม่นิ่ม"
 description: "วิธีทำขนมเบื้องไทยไส้หวานสไตล์โบราณ แป้งบางกรอบ ครีมข้นนุ่ม โรยฝอยทอง หอมกลิ่นมะพร้าวคั่ว"
-image: "https://images.unsplash.com/photo-1626197031507-c17099753214?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/khanom-buang-thai.webp"
 prepTime: "PT30M"
 cookTime: "PT30M"
 totalTime: "PT1H"

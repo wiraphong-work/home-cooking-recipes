@@ -1,7 +1,7 @@
 ---
 title: "ยำตะไคร้กุ้งสด สูตรน้ำยำเด็ด ตะไคร้หอมจรุง รสเปรี้ยวเผ็ดสะใจ"
 description: "สูตรยำตะไคร้กุ้งต้ม ตะไคร้ซอยบางกรุบ น้ำยำกลมกล่อม กินกับข้าวสวยอร่อยลืม"
-image: "https://cms.dmpcdn.com/food/2025/12/30/f61df170-e52a-11f0-aad2-a56bf4753b7b_webp_original.webp"
+image: "/home-cooking-recipes/images/covers/yum-takrai-goong.webp"
 prepTime: "PT15M"
 cookTime: "PT5M"
 totalTime: "PT20M"

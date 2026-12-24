@@ -1,7 +1,7 @@
 ---
 title: "ขนมโตเกียวไส้คัสตาร์ดไข่เค็ม สูตรหน้าโรงเรียน"
 description: "ขนมโตเกียวแป้งบางนุ่ม ไส้คัสตาร์ดไข่เค็มหอมมัน เคล็ดลับให้ม้วนไม่แตกและไส้ไม่ทะลัก"
-image: "https://images.unsplash.com/photo-1606471191009-63994c53433b?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/khanom-tokyo.webp"
 prepTime: "PT20M"
 cookTime: "PT15M"
 totalTime: "PT35M"

@@ -1,7 +1,7 @@
 ---
 title: "ข้าวหมูแดง สูตรน้ำราดเอง หมูแดงย่างหอมหวาน เคล็ดลับน้ำราดข้นเหนียวสีแดงเข้มแบบเจ้าดัง"
 description: "สูตรข้าวหมูแดงร้านดังทำเองที่บ้านง่ายๆ หมูสันคอหมักซอสหอยเทียนซิวจีน ย่างขอบไหม้หอม ราดด้วยน้ำราดสูตรลับเคี่ยวจากกระดูกหมูข้นเหนียว เสิร์ฟกับข้าวสวยร้อนๆ ไข่ต้มและแตงกวา"
-image: "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/khao-moo-daeng-namrad.webp"
 prepTime: "PT45M"
 cookTime: "PT35M"
 totalTime: "PT80M"

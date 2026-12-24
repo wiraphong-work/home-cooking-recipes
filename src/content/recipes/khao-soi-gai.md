@@ -1,7 +1,7 @@
 ---
 title: "ข้าวซอยไก่ สูตรเชียงใหม่ น้ำกะทิข้น เส้นกรอบโปะหน้า"
 description: "สูตรข้าวซอยไก่แบบเชียงใหม่ น้ำแกงกะทิข้นเข้มข้น เส้นบะหมี่นุ่ม โปะด้วยเส้นทอดกรอบ เคียงผักดองและหอมแดง"
-image: "https://images.unsplash.com/photo-1632778149955-e80f8ceca2e8?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/khao-soi-gai.webp"
 prepTime: "PT15M"
 cookTime: "PT30M"
 totalTime: "PT45M"

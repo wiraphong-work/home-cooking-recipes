@@ -1,7 +1,7 @@
 ---
 title: "กระเพาะปลาน้ำแดง สูตรเยาวราช หอมเครื่องเทศพะโล้ ไก่ฉีกเห็ดหอม"
 description: "กระเพาะปลาน้ำแดงสูตรเยาวราช น้ำซุปข้นหวานเค็มกลมกล่อม ไก่ฉีก เห็ดหอม กระเพาะปลานุ่ม โรยพริกไทย หอมเจียว"
-image: "https://images.unsplash.com/photo-1604908554007-ed1bd11051ec?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/krapor-pla-nam-daeng.webp"
 prepTime: "PT20M"
 cookTime: "PT45M"
 totalTime: "PT65M"

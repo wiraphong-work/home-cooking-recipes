@@ -1,7 +1,7 @@
 ---
 title: "ก๋วยเตี๋ยวลุยสวนหมูสับ สูตรคลีนทำเอง รสจัดจ้าน"
 description: "ก๋วยเตี๋ยวลุยสวนสูตรห่อแผ่นเส้นใหญ่ใส่ผักสมุนไพร จิ้มน้ำจิ้มแจ่วเปรี้ยวจัด เมนูคลีนทำง่ายภายใน 25 นาที"
-image: "https://images.unsplash.com/photo-1626804475297-41608ea09aeb?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/guay-tiew-lui-suan.webp"
 prepTime: "PT15M"
 cookTime: "PT10M"
 totalTime: "PT25M"

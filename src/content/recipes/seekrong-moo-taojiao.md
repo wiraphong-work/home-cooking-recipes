@@ -1,7 +1,7 @@
 ---
 title: "ซี่โครงหมูอบเต้าเจี้ยว สูตรกลมกล่อมหอมเครื่องเทศจีน อบจนเปื่อย"
 description: "สูตรซี่โครงหมูอบเต้าเจี้ยวฉบับโฮมเมด เนื้อนุ่มถึงกระดูก ซอสเข้มข้น ทำง่ายในหม้อเดียว"
-image: "https://cms.dmpcdn.com/food/2023/08/02/dca15500-30f7-11ee-a460-b19a39a110be_webp_original.webp"
+image: "/home-cooking-recipes/images/covers/seekrong-moo-taojiao.webp"
 prepTime: "PT15M"
 cookTime: "PT60M"
 totalTime: "PT75M"

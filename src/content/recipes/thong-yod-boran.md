@@ -1,7 +1,7 @@
 ---
 title: "ทองหยอด ขนมไทยมงคล สูตรไข่แดงเป็ดล้วน เคล็ดลับหยอดกลม"
 description: "ทองหยอดสีทองอร่ามแบบดั้งเดิม กลมเรียบเงา ไข่แดงนุ่มชุ่มฉ่ำน้ำเชื่อม หอมกลิ่นใบเตยและน้ำลอยดอกมะลิ"
-image: "https://images.unsplash.com/photo-1601567080437-2bdc1c43cb96?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/thong-yod-boran.webp"
 prepTime: "PT25M"
 cookTime: "PT35M"
 totalTime: "PT60M"

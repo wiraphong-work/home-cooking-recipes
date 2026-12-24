@@ -1,7 +1,7 @@
 ---
 title: "ไก่ผัดขิงอ่อน สูตรเห็ดหูหนูดำคู่ขิงสับฝอย น้ำมันงาตัดท้าย หอมจมูกตั้งแต่ไฟแรก"
 description: "สูตรไก่ผัดขิงสไตล์ภัตตาคาร ขิงอ่อนซอยฝอยเยอะใจ ผสมเห็ดหูหนูดำกับเห็ดฟาง ผัดไฟแรงเร็วๆ ปรุงด้วยซีอิ๊วขาว น้ำมันหอย และน้ำมันงา หอมขิงทะลุจมูกตั้งแต่ตักเสิร์ฟ"
-image: "https://images.unsplash.com/photo-1559314809-0d155014e29e?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/gai-pad-king.webp"
 prepTime: "PT15M"
 cookTime: "PT12M"
 totalTime: "PT27M"

@@ -1,7 +1,7 @@
 ---
 title: "ข้าวหน้าเป็ดย่าง สูตรน้ำพะโล้ข้นหวาน หนังกรอบ"
 description: "ข้าวหน้าเป็ดย่างหนังกรอบ ราดน้ำพะโล้สูตรสมุนไพรจีน 5 ชนิด หอมหวานเข้มข้น ทำกินเองได้ที่บ้าน"
-image: "https://images.unsplash.com/photo-1559314809-0d155014e29e?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/khao-na-ped-yang.webp"
 prepTime: "PT20M"
 cookTime: "PT90M"
 totalTime: "PT110M"

@@ -1,7 +1,7 @@
 ---
 title: "ราดหน้าหมูนุ่ม น้ำซอสข้น เส้นใหญ่หอมกระทะ"
 description: "สูตรราดหน้าหมูนุ่มหมักเปื่อย น้ำซอสข้นเข้มข้น เส้นใหญ่หอมกระทะ คะน้ากรอบเขียว เป็นเมนูจานเดียวอิ่มยาว"
-image: "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/rad-na-moo.webp"
 prepTime: "PT15M"
 cookTime: "PT15M"
 totalTime: "PT30M"

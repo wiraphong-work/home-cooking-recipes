@@ -1,7 +1,7 @@
 ---
 title: "ขนมจีนน้ำยาปลาช่อน สูตรกลาง น้ำกะทิข้น เครื่องแกงหอม"
 description: "สูตรขนมจีนน้ำยาปลาช่อนแบบภาคกลาง น้ำกะทิข้น เครื่องแกงหอมเข้มข้น เนื้อปลาฉีกฝอย เคียงผักสดและไข่ต้ม"
-image: "https://images.unsplash.com/photo-1604908554007-ed1bd11051ec?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/khanom-jeen-namya.webp"
 prepTime: "PT30M"
 cookTime: "PT45M"
 totalTime: "PT1H15M"

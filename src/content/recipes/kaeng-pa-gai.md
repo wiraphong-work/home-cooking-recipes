@@ -1,7 +1,7 @@
 ---
 title: "แกงป่าไก่ สูตรไม่ใส่กะทิ เผ็ดร้อนหอมสมุนไพรแบบโบราณ"
 description: "สูตรแกงป่าไก่ใส่กระชาย ใบยี่หร่า รสเผ็ดร้อนจัดจ้าน น้ำแกงใสไม่เลี่ยน ทำได้ใน 40 นาที"
-image: "https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/kaeng-pa-gai.webp"
 prepTime: "PT15M"
 cookTime: "PT25M"
 totalTime: "PT40M"

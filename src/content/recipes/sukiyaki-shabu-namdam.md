@@ -1,7 +1,7 @@
 ---
 title: "สุกี้ญี่ปุ่น ชาบูน้ำดำ สูตรน้ำซุปเข้มข้น ปาร์ตี้ที่บ้านได้บรรยากาศร้านดัง"
 description: "สูตรสุกี้ยากี้ญี่ปุ่นชาบูน้ำดำ น้ำซุปโชยุมิรินหอมกลมกล่อม กินกับเนื้อสไลด์เด็ดสุดในบ้าน"
-image: "https://cms.dmpcdn.com/food/2020/07/21/e7bed950-cb09-11ea-b23b-2ff555190ad0_original.jpg"
+image: "/home-cooking-recipes/images/covers/sukiyaki-shabu-namdam.webp"
 prepTime: "PT30M"
 cookTime: "PT15M"
 totalTime: "PT45M"

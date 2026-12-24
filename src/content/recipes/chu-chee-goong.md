@@ -1,7 +1,7 @@
 ---
 title: "ฉู่ฉี่กุ้งกะทิข้น สูตรพริกแกงโฮมเมดหอมเข้ม"
 description: "ฉู่ฉี่กุ้งแม่น้ำตัวโตราดน้ำพริกแกงผัดกะทิจนเด้งแตกมัน หอมใบมะกรูดฉีก รสเค็ม-หวาน-มัน เข้มข้นแบบสูตรชาววัง"
-image: "https://images.unsplash.com/photo-1611270629569-8b357cb88da9?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/chu-chee-goong.webp"
 prepTime: "PT15M"
 cookTime: "PT15M"
 totalTime: "PT30M"

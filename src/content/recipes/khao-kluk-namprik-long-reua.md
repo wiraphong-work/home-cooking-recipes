@@ -1,7 +1,7 @@
 ---
 title: "ข้าวคลุกน้ำพริกลงเรือ สูตรชาววัง หมูหวานหมูฝอย ไข่หวาน รสกลมกล่อมโบราณ"
 description: "สูตรน้ำพริกลงเรือชาววังโบราณ ตำน้ำพริกกะปิเข้มข้น คลุกข้าวสวยกับเครื่องเคียง 7 อย่าง หมูหวาน หมูฝอย ไข่ฝอย กุ้งแห้ง มะม่วงดิบซอย รสกลมกล่อมหวานเค็มเปรี้ยวเผ็ดเข้ากัน"
-image: "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/khao-kluk-namprik-long-reua.webp"
 prepTime: "PT40M"
 cookTime: "PT30M"
 totalTime: "PT70M"

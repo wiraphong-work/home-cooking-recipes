@@ -1,7 +1,7 @@
 ---
 title: "กุ้งคั่วพริกเกลือ สูตรร้านอาหารจีน หอมกระเทียม กรอบนอกหวานใน"
 description: "สูตรกุ้งคั่วพริกเกลือ เคล็ดลับทอดกุ้งให้กรอบ คลุกเครื่องปรุงเข้มข้น ทำง่าย 20 นาทีเสร็จ"
-image: "https://cms.dmpcdn.com/food/2025/12/30/f2668ec0-e52a-11f0-bebf-310d7f6da28d_webp_original.webp"
+image: "/home-cooking-recipes/images/covers/goong-kua-prik-gluea.webp"
 prepTime: "PT10M"
 cookTime: "PT10M"
 totalTime: "PT20M"

@@ -1,7 +1,7 @@
 ---
 title: "ข้าวผัดปูเนื้อแน่น สูตรห้องอาหาร ข้าวร่วน หอมกระทะ"
 description: "สูตรข้าวผัดปูแบบห้องอาหารจีน เนื้อปูชิ้นใหญ่ ข้าวร่วนเรียงเม็ด หอมกลิ่นกระทะ ปรุงรสกลมกล่อมไม่นัวมาก"
-image: "https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/khao-pad-poo.webp"
 prepTime: "PT10M"
 cookTime: "PT8M"
 totalTime: "PT18M"

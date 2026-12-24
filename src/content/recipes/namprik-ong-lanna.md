@@ -1,7 +1,7 @@
 ---
 title: "น้ำพริกอ่องเชียงใหม่ สูตรแม่บ้านล้านนา หอมพริกแห้งเข้มข้น เสิร์ฟกับผักลวก"
 description: "สูตรน้ำพริกอ่องสไตล์เหนือแท้ๆ ใช้หมูสับ มะเขือเทศลูกเล็ก เคี่ยวให้งวด หอมเข้ม กินกับแคบหมูและผักสด"
-image: "https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/namprik-ong-lanna.webp"
 prepTime: "PT15M"
 cookTime: "PT30M"
 totalTime: "PT45M"

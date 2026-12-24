@@ -1,7 +1,7 @@
 ---
 title: "แกงเทโพหมูสามชั้นผักบุ้งจีน สูตรชาววังกะทิหอม"
 description: "แกงเทโพสไตล์ชาววัง หมูสามชั้นนุ่ม ผักบุ้งเขียวสด น้ำแกงข้นกะทิหอมพริกแกงเผ็ดเข้มแบบดั้งเดิม"
-image: "https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/kaeng-tay-po-moo.webp"
 prepTime: "PT15M"
 cookTime: "PT45M"
 totalTime: "PT60M"

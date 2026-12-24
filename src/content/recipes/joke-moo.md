@@ -1,7 +1,7 @@
 ---
 title: "โจ๊กหมูสับ ไข่ลวก ขิงซอย เมนูเช้าอุ่นท้อง"
 description: "สูตรโจ๊กหมูสับเข้มข้น ข้าวเปื่อยเป็นแป้ง หมูนุ่มฉ่ำ ไข่ลวกร้อนๆ โรยขิงซอย ต้นหอม กระเทียมเจียว"
-image: "https://images.unsplash.com/photo-1604908554007-ed1bd11051ec?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/joke-moo.webp"
 prepTime: "PT5M"
 cookTime: "PT45M"
 totalTime: "PT50M"

@@ -1,7 +1,7 @@
 ---
 title: "ทอดมันข้าวโพด สูตรร้านดัง กรอบฟูข้างนอก หวานฉ่ำข้างใน หอมพริกแกงไม่อมน้ำมัน"
 description: "สูตรทอดมันข้าวโพดสไตล์ร้านดัง เนื้อในหวานฉ่ำจากข้าวโพดสดข้างนอกกรอบโปร่งสีทองสวย หอมพริกแกงเผ็ดอ่อนๆ เคล็ดลับใช้แป้ง 2 ชนิดและทอดสองรอบ"
-image: "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/thod-mun-khao-pod.webp"
 prepTime: "PT15M"
 cookTime: "PT15M"
 totalTime: "PT30M"

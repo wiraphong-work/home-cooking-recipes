@@ -1,7 +1,7 @@
 ---
 title: "กุ้งหวาน สูตรโบราณรสมือแม่ ของกินคู่ขนมจีนน้ำพริก"
 description: "กุ้งผัดหวานสีน้ำตาลแดงเงาวับ เคี่ยวกับน้ำตาลปี๊บจนเหนียวเคลือบตัวกุ้ง รสเค็มหวานกลมกล่อม กินกับขนมจีน หรือข้าวสวยร้อนๆ ก็อร่อย"
-image: "https://images.unsplash.com/photo-1611270629569-8b357cb88da9?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/goong-waan.webp"
 prepTime: "PT10M"
 cookTime: "PT20M"
 totalTime: "PT30M"

@@ -1,7 +1,7 @@
 ---
 title: "ขนมหม้อแกงเผือก สูตรชาววัง หน้าหอมเกรียม เนื้อนุ่มหวานมันลงตัว"
 description: "ขนมหม้อแกงเผือกสูตรชาววัง เนื้อในนุ่มหอมเผือก หน้าหอมเจียวกรอบเกรียม รสชาติหวานมันกลมกล่อม ขนมไทยโบราณที่ทำเองได้ที่บ้าน"
-image: "https://images.unsplash.com/photo-1606471191009-63994c53433b?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/khanom-mor-kaeng-puak.webp"
 prepTime: "PT30M"
 cookTime: "PT60M"
 totalTime: "PT90M"

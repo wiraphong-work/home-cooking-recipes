@@ -1,7 +1,7 @@
 ---
 title: "ปลาหมึกย่างจิ้มแจ่ว สูตรเนื้อนุ่มไม่เหนียว หอมเครื่องเทศ"
 description: "ปลาหมึกย่างหมักเครื่องเทศหอม ๆ เนื้อนุ่มไม่เหนียวเหมือนยาง จิ้มแจ่วอีสานเปรี้ยวเค็มเผ็ดสะใจ เปิดร้านได้เลย"
-image: "https://images.unsplash.com/photo-1611270629569-8b357cb88da9?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/pla-muek-yang-jim-jaew.webp"
 prepTime: "PT20M"
 cookTime: "PT15M"
 totalTime: "PT35M"

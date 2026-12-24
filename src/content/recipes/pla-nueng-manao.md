@@ -1,7 +1,7 @@
 ---
 title: "ปลากะพงนึ่งมะนาว สูตรร้านซีฟู้ด เปรี้ยวเผ็ดถึงเครื่อง"
 description: "ปลานึ่งมะนาวเนื้อนุ่มฉ่ำ ราดน้ำจิ้มซีฟู้ดเปรี้ยวเผ็ด หอมกระเทียมและตะไคร้ ทำง่ายเหมือนกินที่ร้าน"
-image: "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/pla-nueng-manao.webp"
 prepTime: "PT15M"
 cookTime: "PT15M"
 totalTime: "PT30M"

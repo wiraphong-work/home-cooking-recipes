@@ -1,7 +1,7 @@
 ---
 title: "แหนมทอดสมุนไพร สูตรอีสาน กรอบนอกนุ่มใน เปรี้ยวเผ็ดหอมขิงข่า"
 description: "แหนมทอดสูตรอีสาน ผสมข้าวคั่วและสมุนไพรแบบลาบ ทอดจนกรอบนอกนุ่มใน รสเปรี้ยวเผ็ดจัดจ้าน หอมขิง ข่า ตะไคร้ ทานคู่ผักสดและขนมจีน"
-image: "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/naem-tod-isan-prik.webp"
 prepTime: "PT20M"
 cookTime: "PT15M"
 totalTime: "PT35M"

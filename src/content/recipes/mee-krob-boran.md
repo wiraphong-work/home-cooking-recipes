@@ -1,7 +1,7 @@
 ---
 title: "หมี่กรอบโบราณ สูตรสามรส น้ำส้มซ่ารสจัดจ้าน เส้นกรอบไม่อมน้ำ"
 description: "สูตรหมี่กรอบโบราณตำรับชาววัง เส้นหมี่ทอดกรอบฟู คลุกซอสสามรสเปรี้ยวหวานเค็ม กลิ่นส้มซ่าและน้ำมะนาว โรยกุ้ย ใบมะกรูด และไข่ฝอย"
-image: "https://images.unsplash.com/photo-1559314809-0d155014e29e?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/mee-krob-boran.webp"
 prepTime: "PT30M"
 cookTime: "PT25M"
 totalTime: "PT55M"

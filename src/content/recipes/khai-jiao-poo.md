@@ -1,7 +1,7 @@
 ---
 title: "ไข่เจียวปูก้อน สูตรกรอบนอกนุ่มใน เนื้อปูแน่น ทำเองได้ง่ายๆ ที่บ้าน"
 description: "สูตรไข่เจียวปูก้อนสไตล์ร้านทิพย์สมัย เนื้อปูแน่นเต็มคำ ไข่กรอบฟู ของเด็ดเสาร์อาทิตย์"
-image: "https://cms.dmpcdn.com/food/2022/11/08/84874050-5f42-11ed-b944-3163807b764e_webp_original.jpg"
+image: "/home-cooking-recipes/images/covers/khai-jiao-poo.webp"
 prepTime: "PT10M"
 cookTime: "PT10M"
 totalTime: "PT20M"

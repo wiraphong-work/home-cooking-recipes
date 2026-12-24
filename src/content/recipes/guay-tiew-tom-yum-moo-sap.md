@@ -1,7 +1,7 @@
 ---
 title: "ก๋วยเตี๋ยวต้มยำหมูสับ น้ำใสน้ำข้น สูตรร้านดังเปรี้ยวเผ็ดจัดจ้าน"
 description: "ก๋วยเตี๋ยวต้มยำหมูสับน้ำข้น รสจัดจ้านครบเปรี้ยว เผ็ด เค็ม หวาน ใส่ลูกชิ้นหมูและถั่วลิสง เคล็ดลับน้ำซุปหอมตะไคร้ใบมะกรูด"
-image: "https://images.unsplash.com/photo-1626804475297-41608ea09aeb?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/guay-tiew-tom-yum-moo-sap.webp"
 prepTime: "PT15M"
 cookTime: "PT20M"
 totalTime: "PT35M"

@@ -1,7 +1,7 @@
 ---
 title: "ปอเปี๊ยะสดกุ้งซอสน้ำพริกเผา สูตรเวียดนามฟิวชั่นไทย"
 description: "ปอเปี๊ยะสดห่อแผ่นแป้งใส กรุบกุ้งสด เส้นบุ้น ผักสลัดสีสด สะระแหน่หอม จิ้มซอสน้ำพริกเผาผสมถั่วลิสงเข้มข้น เมนูเย็นสบายกินไม่อ้วน"
-image: "https://images.unsplash.com/photo-1626804475297-41608ea09aeb?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/popia-sod-goong.webp"
 prepTime: "PT20M"
 cookTime: "PT10M"
 totalTime: "PT30M"

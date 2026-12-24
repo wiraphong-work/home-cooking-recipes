@@ -1,7 +1,7 @@
 ---
 title: "ข้าวจี่อีสาน สูตรชุบไข่ปิ้งเตาถ่าน หอมเกรียมแบบดั้งเดิม"
 description: "ข้าวจี่อีสานปิ้งเตาถ่าน ชุบไข่ทาเกลือเล็กน้อย หอมหวานเกรียมขอบกรอบใน นุ่ม กินแกล้มกาแฟร้อน"
-image: "https://images.unsplash.com/photo-1559314809-0d155014e29e?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/khao-jee-isan.webp"
 prepTime: "PT10M"
 cookTime: "PT15M"
 totalTime: "PT25M"

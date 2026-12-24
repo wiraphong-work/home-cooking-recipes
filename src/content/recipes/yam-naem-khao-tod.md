@@ -1,7 +1,7 @@
 ---
 title: "ยำแหนมข้าวทอด สูตรอีสาน ข้าวกรอบสีเหลือง แหนมเปรี้ยวเผ็ดแซ่บ"
 description: "ยำแหนมข้าวทอดสูตรอีสาน ข้าวทอดสีเหลืองทองกรอบนาน คลุกกับแหนมเปรี้ยว ถั่วลิสง พริกแห้งทอด รสจัดจ้านครบทั้งเปรี้ยวเผ็ดเค็มหวาน"
-image: "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/yam-naem-khao-tod.webp"
 prepTime: "PT20M"
 cookTime: "PT15M"
 totalTime: "PT35M"

@@ -1,7 +1,7 @@
 ---
 title: "โอเลี้ยงโบราณ สูตรร้านกาแฟ คั่วถั่วเองหอมเข้ม"
 description: "โอเลี้ยงสูตรร้านกาแฟไทยโบราณ หอมกลิ่นข้าวคั่วและงา รสเข้มหวานมัน ดื่มเย็นๆ ในวันร้อนๆ ชื่นใจสุดๆ"
-image: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/oliang-boran.webp"
 prepTime: "PT10M"
 cookTime: "PT15M"
 totalTime: "PT25M"

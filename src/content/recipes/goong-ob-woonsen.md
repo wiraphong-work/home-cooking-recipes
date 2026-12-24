@@ -1,7 +1,7 @@
 ---
 title: "กุ้งอบวุ้นเส้น สูตรกระทะเดียว วุ้นเส้นซับซอสเข้มข้น หอมขิงเครื่องเทศจีน"
 description: "สูตรกุ้งอบวุ้นเส้นในกระทะแบบไม่ต้องอบ วุ้นเส้นเหนียวนุ่มซับซอสเต็มๆ หอมขิงน้ำมันงา"
-image: "https://cms.dmpcdn.com/food/2025/12/30/36186f70-e554-11f0-bebf-310d7f6da28d_webp_original.webp"
+image: "/home-cooking-recipes/images/covers/goong-ob-woonsen.webp"
 prepTime: "PT20M"
 cookTime: "PT25M"
 totalTime: "PT45M"

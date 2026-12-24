@@ -1,7 +1,7 @@
 ---
 title: "กุ้งอบเกลือ สูตรกุ้งแม่น้ำ เกลือสมุนไพร หอมตะไคร้ใบเตย"
 description: "สูตรกุ้งอบเกลือร้านอาหารทะเล เปลือกกรอบ เนื้อหวานฉ่ำ หอมตะไคร้ใบเตยเต็มเกลือ"
-image: "https://images.unsplash.com/photo-1611270629569-8b357cb88da9?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/goong-ob-gluea.webp"
 prepTime: "PT15M"
 cookTime: "PT25M"
 totalTime: "PT40M"

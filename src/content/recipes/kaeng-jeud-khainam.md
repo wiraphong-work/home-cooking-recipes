@@ -1,7 +1,7 @@
 ---
 title: "แกงจืดไข่น้ำสไตล์ญี่ปุ่น สูตรน้ำซุปใส วากาเมะนุ่มๆ ซดคล่องคอ"
 description: "สูตรไข่น้ำสไตล์ญี่ปุ่น ใช้ซุปโยเซนาเบะ ใส่สาหร่ายวากาเมะ เต้าหู้อ่อน เมนูง่ายรสนุ่ม"
-image: "https://cms.dmpcdn.com/food/2025/12/30/397507f0-e554-11f0-bebf-310d7f6da28d_webp_original.webp"
+image: "/home-cooking-recipes/images/covers/kaeng-jeud-khainam.webp"
 prepTime: "PT5M"
 cookTime: "PT10M"
 totalTime: "PT15M"

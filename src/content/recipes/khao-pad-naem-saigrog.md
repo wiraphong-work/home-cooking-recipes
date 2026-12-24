@@ -1,7 +1,7 @@
 ---
 title: "ข้าวผัดแหนมไส้กรอกอีสาน สูตรเปรี้ยวจี๊ดหอมกระเทียม"
 description: "ข้าวผัดแหนมและไส้กรอกอีสาน รสเปรี้ยวจัดจ้านธรรมชาติ หอมกระเทียมเจียว เสิร์ฟพร้อมพริกขี้หนูสวน ขิงสด และต้นหอม"
-image: "https://images.unsplash.com/photo-1559314809-0d155014e29e?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/khao-pad-naem-saigrog.webp"
 prepTime: "PT15M"
 cookTime: "PT15M"
 totalTime: "PT30M"

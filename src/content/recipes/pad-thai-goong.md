@@ -1,7 +1,7 @@
 ---
 title: "ผัดไทยกุ้งสด สูตรร้านดัง เส้นนุ่ม รสกลมกล่อม"
 description: "สูตรผัดไทยกุ้งสดทำเองที่บ้าน เส้นนุ่ม รสเปรี้ยวหวานเค็มกลมกล่อม กุ้งสดเด้ง พร้อมสูตรน้ำผัดไทยเข้มข้น"
-image: "https://images.unsplash.com/photo-1559314809-0d155014e29e?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/pad-thai-goong.webp"
 prepTime: "PT15M"
 cookTime: "PT15M"
 totalTime: "PT30M"

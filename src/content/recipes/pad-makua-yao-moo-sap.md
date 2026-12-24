@@ -1,7 +1,7 @@
 ---
 title: "ผัดมะเขือยาวหมูสับเต้าเจี้ยว สูตรร้านอาหารตามสั่ง"
 description: "ผัดมะเขือยาวหมูสับใส่เต้าเจี้ยว หอมกระเทียม รสนัวกลมกล่อม มะเขือนุ่มไม่ดำคล้ำ ทำง่าย 20 นาที"
-image: "https://images.unsplash.com/photo-1574484284002-952d92456975?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/pad-makua-yao-moo-sap.webp"
 prepTime: "PT10M"
 cookTime: "PT15M"
 totalTime: "PT25M"

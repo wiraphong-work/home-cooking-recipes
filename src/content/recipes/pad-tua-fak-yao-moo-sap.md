@@ -1,7 +1,7 @@
 ---
 title: "ผัดถั่วฝักยาวหมูสับใส่ไข่ สูตรง่ายๆ 10 นาทีเสร็จ"
 description: "สูตรผัดถั่วฝักยาวกรอบหวาน หมูสับฉ่ำ ไข่เยิ้มกลมกล่อม ทำง่ายเป็นกับข้าวสุดคุ้ม"
-image: "https://images.unsplash.com/photo-1559314809-0d155014e29e?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/pad-tua-fak-yao-moo-sap.webp"
 prepTime: "PT10M"
 cookTime: "PT10M"
 totalTime: "PT20M"

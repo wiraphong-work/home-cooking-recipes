@@ -1,7 +1,7 @@
 ---
 title: "ถั่วแขกผัดพริกเกลือ สูตรเมนูโต๊ะจีน กรอบนอกหวานใน"
 description: "สูตรถั่วแขกผัดพริกเกลือใส่ไก่ ชุบแป้งทอดให้กรอบ ผัดเครื่องหอมร้านอาหารจีน"
-image: "https://cms.dmpcdn.com/food/2020/07/27/8a8d6af0-cfb7-11ea-81db-d9fea682a09c_original.jpg"
+image: "/home-cooking-recipes/images/covers/tua-kaek-prik-gluea.webp"
 prepTime: "PT15M"
 cookTime: "PT15M"
 totalTime: "PT30M"

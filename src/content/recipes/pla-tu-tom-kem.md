@@ -1,7 +1,7 @@
 ---
 title: "ปลาทูต้มเค็ม สูตรโบราณคุณยาย เก็บได้นาน รสชาติเข้มข้น"
 description: "ปลาทูต้มเค็มสีน้ำตาลเข้ม เคี่ยวนานจนกระดูกนุ่ม รสเค็มหวานกลมกล่อม ใส่น้ำตาลปี๊บและซีอิ๊วดำ เก็บใส่ตู้เย็นกินได้ทั้งสัปดาห์ กับข้าวต้มก็ดี กับข้าวสวยก็เริ่ด"
-image: "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/pla-tu-tom-kem.webp"
 prepTime: "PT15M"
 cookTime: "PT90M"
 totalTime: "PT1H45M"

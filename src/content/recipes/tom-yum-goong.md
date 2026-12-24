@@ -1,7 +1,7 @@
 ---
 title: "ต้มยำกุ้งน้ำข้น สูตรต้นตำรับ"
 description: "ต้มยำกุ้งน้ำข้น รสเปรี้ยวเผ็ดกลมกล่อม หอมเครื่องสมุนไพร เคล็ดลับความอร่อยอยู่ที่น้ำซุปกุ้ง"
-image: "https://images.unsplash.com/photo-1569562211093-4ed0d0758f12?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/tom-yum-goong.webp"
 prepTime: "PT15M"
 cookTime: "PT25M"
 totalTime: "PT40M"

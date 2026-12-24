@@ -1,7 +1,7 @@
 ---
 title: "สังขยาฟักทอง สูตรโบราณ นุ่มหวานหอมใบเตย"
 description: "สังขยาฟักทองนึ่งสูตรโบราณ เนื้อฟักทองนุ่มหวานหอมกะทิ ไส้สังขยาเหลืองนวล หอมใบเตยกลิ่นไทยแท้ๆ"
-image: "https://images.unsplash.com/photo-1606471191009-63994c53433b?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/sangkhaya-fak-thong.webp"
 prepTime: "PT20M"
 cookTime: "PT45M"
 totalTime: "PT65M"

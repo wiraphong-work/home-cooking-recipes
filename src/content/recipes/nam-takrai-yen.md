@@ -1,7 +1,7 @@
 ---
 title: "น้ำตะไคร้เย็น สูตรหอมชื่นใจ ช่วยขับลม ลดความร้อนในร่างกาย"
 description: "เครื่องดื่มสมุนไพรไทยจากตะไคร้สด หอมสดชื่น เปรี้ยวหวานอ่อนๆ ดื่มแล้วสดชื่น ช่วยขับลมและลดความร้อนในร่างกาย"
-image: "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/nam-takrai-yen.webp"
 prepTime: "PT10M"
 cookTime: "PT15M"
 totalTime: "PT25M"

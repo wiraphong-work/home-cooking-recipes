@@ -1,7 +1,7 @@
 ---
 title: "ต้มซุปเปอร์ตีนไก่ตุ๋นยาจีน สูตรเปื่อยนุ่มถึงกระดูก ซดคล่องคอ"
 description: "สูตรต้มซุปเปอร์ตีนไก่ตุ๋นเครื่องยาจีน เปื่อยจนละลายในปาก ซดน้ำซุปอุ่นๆ บำรุงสุดๆ"
-image: "https://cms.dmpcdn.com/food/2025/12/30/387439c0-e554-11f0-944a-b70f6fbdcead_webp_original.webp"
+image: "/home-cooking-recipes/images/covers/tom-super-tin-gai.webp"
 prepTime: "PT15M"
 cookTime: "PT120M"
 totalTime: "PT135M"

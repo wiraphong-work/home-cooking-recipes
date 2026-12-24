@@ -1,7 +1,7 @@
 ---
 title: "ปอเปี๊ยะทอด ไส้วุ้นเส้นหมูสับ กรอบนอกฉ่ำใน น้ำจิ้มบ๊วย"
 description: "สูตรปอเปี๊ยะทอดไส้วุ้นเส้นแบบดั้งเดิม หมูสับ เห็ดหอม แครอท วุ้นเส้น กรอบนอกฉ่ำใน เสิร์ฟพร้อมน้ำจิ้มบ๊วย"
-image: "https://images.unsplash.com/photo-1626804475297-41608ea09aeb?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/popia-tod.webp"
 prepTime: "PT30M"
 cookTime: "PT20M"
 totalTime: "PT50M"

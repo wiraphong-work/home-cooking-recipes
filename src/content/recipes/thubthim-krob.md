@@ -1,7 +1,7 @@
 ---
 title: "ทับทิมกรอบ น้ำกะทิหอม แห้วฉ่ำ ขนมเย็นชื่นใจ"
 description: "สูตรทับทิมกรอบแห้วชุบแป้งสีแดง กรุบฉ่ำหวาน เสิร์ฟในน้ำกะทิเย็นๆ ใส่น้ำแข็งบดและขนุนฉีก สดชื่นช่วงร้อน"
-image: "https://images.unsplash.com/photo-1601567080437-2bdc1c43cb96?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/thubthim-krob.webp"
 prepTime: "PT30M"
 cookTime: "PT15M"
 totalTime: "PT45M"

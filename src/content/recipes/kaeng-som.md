@@ -1,7 +1,7 @@
 ---
 title: "แกงส้มสูตรน้ำแกงทำขาย เข้มข้น เปรี้ยวหวาน ทำครั้งเดียวใช้ได้นาน"
 description: "สูตรน้ำแกงส้มทำขาย เคี่ยวเข้มข้นเก็บได้ ใส่ปลานิลหรือผัก รสเปรี้ยวกลมกล่อมแบบโบราณ"
-image: "https://cms.dmpcdn.com/food/2022/08/22/52bbe7a0-21ef-11ed-a76a-75bf64d33451_webp_original.jpg"
+image: "/home-cooking-recipes/images/covers/kaeng-som.webp"
 prepTime: "PT20M"
 cookTime: "PT45M"
 totalTime: "PT65M"

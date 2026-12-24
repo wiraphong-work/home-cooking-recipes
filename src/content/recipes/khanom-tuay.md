@@ -1,7 +1,7 @@
 ---
 title: "ขนมถ้วย สูตรโบราณ ตัวขนมหอมใบเตย หน้ากะทิเค็มมันไม่แตกมัน"
 description: "สูตรขนมถ้วยใบเตยแบบโบราณ ตัวขนมเขียวใสนุ่มหนึบ หน้ากะทิเค็มหอมข้นเนียนไม่แยกชั้น ทำในพิมพ์ถ้วยตะไลเล็กๆ พร้อมเคล็ดลับนึ่งให้เนื้อไม่เป็นรู"
-image: "https://images.unsplash.com/photo-1626197031507-c17099753214?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/khanom-tuay.webp"
 prepTime: "PT20M"
 cookTime: "PT25M"
 totalTime: "PT45M"

@@ -1,7 +1,7 @@
 ---
 title: "ไก่ผัดตะไคร้ สูตรไก่ฉ่ำ หอมกลิ่นสมุนไพร เมนูทำง่าย 20 นาทีเสร็จ"
 description: "สูตรไก่ผัดตะไคร้สะโพกไก่ฉ่ำนุ่ม ตะไคร้ซอยหอม พริกไทยอ่อนกรุบ ใบมะกรูดเตะจมูก"
-image: "https://cms.dmpcdn.com/food/2023/05/16/c3205cd0-f398-11ed-a4b8-35eb16056395_webp_original.jpg"
+image: "/home-cooking-recipes/images/covers/gai-pad-takrai.webp"
 prepTime: "PT10M"
 cookTime: "PT15M"
 totalTime: "PT25M"

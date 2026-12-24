@@ -1,7 +1,7 @@
 ---
 title: "ผัดถั่วงอกกุยช่ายขาวเต้าหู้หมูสับ สูตรร้านข้าวต้ม กรอบหวานสด"
 description: "สูตรผัดถั่วงอกกุยช่ายขาวเต้าหู้หมูสับ เมนูร้านข้าวต้มทำง่าย กรอบหวานเด้ง 10 นาทีเสร็จ"
-image: "https://cms.dmpcdn.com/food/2022/05/23/7d6aabc0-da7e-11ec-b832-a7871f027379_original.jpg"
+image: "/home-cooking-recipes/images/covers/pad-tua-ngok-kuichai.webp"
 prepTime: "PT10M"
 cookTime: "PT10M"
 totalTime: "PT20M"

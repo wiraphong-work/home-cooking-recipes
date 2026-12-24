@@ -1,7 +1,7 @@
 ---
 title: "น้ำพริกมะขามหมูสับ สูตรผัดแห้ง อร่อยจัดจ้าน เก็บได้นาน"
 description: "สูตรน้ำพริกมะขามอ่อนผัดหมูสับ รสจัดจ้านครบ 4 รส เก็บไว้กินได้หลายวัน"
-image: "https://cms.dmpcdn.com/food/2021/08/23/af9d9120-03f6-11ec-8ecc-6db5b2ed6d3d_original.jpg"
+image: "/home-cooking-recipes/images/covers/namprik-makham-moo.webp"
 prepTime: "PT15M"
 cookTime: "PT15M"
 totalTime: "PT30M"

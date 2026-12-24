@@ -1,7 +1,7 @@
 ---
 title: "ข้าวผัดสับปะรดกุ้ง สูตรร้านท่องเที่ยว เสิร์ฟในเปลือกสับปะรด"
 description: "สูตรข้าวผัดสับปะรดกุ้งสไตล์ร้านท่องเที่ยว เสิร์ฟในเปลือกสับปะรด ใส่ผงกะหรี่หอมเหลือง โรยเม็ดมะม่วงคั่ว ลูกเกด"
-image: "https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/khao-pad-sapparod.webp"
 prepTime: "PT20M"
 cookTime: "PT10M"
 totalTime: "PT30M"

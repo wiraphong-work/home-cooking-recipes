@@ -1,7 +1,7 @@
 ---
 title: "ขนมปังหน้าหมู สูตรร้านเก่าเยาวราช ทอดกรอบนอกนุ่มใน หน้าหมูเด้งหอมรากผักชี"
 description: "สูตรขนมปังหน้าหมูแบบร้านดังเยาวราช หน้าหมูเด้งหอมรากผักชีพริกไทย ทอดกรอบสีทองสม่ำเสมอ ขนมปังไม่อมน้ำมัน เสิร์ฟคู่น้ำจิ้มอาจาดรสเปรี้ยวหวาน"
-image: "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/khanom-pang-na-moo.webp"
 prepTime: "PT20M"
 cookTime: "PT15M"
 totalTime: "PT35M"

@@ -1,7 +1,7 @@
 ---
 title: "หมูกรอบผัดพริกเผา หวานเค็มเผ็ดนิด หอมกลิ่นพริกเผา"
 description: "สูตรหมูกรอบผัดพริกเผารสกลมกล่อมหวานเค็ม หอมพริกเผาคั่วใหม่ ใส่หอมใหญ่ผักหวานๆ เป็นเมนูเด็กกินได้ผู้ใหญ่ชอบ"
-image: "https://images.unsplash.com/photo-1633237308525-cd587cf71926?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/pad-prik-pao-moo-grob.webp"
 prepTime: "PT5M"
 cookTime: "PT10M"
 totalTime: "PT15M"

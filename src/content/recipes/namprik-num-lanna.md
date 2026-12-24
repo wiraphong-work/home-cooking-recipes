@@ -1,7 +1,7 @@
 ---
 title: "น้ำพริกหนุ่มล้านนา สูตรเชียงใหม่แท้ พริกเขียวเผาหอมไหม้ จิ้มแคบหมูและผักนึ่ง"
 description: "สูตรน้ำพริกหนุ่มแท้สไตล์ล้านนา พริกหนุ่มเขียวเผาเตาถ่านจนหอมไหม้ ตำกับกระเทียมหอมแดง ปรุงด้วยน้ำปลาร้าและน้ำมะนาวสด รสเค็มเปรี้ยวเผ็ดอ่อนๆ คู่กับแคบหมูและผักลวก"
-image: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/namprik-num-lanna.webp"
 prepTime: "PT15M"
 cookTime: "PT20M"
 totalTime: "PT35M"

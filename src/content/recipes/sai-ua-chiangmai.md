@@ -1,7 +1,7 @@
 ---
 title: "ไส้อั่วสมุนไพรเชียงใหม่ สูตรหอมเข้มแบบโบราณ"
 description: "ไส้อั่วล้านนาแท้ๆ หมักเครื่องสมุนไพรครบสูตร ตะไคร้ ใบมะกรูด ขมิ้น พริกแกงเผ็ดเหนือ ย่างไฟอ่อนๆ จนหอม กินคู่ข้าวเหนียวร้อนๆ และน้ำพริกหนุ่ม"
-image: "https://images.unsplash.com/photo-1574484284002-952d92456975?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/sai-ua-chiangmai.webp"
 prepTime: "PT30M"
 cookTime: "PT45M"
 totalTime: "PT75M"

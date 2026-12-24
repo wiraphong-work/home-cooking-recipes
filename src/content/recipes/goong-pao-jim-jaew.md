@@ -1,7 +1,7 @@
 ---
 title: "กุ้งเผาจิ้มแจ่ว สูตรริมทาง หวานเนื้อกุ้งสด"
 description: "กุ้งเผาตัวใหญ่สดๆ เนื้อหวานฉ่ำ จิ้มน้ำจิ้มแจ่วซีฟู้ดเปรี้ยวเผ็ดจัดจ้าน ทำง่ายแค่ 25 นาที เหมือนนั่งร้านริมทะเล"
-image: "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/goong-pao-jim-jaew.webp"
 prepTime: "PT15M"
 cookTime: "PT10M"
 totalTime: "PT25M"

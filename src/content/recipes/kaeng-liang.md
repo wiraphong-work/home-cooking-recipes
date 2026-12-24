@@ -1,7 +1,7 @@
 ---
 title: "แกงเลียงผักรวมกุ้งสด สูตรโบราณบำรุงน้ำนม"
 description: "แกงน้ำใสรสร้อนแรงด้วยพริกไทยขาว หอมใบแมงลัก ผักหวานเต็มชาม กินแล้วสดชื่น เหมาะกับคุณแม่ลูกอ่อน"
-image: "https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/kaeng-liang.webp"
 prepTime: "PT15M"
 cookTime: "PT15M"
 totalTime: "PT30M"

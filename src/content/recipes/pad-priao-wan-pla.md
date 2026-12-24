@@ -1,7 +1,7 @@
 ---
 title: "ผัดเปรี้ยวหวานปลาทอด สูตรร้านอาหารจีน ซอสข้นเหนียวพอดี"
 description: "สูตรผัดเปรี้ยวหวานปลาทอดกรอบ ราดซอสมะเขือเทศข้นเปรี้ยวอมหวาน ทำเองง่าย กินกับข้าวสวยอร่อย"
-image: "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/pad-priao-wan-pla.webp"
 prepTime: "PT15M"
 cookTime: "PT20M"
 totalTime: "PT35M"

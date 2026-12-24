@@ -1,7 +1,7 @@
 ---
 title: "ขนมปังสังขยาใบเตย สูตรนุ่มหอม กลิ่นใบเตยแท้"
 description: "ขนมปังนุ่ม ๆ ราดสังขยาใบเตยข้นหอม รสหวานมัน เมนูยอดฮิตสำหรับมื้อเช้าหรือของว่างยามบ่าย ทำเองได้ง่ายกว่าที่คิด"
-image: "https://images.unsplash.com/photo-1626197031507-c17099753214?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/khanom-pang-sangkhaya-baitoey.webp"
 prepTime: "PT15M"
 cookTime: "PT20M"
 totalTime: "PT35M"

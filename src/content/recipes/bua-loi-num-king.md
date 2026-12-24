@@ -1,7 +1,7 @@
 ---
 title: "บัวลอยน้ำขิง อุ่นท้อง บัวลอยฟักทอง ไข่หวาน"
 description: "สูตรบัวลอยน้ำขิงแบบโบราณ บัวลอยฟักทองสีส้มสวย เนื้อนุ่มเหนียว น้ำขิงร้อนๆ หอมหวาน ใส่ไข่หวานเป็นไข่ลวก"
-image: "https://images.unsplash.com/photo-1606471191009-63994c53433b?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/bua-loi-num-king.webp"
 prepTime: "PT30M"
 cookTime: "PT20M"
 totalTime: "PT50M"

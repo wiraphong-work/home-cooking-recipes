@@ -1,7 +1,7 @@
 ---
 title: "ลาบปลาดุกย่าง สูตรอีสาน เผ็ดร้อน หอมข้าวคั่ว ใบมะกรูดสับละเอียด"
 description: "ลาบรสจัดจ้านจากปลาดุกย่างถ่านหอมๆ คลุกข้าวคั่ว พริกป่น น้ำปลาร้า ทานคู่กับผักสดและข้าวเหนียวร้อนๆ"
-image: "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/larb-pla-duk-yang.webp"
 prepTime: "PT20M"
 cookTime: "PT20M"
 totalTime: "PT40M"

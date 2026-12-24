@@ -1,7 +1,7 @@
 ---
 title: "ผัดหน่อไม้หมูสับใบโหระพา รสจัดจ้าน เมนูประหยัดสตางค์"
 description: "ผัดหน่อไม้สดกับหมูสับ ใส่ใบโหระพากลิ่นหอม รสเผ็ดเค็มกลมกล่อม เป็นเมนูง่ายๆ ราคาประหยัด ทำเป็นกับข้าวประจำบ้านได้สบาย"
-image: "https://images.unsplash.com/photo-1559314809-0d155014e29e?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/pad-nor-mai-moo-sap.webp"
 prepTime: "PT10M"
 cookTime: "PT15M"
 totalTime: "PT25M"

@@ -1,7 +1,7 @@
 ---
 title: "กะหรี่ปั๊บไส้ไก่ สูตรแป้งกรอบ พับลายเกลียวสวย ทำกินเองง่าย"
 description: "สูตรกะหรี่ปั๊บไส้ไก่ผงกะหรี่ แป้งทอดกรอบนาน พับขอบเป็นเกลียวสวยแบบขนมโบราณ"
-image: "https://images.unsplash.com/photo-1574484284002-952d92456975?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/karipap-sai-gai.webp"
 prepTime: "PT30M"
 cookTime: "PT20M"
 totalTime: "PT50M"

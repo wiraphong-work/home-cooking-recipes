@@ -1,7 +1,7 @@
 ---
 title: "เส้นหมี่ผัดผักกระเฉดกุ้งสด เส้นเหนียวนุ่ม กระเฉดกรอบ"
 description: "สูตรเส้นหมี่ผัดผักกระเฉดกุ้งสด เส้นนุ่มหอมกระทะ กระเฉดกรอบสด เผ็ดพริกสดเล็กน้อย ทำง่ายใน 15 นาที"
-image: "https://images.unsplash.com/photo-1631898039984-fd0bcdb8b6e8?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/sen-mi-pad-pak-kachet-goong.webp"
 prepTime: "PT10M"
 cookTime: "PT5M"
 totalTime: "PT15M"

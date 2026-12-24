@@ -1,7 +1,7 @@
 ---
 title: "หมูทอดน้ำปลา สูตรหมูนุ่มทอดกรอบ ของแกล้มเด็ดประจำบ้าน"
 description: "สูตรหมูทอดน้ำปลาง่ายๆ หมูนุ่มชุ่มฉ่ำ เปลือกกรอบ จิ้มกับน้ำจิ้มแจ่วลงตัว เด็กชอบ"
-image: "https://cms.dmpcdn.com/food/2025/12/30/f5220540-e52a-11f0-bebf-310d7f6da28d_webp_original.webp"
+image: "/home-cooking-recipes/images/covers/moo-tod-namplaa.webp"
 prepTime: "PT10M"
 cookTime: "PT15M"
 totalTime: "PT25M"

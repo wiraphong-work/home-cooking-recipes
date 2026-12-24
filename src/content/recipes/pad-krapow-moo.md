@@ -1,7 +1,7 @@
 ---
 title: "ผัดกะเพราหมูสับไข่ดาว สูตรร้านข้าวแกง"
 description: "สูตรผัดกะเพราหมูสับรสจัดจ้าน หอมกะเพราเต็มๆ ทำง่าย 15 นาทีเสร็จ"
-image: "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/pad-krapow-moo.webp"
 prepTime: "PT5M"
 cookTime: "PT10M"
 totalTime: "PT15M"

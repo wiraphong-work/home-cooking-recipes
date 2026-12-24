@@ -1,7 +1,7 @@
 ---
 title: "ปลาราดสามรส ปลาทอดกรอบ ราดซอสเปรี้ยวหวานเผ็ด"
 description: "สูตรปลาทับทิมทอดกรอบราดน้ำสามรส เปรี้ยวหวานเผ็ดกลมกล่อม ปลานอกกรอบในนุ่ม เคียงผักสดให้กินคู่"
-image: "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/pla-tod-sam-rod.webp"
 prepTime: "PT15M"
 cookTime: "PT20M"
 totalTime: "PT35M"

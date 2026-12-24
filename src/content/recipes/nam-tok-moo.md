@@ -1,7 +1,7 @@
 ---
 title: "น้ำตกหมูคอย่างถ่าน สูตรอีสานแซ่บนัวข้าวคั่ว"
 description: "น้ำตกหมูคอย่างไฟอ่อนหั่นบาง คลุกน้ำมะนาว น้ำปลา ข้าวคั่ว พริกป่น โรยสะระแหน่หอมโชย รสแซ่บนัวต้นตำรับอีสาน เข้ากับเหล้าและข้าวเหนียวที่สุด"
-image: "https://images.unsplash.com/photo-1604908554007-ed1bd11051ec?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/nam-tok-moo.webp"
 prepTime: "PT15M"
 cookTime: "PT15M"
 totalTime: "PT30M"

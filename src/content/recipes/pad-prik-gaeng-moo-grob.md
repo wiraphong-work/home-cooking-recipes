@@ -1,7 +1,7 @@
 ---
 title: "ผัดพริกแกงหมูกรอบ ใส่ถั่วฝักยาว สูตรร้านอาหารตามสั่ง"
 description: "สูตรผัดพริกแกงหมูกรอบใส่ถั่วฝักยาว เผ็ดร้อนหอมเครื่องแกง หมูกรอบหนังพอง ทำได้ใน 15 นาที"
-image: "https://images.unsplash.com/photo-1567337710282-00832b415979?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/pad-prik-gaeng-moo-grob.webp"
 prepTime: "PT5M"
 cookTime: "PT10M"
 totalTime: "PT15M"

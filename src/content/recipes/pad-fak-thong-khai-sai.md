@@ -1,7 +1,7 @@
 ---
 title: "ผัดฟักทองใส่ไข่ สูตรหวานหอมเนื้อนุ่ม กินกับข้าวอร่อย"
 description: "ผัดฟักทองใส่ไข่ สูตรง่าย ๆ ทำได้ใน 20 นาที ฟักทองเนื้อนุ่ม รสหวานธรรมชาติ คลุกไข่หอม ๆ เมนูกับข้าวประจำบ้าน"
-image: "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/pad-fak-thong-khai-sai.webp"
 prepTime: "PT10M"
 cookTime: "PT15M"
 totalTime: "PT25M"

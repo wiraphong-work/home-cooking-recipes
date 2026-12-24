@@ -1,7 +1,7 @@
 ---
 title: "ผัดดอกขจรน้ำมันหอย ใส่กุ้ง สูตรผัดไฟแรง ดอกขจรกรอบหอมมัน"
 description: "ผัดดอกขจรกับกุ้งสด เคล้าด้วยน้ำมันหอย หอมกระเทียมเจียว เมนูผัดผักง่ายๆ กินกับข้าวสวยอร่อยลงตัว"
-image: "https://images.unsplash.com/photo-1559314809-0d155014e29e?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/pad-dok-kajorn-namman-hoi.webp"
 prepTime: "PT15M"
 cookTime: "PT10M"
 totalTime: "PT25M"

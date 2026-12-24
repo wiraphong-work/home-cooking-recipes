@@ -1,7 +1,7 @@
 ---
 title: "บัวลอยไข่หวาน สูตรกะทิเข้มข้น 3 สีจากธรรมชาติ"
 description: "สูตรบัวลอย 3 สี จากใบเตย ฟักทอง แก้วมังกร ใส่ไข่หวานหอมกะทิ หวานพอดี"
-image: "https://images.unsplash.com/photo-1601567080437-2bdc1c43cb96?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/bua-loi-khai-wan.webp"
 prepTime: "PT30M"
 cookTime: "PT25M"
 totalTime: "PT55M"

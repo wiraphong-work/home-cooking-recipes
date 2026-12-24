@@ -1,7 +1,7 @@
 ---
 title: "ก๋วยเตี๋ยวคั่วไก่ไข่อบ เส้นใหญ่หอมกระทะแบบเตาฟืน"
 description: "สูตรก๋วยเตี๋ยวคั่วไก่ไข่อบ เส้นใหญ่หอมกระทะ ไก่ฉีกฝอย ไข่กระทะหยาบ ปรุงรสกลมกล่อมแบบรถเข็นโบราณ"
-image: "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/guay-tiew-kua-gai.webp"
 prepTime: "PT10M"
 cookTime: "PT8M"
 totalTime: "PT18M"

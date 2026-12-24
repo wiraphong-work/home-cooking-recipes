@@ -1,7 +1,7 @@
 ---
 title: "ขนมตาล สูตรโบราณ ลูกตาลสุกแท้ หอมหวานนุ่มฟู ใช้แป้งข้าวเจ้าหมัก"
 description: "สูตรขนมตาลโบราณแท้ ใช้ลูกตาลสุกขูดสด หมักแป้งข้าวเจ้ากับน้ำตาลปี๊บข้ามคืน นึ่งในกระทงใบตองหอมกรุ่น โรยมะพร้าวขูดสดด้านบน หวานละมุนนุ่มฟูสีเหลืองทองสวย"
-image: "https://images.unsplash.com/photo-1626197031507-c17099753214?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/khanom-tan-boran.webp"
 prepTime: "PT30M"
 cookTime: "PT25M"
 totalTime: "PT12H"

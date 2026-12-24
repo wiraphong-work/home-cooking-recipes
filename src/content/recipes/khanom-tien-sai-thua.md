@@ -1,7 +1,7 @@
 ---
 title: "ขนมเทียนไส้ถั่วเขียว สูตรแป้งนุ่มเหนียว ไส้หวานมัน สำหรับงานบุญ"
 description: "ขนมไทยมงคล แป้งข้าวเหนียวห่อไส้ถั่วเขียวกวนกะทิหวานๆ ห่อด้วยใบตองรูปเจดีย์ นึ่งหอมกรุ่น เหมาะกับงานบุญ"
-image: "https://images.unsplash.com/photo-1626197031507-c17099753214?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/khanom-tien-sai-thua.webp"
 prepTime: "PT40M"
 cookTime: "PT30M"
 totalTime: "PT1H10M"

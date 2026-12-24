@@ -1,7 +1,7 @@
 ---
 title: "ขนมครก สูตรโบราณ หน้ากรอบใส้ฉ่ำ หอมกะทิใบเตย"
 description: "สูตรขนมครกแบบโบราณ หน้ากรอบสีน้ำตาล ไส้กะทิข้นมัน หอมใบเตย หวานพอดี ทำเองได้ที่บ้านด้วยกระทะขนมครก"
-image: "https://images.unsplash.com/photo-1606471191009-63994c53433b?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/khanom-krok.webp"
 prepTime: "PT15M"
 cookTime: "PT30M"
 totalTime: "PT45M"

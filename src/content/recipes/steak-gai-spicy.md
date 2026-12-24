@@ -1,7 +1,7 @@
 ---
 title: "สเต๊กไก่สไปซี่ สูตรสเต๊กไก่เผ็ด หนังกรอบเนื้อนุ่ม รสเด็ดไม่แพ้ร้านดัง"
 description: "สูตรสเต๊กไก่สะโพกเลาะกระดูก หนังกรอบเนื้อนุ่ม ผงสไปซี่หอม ซอสซิกเนเจอร์รสเผ็ดร้อน"
-image: "https://cms.dmpcdn.com/food/2021/09/27/7ef6d150-1f42-11ec-9b4b-abaa2f43fdd4_original.jpg"
+image: "/home-cooking-recipes/images/covers/steak-gai-spicy.webp"
 prepTime: "PT15M"
 cookTime: "PT15M"
 totalTime: "PT30M"

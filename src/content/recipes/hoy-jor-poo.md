@@ -1,7 +1,7 @@
 ---
 title: "หอยจ๊อปูทรงเครื่อง สูตรชาววัง เนื้อปูแน่นห่อฟองเต้าหู้"
 description: "หอยจ๊อปูสูตรชาววัง เนื้อปูม้าก้อนใหญ่ ผสมกุ้งสับและหมูสามชั้น ห่อด้วยฟองเต้าหู้แล้วทอดกรอบ"
-image: "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/hoy-jor-poo.webp"
 prepTime: "PT25M"
 cookTime: "PT15M"
 totalTime: "PT40M"

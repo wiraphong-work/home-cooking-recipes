@@ -1,7 +1,7 @@
 ---
 title: "ขนมต้มขาวต้มแดง สูตรโบราณ ไส้มะพร้าวหอมหวาน คลุกมะพร้าวขูด"
 description: "ขนมไทยโบราณกลิ่นใบเตย ไส้มะพร้าวเคี่ยวน้ำตาลปี๊บ คลุกมะพร้าวขูดสด อร่อยแบบยายทำให้กิน"
-image: "https://images.unsplash.com/photo-1606471191009-63994c53433b?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/khanom-tom-boran.webp"
 prepTime: "PT20M"
 cookTime: "PT15M"
 totalTime: "PT35M"

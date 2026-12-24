@@ -1,7 +1,7 @@
 ---
 title: "ผัดมะระจีนใส่ไข่ สูตรลดความขม กินง่าย คนไม่ชอบมะระต้องลอง"
 description: "ผัดมะระจีนกับไข่ไก่ สูตรลดความขม กรอบหวานหอม ใส่หมูสับเพิ่มความนัว เป็นกับข้าวสุขภาพที่ทำง่าย กินกับข้าวสวยร้อนๆ คล่องคอ"
-image: "https://images.unsplash.com/photo-1559314809-0d155014e29e?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/pad-mara-khai.webp"
 prepTime: "PT10M"
 cookTime: "PT12M"
 totalTime: "PT22M"

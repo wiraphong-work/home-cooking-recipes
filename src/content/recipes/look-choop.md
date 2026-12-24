@@ -1,7 +1,7 @@
 ---
 title: "ลูกชุบไทยโบราณ สูตรขนมหวานปั้นรูปผลไม้น่ารัก"
 description: "ขนมไทยโบราณงานละเอียด ปั้นถั่วเขียวกวนเป็นรูปผลไม้จิ๋ว ระบายสีสวย ชุบวุ้นใสเงางาม ขนมในงานมงคลที่ทำเก็บไว้ได้หลายวัน"
-image: "https://images.unsplash.com/photo-1606471191009-63994c53433b?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/look-choop.webp"
 prepTime: "PT60M"
 cookTime: "PT45M"
 totalTime: "PT105M"

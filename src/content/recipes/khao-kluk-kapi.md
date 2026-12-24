@@ -1,7 +1,7 @@
 ---
 title: "ข้าวคลุกกะปิ เครื่องเคียงครบ หมูหวาน ไข่ฝอย มะม่วงเปรี้ยว"
 description: "สูตรข้าวคลุกกะปิแบบจัดเต็ม ข้าวคลุกกะปิหอม หมูหวาน ไข่ฝอย มะม่วงเปรี้ยว ถั่วฝักยาว พริกขี้หนูครบเครื่อง"
-image: "https://images.unsplash.com/photo-1604908554007-ed1bd11051ec?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/khao-kluk-kapi.webp"
 prepTime: "PT30M"
 cookTime: "PT20M"
 totalTime: "PT50M"

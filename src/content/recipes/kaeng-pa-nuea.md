@@ -1,7 +1,7 @@
 ---
 title: "แกงป่าเนื้อสันใน สูตรไม่ใส่กะทิ เผ็ดร้อนสมุนไพรเต็มหม้อ"
 description: "แกงป่าเนื้อสันในใส่สมุนไพรครบ 7 ชนิด เผ็ดร้อนถึงใจ ไม่ใส่กะทิ แคลอรี่ต่ำ เหมาะกับคนคุมน้ำหนัก"
-image: "https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/kaeng-pa-nuea.webp"
 prepTime: "PT15M"
 cookTime: "PT25M"
 totalTime: "PT40M"

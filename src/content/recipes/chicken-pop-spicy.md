@@ -1,7 +1,7 @@
 ---
 title: "ไก่ป๊อปทอดสไปซี่ สูตรไก่กรอบโรยผงสไปซี่ อร่อยเหมือนซื้อร้าน"
 description: "สูตรไก่ป๊อปทอดกรอบโรยผงสไปซี่รสจัดจ้าน ทำเองได้ที่บ้าน ประหยัดกว่าซื้อ"
-image: "https://cms.dmpcdn.com/food/2025/12/30/f3acca60-e52a-11f0-bebf-310d7f6da28d_webp_original.webp"
+image: "/home-cooking-recipes/images/covers/chicken-pop-spicy.webp"
 prepTime: "PT15M"
 cookTime: "PT10M"
 totalTime: "PT25M"

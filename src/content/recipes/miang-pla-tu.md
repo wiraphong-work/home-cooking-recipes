@@ -1,7 +1,7 @@
 ---
 title: "เมี่ยงปลาทู สูตรน้ำจิ้มถั่วตัด ครบเครื่อง รสเด็ด ทำขายได้"
 description: "สูตรเมี่ยงปลาทูพร้อมน้ำจิ้มถั่วตัดสูตรร้านดัง ห่อใบชะพลูเด็ดสุด เมนูทำขายสร้างอาชีพ"
-image: "https://cms.dmpcdn.com/food/2021/04/07/48447b70-9744-11eb-8b27-db7c51a78b67_original.jpg"
+image: "/home-cooking-recipes/images/covers/miang-pla-tu.webp"
 prepTime: "PT30M"
 cookTime: "PT15M"
 totalTime: "PT45M"

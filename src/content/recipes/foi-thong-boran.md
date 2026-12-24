@@ -1,7 +1,7 @@
 ---
 title: "ฝอยทอง ขนมไทยมงคล สูตรเส้นเล็กยาวไม่ขาด เคล็ดลับน้ำเชื่อมใส"
 description: "ฝอยทองสูตรชาววัง เส้นเรียวยาวสีทองสุก น้ำเชื่อมใสไม่ตกผลึก หอมกลิ่นใบเตยอ่อนๆ เหมาะใช้ในงานมงคลทุกประเภท"
-image: "https://images.unsplash.com/photo-1606471191009-63994c53433b?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/foi-thong-boran.webp"
 prepTime: "PT30M"
 cookTime: "PT45M"
 totalTime: "PT75M"

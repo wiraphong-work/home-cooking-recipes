@@ -1,7 +1,7 @@
 ---
 title: "ไข่เจียวหมูสับ สูตรฟูกรอบ ขอบหยักสวยแบบร้านข้าวแกง"
 description: "สูตรไข่เจียวหมูสับฟูฟ่อง ขอบกรอบ ใส้หมูเยอะ ทำง่ายใน 10 นาที"
-image: "https://images.unsplash.com/photo-1559314809-0d155014e29e?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/khai-jiao-moo-sap.webp"
 prepTime: "PT5M"
 cookTime: "PT10M"
 totalTime: "PT15M"

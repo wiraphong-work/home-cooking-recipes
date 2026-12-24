@@ -1,7 +1,7 @@
 ---
 title: "ปลาดุกผัดเผ็ดใบยี่หร่า สูตรร้านส้มตำ เผ็ดร้อนจัดจ้าน"
 description: "ปลาดุกผัดเผ็ดใบยี่หร่า สูตรพริกแกงสด หอมเครื่องเทศใบมะกรูด รสจัดจ้านแซ่บอีสาน ทานกับข้าวสวยอร่อยมาก"
-image: "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/pla-duk-pad-ped.webp"
 prepTime: "PT15M"
 cookTime: "PT15M"
 totalTime: "PT30M"

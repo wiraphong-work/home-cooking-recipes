@@ -1,7 +1,7 @@
 ---
 title: "ก๋วยจั๊บญวน สูตรอุบล หมูยอกุ้ยช่าย น้ำซุปกระดูกหมูใส"
 description: "สูตรก๋วยจั๊บญวนแบบอุบลแท้ๆ เส้นแป้งกลมใสนุ่มลื่น น้ำซุปกระดูกหมูเคี่ยวใส ใส่หมูยอ ไข่ลวก กุ้ยช่าย หอมเจียว พริกไทยป่น"
-image: "https://images.unsplash.com/photo-1604908554007-ed1bd11051ec?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/guay-jub-yuan.webp"
 prepTime: "PT20M"
 cookTime: "PT75M"
 totalTime: "PT95M"

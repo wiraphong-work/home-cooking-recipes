@@ -1,7 +1,7 @@
 ---
 title: "มัสมั่นเนื้อ สูตรเข้มข้น เนื้อนุ่มไม่เหนียว แกงหอมหวานเครื่องเทศ"
 description: "สูตรมัสมั่นเนื้อตุ๋นนุ่ม กะทิเข้มข้น เครื่องเทศหอม ถั่วลิสงครบรส 5 รส อร่อยสายอินเดีย"
-image: "https://cms.dmpcdn.com/food/2022/03/03/02f9e130-9ac8-11ec-9b64-95a9f8100bbc_webp_original.jpg"
+image: "/home-cooking-recipes/images/covers/massaman-nuea.webp"
 prepTime: "PT30M"
 cookTime: "PT120M"
 totalTime: "PT150M"

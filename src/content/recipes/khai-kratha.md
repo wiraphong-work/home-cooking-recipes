@@ -1,7 +1,7 @@
 ---
 title: "ไข่กระทะ สูตรร้านอาหารเช้า ไข่ฉ่ำซอสกุนเชียงหมูยอ ทำง่าย 10 นาที"
 description: "วิธีทำไข่กระทะสูตรร้านสไตล์อินโดจีน ไข่ฟูนุ่ม ใส่กุนเชียง หมูยอ เบคอน ราดซอสซีอิ๊วหอม เสิร์ฟพร้อมขนมปัง"
-image: "https://images.unsplash.com/photo-1525351484163-7529414344d8?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/khai-kratha.webp"
 prepTime: "PT5M"
 cookTime: "PT8M"
 totalTime: "PT13M"

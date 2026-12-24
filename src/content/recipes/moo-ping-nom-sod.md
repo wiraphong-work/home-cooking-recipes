@@ -1,7 +1,7 @@
 ---
 title: "หมูปิ้งนมสด สูตรหมักนุ่ม หอมกลิ่นย่างถ่าน คู่ข้าวเหนียวมื้อเช้า"
 description: "หมูปิ้งหมักนมสดและกะทิ เนื้อหมูนุ่มชุ่มฉ่ำ หอมกลิ่นรากผักชีและถ่าน รสหวานเค็มลงตัว เหมาะเป็นอาหารเช้าทานคู่ข้าวเหนียวร้อนๆ"
-image: "https://images.unsplash.com/photo-1559314809-0d155014e29e?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/moo-ping-nom-sod.webp"
 prepTime: "PT20M"
 cookTime: "PT15M"
 totalTime: "PT35M"

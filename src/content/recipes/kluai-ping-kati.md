@@ -1,7 +1,7 @@
 ---
 title: "กล้วยปิ้งราดน้ำกะทิเค็มหวาน สูตรริมทาง หอมไหม้"
 description: "กล้วยน้ำว้าปิ้งเตาถ่านหอมไหม้ ราดน้ำกะทิเค็มหวานข้นๆ โรยงาคั่ว สูตรของหวานริมทางสไตล์ดั้งเดิม"
-image: "https://images.unsplash.com/photo-1626197031507-c17099753214?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/kluai-ping-kati.webp"
 prepTime: "PT10M"
 cookTime: "PT20M"
 totalTime: "PT30M"

@@ -16,10 +16,4 @@ window.RECIPE_IMAGE_OVERRIDES = {
   // 'pad-krapow-moo': 'https://images.unsplash.com/photo-XXXX?w=1200&q=80',
   // 'som-tam-thai': '',  // empty = ใช้ SVG fallback
 
-  // 5 สูตรใหม่ (2026-05-04) — ใช้ SVG fallback จนกว่าจะหารูปจริงที่ตรงเมนูได้
-  'khanom-mor-gaeng-phueak': '',
-  'khao-niao-moo-ping': '',
-  'gai-pad-king': '',
-  'miang-kham': '',
-  'nam-krachiap-yen': '',
 };

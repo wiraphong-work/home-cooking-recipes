@@ -1,7 +1,7 @@
 ---
 title: "ต้มแซ่บกระดูกหมูอ่อน สูตรอีสานน้ำใส รสจี๊ดจ๊าดถึงเครื่อง"
 description: "ต้มแซ่บกระดูกหมูอ่อนน้ำใสจัดจ้าน เปรี้ยวเผ็ดถึงเครื่อง สูตรอีสานเข้าครัวบ้าน หมูนุ่มในเวลา 45 นาที"
-image: "https://images.unsplash.com/photo-1569562211093-4ed0d0758f12?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/tom-saeb-grdook-moo.webp"
 prepTime: "PT10M"
 cookTime: "PT45M"
 totalTime: "PT55M"

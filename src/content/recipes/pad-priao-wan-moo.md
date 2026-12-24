@@ -1,7 +1,7 @@
 ---
 title: "ผัดเปรี้ยวหวานหมู สูตรโบราณ ซอสเข้มข้นรสกลมกล่อม"
 description: "สูตรผัดเปรี้ยวหวานหมูสับปะรด รสกลมกล่อมแบบร้านอาหารตามสั่ง ทำง่าย 25 นาทีเสร็จ"
-image: "https://images.unsplash.com/photo-1559314809-0d155014e29e?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/pad-priao-wan-moo.webp"
 prepTime: "PT10M"
 cookTime: "PT15M"
 totalTime: "PT25M"

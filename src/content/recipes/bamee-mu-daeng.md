@@ -1,7 +1,7 @@
 ---
 title: "บะหมี่หมูแดง น้ำซุปใส หมูแดงหวานหอม กระเทียมเจียวกรอบ"
 description: "สูตรบะหมี่หมูแดงน้ำซุปใส หมูแดงสไลด์บางหวานหอมเครื่องเทศจีน บะหมี่ไข่นุ่ม โรยต้นหอม ผักชี กระเทียมเจียว"
-image: "https://images.unsplash.com/photo-1626804475297-41608ea09aeb?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/bamee-mu-daeng.webp"
 prepTime: "PT30M"
 cookTime: "PT1H"
 totalTime: "PT1H30M"

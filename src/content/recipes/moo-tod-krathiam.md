@@ -1,7 +1,7 @@
 ---
 title: "หมูทอดกระเทียมพริกไทย กรอบนอกฉ่ำใน หอมกระเทียมเจียว"
 description: "สูตรหมูทอดกระเทียมพริกไทยแบบร้านอาหารตามสั่ง เนื้อหมูนุ่มฉ่ำ หมักเครื่องเข้มข้น ทอดกรอบสีน้ำตาล โรยกระเทียมเจียวกรอบหอม"
-image: "https://images.unsplash.com/photo-1574484284002-952d92456975?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/moo-tod-krathiam.webp"
 prepTime: "PT30M"
 cookTime: "PT15M"
 totalTime: "PT45M"

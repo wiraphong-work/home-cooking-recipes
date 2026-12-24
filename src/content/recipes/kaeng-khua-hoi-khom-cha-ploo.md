@@ -1,7 +1,7 @@
 ---
 title: "แกงคั่วหอยขมใบชะพลู สูตรกะทิข้น หอมเครื่องแกง อร่อยกินกับขนมจีน"
 description: "แกงคั่วน้ำกะทิข้น หอยขมเนื้อนุ่ม ใบชะพลูหอมๆ เผ็ดจัดจ้านแบบบ้านๆ กินคู่ขนมจีนหรือข้าวสวยอร่อยที่สุด"
-image: "https://images.unsplash.com/photo-1569562211093-4ed0d0758f12?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/kaeng-khua-hoi-khom-cha-ploo.webp"
 prepTime: "PT25M"
 cookTime: "PT30M"
 totalTime: "PT55M"

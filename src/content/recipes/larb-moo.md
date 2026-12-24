@@ -1,7 +1,7 @@
 ---
 title: "ลาบหมูสูตรอีสาน เผ็ดแซ่บ เครื่องเน้น คั่วข้าวเอง"
 description: "สูตรลาบหมูแบบอีสานแท้ เผ็ดแซ่บถึงเครื่อง คั่วข้าวเอง ใส่หอมแดง ต้นหอม ผักชีฝรั่ง สะระแหน่ครบเครื่อง"
-image: "https://images.unsplash.com/photo-1569058242253-92a9c755a0ec?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/larb-moo.webp"
 prepTime: "PT15M"
 cookTime: "PT10M"
 totalTime: "PT25M"

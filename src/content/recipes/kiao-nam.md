@@ -1,7 +1,7 @@
 ---
 title: "เกี๊ยวน้ำ น้ำซุปกระดูกหมู สูตรน้ำซุปสีทอง ทำง่ายอร่อยทั้งครอบครัว"
 description: "สูตรเกี๊ยวน้ำห่อเอง ไส้กุ้งหมู พร้อมน้ำซุปกระดูกหมูสีทองหอมกลมกล่อม"
-image: "https://cms.dmpcdn.com/food/2021/11/21/bf18f310-4a82-11ec-a832-39a5ffc0493e_original.jpg"
+image: "/home-cooking-recipes/images/covers/kiao-nam.webp"
 prepTime: "PT45M"
 cookTime: "PT120M"
 totalTime: "PT165M"

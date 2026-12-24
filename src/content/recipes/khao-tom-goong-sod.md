@@ -1,7 +1,7 @@
 ---
 title: "ข้าวต้มกุ้งสดน้ำใส สูตรร้านเช้าเยาวราช"
 description: "ข้าวต้มกุ้งสดน้ำซุปใสกระจ่าง หอมขึ้นฉ่ายและกระเทียมเจียว กุ้งสดเด้งหวาน เมนูเช้าที่ทำได้ใน 25 นาที"
-image: "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/khao-tom-goong-sod.webp"
 prepTime: "PT10M"
 cookTime: "PT15M"
 totalTime: "PT25M"

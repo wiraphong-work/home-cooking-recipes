@@ -1,7 +1,7 @@
 ---
 title: "กะหล่ำปลีผัดน้ำปลา สูตรร้านข้าวต้ม กระเทียมเจียวกรอบหอม"
 description: "สูตรกะหล่ำปลีผัดน้ำปลา กระเทียมหอมกรอบเต็มจาน เมนูเพื่อนแท้ยามสิ้นเดือน 10 นาทีเสร็จ"
-image: "https://cms.dmpcdn.com/food/2025/12/30/38afe330-e554-11f0-bebf-310d7f6da28d_webp_original.webp"
+image: "/home-cooking-recipes/images/covers/kalumpli-pad-namplaa.webp"
 prepTime: "PT5M"
 cookTime: "PT10M"
 totalTime: "PT15M"

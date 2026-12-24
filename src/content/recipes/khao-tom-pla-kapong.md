@@ -1,7 +1,7 @@
 ---
 title: "ข้าวต้มปลากะพง สูตรน้ำซุปใส หอมขิงสด รสกลมกล่อม"
 description: "ข้าวต้มปลากะพงน้ำซุปใส หวานธรรมชาติจากปลาและขิงสด เนื้อปลาแน่นไม่คาว เมนูอาหารเช้าและคนป่วยที่อร่อยจนต้องสั่งต่อ"
-image: "https://images.unsplash.com/photo-1569562211093-4ed0d0758f12?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/khao-tom-pla-kapong.webp"
 prepTime: "PT15M"
 cookTime: "PT25M"
 totalTime: "PT40M"

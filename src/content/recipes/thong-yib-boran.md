@@ -1,7 +1,7 @@
 ---
 title: "ทองหยิบโบราณ สูตรชาววังกลีบสวยเงาวับ ขนมไทยมงคล"
 description: "ทองหยิบกลีบสวย 5 กลีบ สีเหลืองทองเงาวับ หวานหอมจากไข่แดงแท้ๆ เคี่ยวในน้ำเชื่อมใบเตย เป็นขนมไทยมงคลที่ทำในงานสำคัญ"
-image: "https://images.unsplash.com/photo-1601567080437-2bdc1c43cb96?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/thong-yib-boran.webp"
 prepTime: "PT20M"
 cookTime: "PT40M"
 totalTime: "PT1H"

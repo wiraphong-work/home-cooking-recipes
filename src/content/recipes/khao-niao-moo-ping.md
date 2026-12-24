@@ -1,7 +1,7 @@
 ---
 title: "ข้าวเหนียวหมูปิ้งนมสด สูตรหมักรากผักชีกระเทียมพริกไทย ปิ้งเตาถ่านหอมไหม้นิดๆ นุ่มฉ่ำในปาก"
 description: "สูตรหมูปิ้งนมสดสไตล์ริมทาง หมักด้วยรากผักชี กระเทียม พริกไทย ซอสปรุงรส และนมสดข้นจืด ปิ้งบนเตาถ่านจนหอมไหม้ขอบ เนื้อนุ่มฉ่ำหวานน้ำนม กินคู่ข้าวเหนียวร้อนๆ"
-image: "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/khao-niao-moo-ping.webp"
 prepTime: "PT20M"
 cookTime: "PT15M"
 totalTime: "PT35M"

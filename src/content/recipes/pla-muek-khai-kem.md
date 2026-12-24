@@ -1,7 +1,7 @@
 ---
 title: "ปลาหมึกผัดไข่เค็ม สูตรกะทิครีมข้น หนึบกรุบ ไข่เค็มเยิ้ม"
 description: "สูตรปลาหมึกผัดกะทิไข่เค็ม ปลาหมึกหนึบ ไข่แดงเค็มเยิ้ม กะทิครีมหอมมัน เมนูเด็ดทานเล่น"
-image: "https://cms.dmpcdn.com/food/2020/07/27/f4002540-cfb2-11ea-81db-d9fea682a09c_original.jpg"
+image: "/home-cooking-recipes/images/covers/pla-muek-khai-kem.webp"
 prepTime: "PT15M"
 cookTime: "PT15M"
 totalTime: "PT30M"

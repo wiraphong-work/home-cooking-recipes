@@ -1,7 +1,7 @@
 ---
 title: "หอยลายผัดน้ำพริกเผา สูตรร้านซีฟู้ด หอมเครื่องปรุง อร่อยจัดจ้าน"
 description: "สูตรหอยลายผัดน้ำพริกเผารสจัดจ้าน หอยล้างสะอาด ผัดเร็วได้ที่ ใบโหระพาเตะจมูก"
-image: "https://cms.dmpcdn.com/food/2025/12/30/37909080-e554-11f0-944a-b70f6fbdcead_webp_original.webp"
+image: "/home-cooking-recipes/images/covers/hoy-lai-pad-namprik-pao.webp"
 prepTime: "PT30M"
 cookTime: "PT10M"
 totalTime: "PT40M"

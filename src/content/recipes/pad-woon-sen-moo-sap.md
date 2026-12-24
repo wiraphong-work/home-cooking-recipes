@@ -1,7 +1,7 @@
 ---
 title: "ผัดวุ้นเส้นหมูสับใส่ไข่ สูตรไม่อืด เส้นใสซดซอสเต็มเส้น"
 description: "ผัดวุ้นเส้นจานเดียวง่ายๆ หมูสับใส่ไข่ ปรับรสกลมกล่อม เคล็ดลับเส้นไม่ติดกระทะ ไม่อืด"
-image: "https://images.unsplash.com/photo-1559314809-0d155014e29e?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/pad-woon-sen-moo-sap.webp"
 prepTime: "PT10M"
 cookTime: "PT15M"
 totalTime: "PT25M"

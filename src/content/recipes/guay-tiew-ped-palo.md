@@ -1,7 +1,7 @@
 ---
 title: "ก๋วยเตี๋ยวเป็ดพะโล้ สูตรน้ำซุปใส หอมเครื่องเทศ 5 อย่าง"
 description: "ก๋วยเตี๋ยวเป็ดพะโล้น้ำซุปใสกระจ่าง หอมเครื่องพะโล้แบบเยาวราช เป็ดนุ่มเปื่อย น้ำซุปกินซดได้หมดถ้วย"
-image: "https://images.unsplash.com/photo-1626804475297-41608ea09aeb?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/guay-tiew-ped-palo.webp"
 prepTime: "PT20M"
 cookTime: "PT90M"
 totalTime: "PT110M"

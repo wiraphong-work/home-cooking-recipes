@@ -1,7 +1,7 @@
 ---
 title: "ขนมหม้อแกงเผือก สูตรโบราณหน้าหอมกรอบ ไข่เป็ดไม่คาว เนื้อแน่นนุ่มลิ้น แบบเตาถ่านสมัยยายทำ"
 description: "สูตรขนมหม้อแกงเผือกแท้สูตรเตาถ่าน ใช้ไข่เป็ดผสมหัวกะทิคั้นมือ เผือกหอมนิ่ม โรยหอมเจียวบางๆ หน้าตึงสีน้ำตาลทองสวย กลิ่นหอมหวานละมุนแบบขนมไทยโบราณ"
-image: "https://images.unsplash.com/photo-1601567080437-2bdc1c43cb96?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/khanom-mor-gaeng-phueak.webp"
 prepTime: "PT25M"
 cookTime: "PT45M"
 totalTime: "PT70M"

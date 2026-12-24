@@ -1,7 +1,7 @@
 ---
 title: "ก๋วยเตี๋ยวขาหมูตุ๋นยาจีน สูตรน้ำซุปหอมเครื่อง เนื้อเปื่อยนุ่ม"
 description: "ก๋วยเตี๋ยวขาหมูตุ๋นยาจีน น้ำซุปสีน้ำตาลเข้มหอมเครื่องยา ขาหมูเปื่อยนุ่ม กินกับเส้นใหญ่ลวกสด ไข่ต้ม และผักดอง"
-image: "https://images.unsplash.com/photo-1626804475297-41608ea09aeb?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/guay-tiew-kha-moo-toon.webp"
 prepTime: "PT20M"
 cookTime: "PT3H"
 totalTime: "PT3H20M"

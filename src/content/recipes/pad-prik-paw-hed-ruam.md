@@ -1,7 +1,7 @@
 ---
 title: "ผัดน้ำพริกเผาเห็ดรวมมิตร สูตรเจ หอมเข้มข้นกินกับข้าวสวย"
 description: "ผัดน้ำพริกเผาเห็ด 3 ชนิด หอมกลิ่นน้ำพริกเผาและใบโหระพา รสนุ่มนวลเข้มข้น เมนูเจที่อร่อยจนคนทานเนื้อสัตว์ก็ติดใจ"
-image: "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/pad-prik-paw-hed-ruam.webp"
 prepTime: "PT15M"
 cookTime: "PT12M"
 totalTime: "PT27M"

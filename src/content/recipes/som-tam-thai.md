@@ -1,7 +1,7 @@
 ---
 title: "ส้มตำไทย รสเด็ด สูตรร้านดัง"
 description: "สูตรส้มตำไทยแท้ รสเปรี้ยว เค็ม หวาน เผ็ดครบรส พร้อมเคล็ดลับตำให้อร่อยแบบแม่ค้า"
-image: "https://images.unsplash.com/photo-1569050467447-ce54b3bbc37d?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/som-tam-thai.webp"
 prepTime: "PT10M"
 cookTime: "PT5M"
 totalTime: "PT15M"

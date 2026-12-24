@@ -1,7 +1,7 @@
 ---
 title: "กล้วยบวชชีกะทิสด สูตรหวานมันโบราณ"
 description: "ของหวานไทยกะทิหอมหวานมัน กล้วยน้ำว้าสุกพอดีนุ่มลิ้น ทำง่ายเสร็จใน 25 นาที กินอุ่นๆ ก็อร่อย เย็นๆ ก็ฟิน"
-image: "https://images.unsplash.com/photo-1606471191009-63994c53433b?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/kluai-buat-chee.webp"
 prepTime: "PT10M"
 cookTime: "PT15M"
 totalTime: "PT25M"

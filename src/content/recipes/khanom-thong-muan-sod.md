@@ -1,7 +1,7 @@
 ---
 title: "ขนมทองม้วนสด สูตรนุ่มหอม ไส้มะพร้าวอ่อน หวานพอดี"
 description: "ขนมทองม้วนสดแผ่นบางนุ่ม สอดไส้มะพร้าวอ่อนหวานมัน หอมกลิ่นใบเตยและกะทิ ขนมไทยโบราณที่ทำเองได้ง่าย"
-image: "https://images.unsplash.com/photo-1601567080437-2bdc1c43cb96?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/khanom-thong-muan-sod.webp"
 prepTime: "PT15M"
 cookTime: "PT30M"
 totalTime: "PT45M"

@@ -1,7 +1,7 @@
 ---
 title: "ห่อหมกปลาช่อน-ปลากราย สูตรเข้มข้น เนื้อนุ่มเด้ง หอมกะทิเครื่องแกง"
 description: "สูตรห่อหมกปลานึ่งใบยอ เนื้อนุ่มเด้งเหมือนร้านโบราณ พร้อมเทคนิคให้ห่อหมกฟูสวย"
-image: "https://cms.dmpcdn.com/food/2025/12/30/04156cb0-e551-11f0-bebf-310d7f6da28d_webp_original.webp"
+image: "/home-cooking-recipes/images/covers/hor-mok-pla.webp"
 prepTime: "PT30M"
 cookTime: "PT30M"
 totalTime: "PT60M"

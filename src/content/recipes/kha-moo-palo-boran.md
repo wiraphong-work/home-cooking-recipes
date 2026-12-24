@@ -1,7 +1,7 @@
 ---
 title: "ขาหมูพะโล้โบราณ สูตรเปื่อยนุ่มแต่ไม่เละ พร้อมน้ำจิ้มแซ่บ"
 description: "สูตรขาหมูพะโล้โบราณ ตุ๋นจนเปื่อยนุ่ม ซอสเข้มข้นหอมเครื่องเทศ พร้อมไข่เป็ดและผักกาดดอง"
-image: "https://cms.dmpcdn.com/food/2021/09/20/ddfa2ee0-19f7-11ec-9231-7b4ced80be66_original.jpg"
+image: "/home-cooking-recipes/images/covers/kha-moo-palo-boran.webp"
 prepTime: "PT20M"
 cookTime: "PT150M"
 totalTime: "PT170M"

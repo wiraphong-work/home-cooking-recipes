@@ -1,7 +1,7 @@
 ---
 title: "ไส้กรอกอีสาน สูตรโฮมเมด หมักเปรี้ยวธรรมชาติ 3 วัน อร่อยเหมือนร้านดัง"
 description: "ไส้กรอกอีสานสูตรโบราณ หมูสับผสมข้าวเหนียว กระเทียมพริกไทย หมักธรรมชาติ 3 วันให้เปรี้ยว ย่างหรือทอดได้ กินกับขิงสด กะหล่ำดิบ พริกขี้หนู"
-image: "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/sai-krok-isan.webp"
 prepTime: "PT45M"
 cookTime: "PT25M"
 totalTime: "PT70M"

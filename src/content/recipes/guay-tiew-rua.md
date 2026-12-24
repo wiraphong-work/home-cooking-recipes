@@ -1,7 +1,7 @@
 ---
 title: "ก๋วยเตี๋ยวเรือน้ำตก สูตรอยุธยา น้ำซุปเข้ม เนื้อนุ่ม"
 description: "สูตรก๋วยเตี๋ยวเรือเนื้อแบบอยุธยา น้ำซุปข้นเข้มสีเข้ม เนื้อตุ๋นนุ่ม เลือดสด ผักบุ้งกรอบ เครื่องครบสไตล์รถเข็น"
-image: "https://images.unsplash.com/photo-1626804475297-41608ea09aeb?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/guay-tiew-rua.webp"
 prepTime: "PT30M"
 cookTime: "PT2H"
 totalTime: "PT2H30M"

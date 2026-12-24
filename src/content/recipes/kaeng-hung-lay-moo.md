@@ -1,7 +1,7 @@
 ---
 title: "แกงฮังเลหมูสามชั้น สูตรเชียงใหม่ดั้งเดิม เคี่ยวเปื่อยนุ่ม"
 description: "แกงฮังเลหมูสามชั้นแบบเหนือแท้ๆ รสกลมกล่อมหวาน-เปรี้ยว-เผ็ด หอมเครื่องเทศ เคี่ยวจนหมูเปื่อยนุ่มในปาก"
-image: "https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/kaeng-hung-lay-moo.webp"
 prepTime: "PT20M"
 cookTime: "PT90M"
 totalTime: "PT110M"

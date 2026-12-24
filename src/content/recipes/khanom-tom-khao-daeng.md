@@ -1,7 +1,7 @@
 ---
 title: "ขนมต้มขาว-แดง สูตรโบราณ แป้งเหนียวนุ่ม ไส้มะพร้าวหวานหอม"
 description: "ขนมต้มไทยโบราณ 2 สี ขาว-แดง แป้งข้าวเหนียวเคี้ยวหนึบ ไส้มะพร้าวกวนหวานหอม คลุกมะพร้าวขูดฝอยและเกลือเล็กน้อย หวานกลมกล่อม"
-image: "https://images.unsplash.com/photo-1601567080437-2bdc1c43cb96?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/khanom-tom-khao-daeng.webp"
 prepTime: "PT30M"
 cookTime: "PT30M"
 totalTime: "PT60M"

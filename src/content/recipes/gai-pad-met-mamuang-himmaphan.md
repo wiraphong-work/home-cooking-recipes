@@ -1,7 +1,7 @@
 ---
 title: "ไก่ผัดเม็ดมะม่วงหิมพานต์ สูตรร้านดัง พริกแห้งหอมๆ"
 description: "ไก่ผัดเม็ดมะม่วงหิมพานต์เนื้อนุ่ม คั่วเม็ดมะม่วงหอมๆ พริกแห้งกรอบ รสหวานเค็มกลมกล่อม ทำเหมือนร้านอาหารจีน"
-image: "https://images.unsplash.com/photo-1559314809-0d155014e29e?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/gai-pad-met-mamuang-himmaphan.webp"
 prepTime: "PT15M"
 cookTime: "PT15M"
 totalTime: "PT30M"

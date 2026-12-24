@@ -1,7 +1,7 @@
 ---
 title: "น้ำใบบัวบกปั่น สูตรสมุนไพร เย็นชื่นใจ ดื่มล้างพิษ บำรุงสมอง"
 description: "น้ำใบบัวบกปั่นสดสูตรโบราณ รสหวานเย็นชื่นใจ กลิ่นใบบัวบกเฉพาะตัว เพิ่มน้ำผึ้งและน้ำมะนาวเล็กน้อย ดื่มเพื่อสุขภาพ ดับร้อน บำรุงสมอง"
-image: "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/nam-bai-bua-bok.webp"
 prepTime: "PT15M"
 cookTime: "PT5M"
 totalTime: "PT20M"

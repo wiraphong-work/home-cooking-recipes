@@ -1,7 +1,7 @@
 ---
 title: "ยำวุ้นเส้นทะเลรวมมิตร สูตรเปรี้ยวจี๊ดเผ็ดถึงใจ"
 description: "ยำวุ้นเส้นพร้อมกุ้ง ปลาหมึก หอยแมลงภู่ คลุกน้ำยำเปรี้ยวเผ็ดสะใจ อาหารเย็นเบาท้องที่ทำง่ายในครึ่งชั่วโมง"
-image: "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/yum-woon-sen-talay.webp"
 prepTime: "PT15M"
 cookTime: "PT15M"
 totalTime: "PT30M"

@@ -1,7 +1,7 @@
 ---
 title: "แกงไตปลา สูตรพังงา เคล็ดลับคั่วเครื่องแกงสด เผ็ดร้อนจัดจ้านแบบใต้แท้"
 description: "แกงไตปลาน้ำขลุกขลิก เผ็ดเข้ม หอมเครื่องแกงคั่วสด ใส่ปลาย่างและผักพื้นบ้านครบเครื่อง สูตรชาวใต้ฉบับดั้งเดิม"
-image: "https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/kaeng-tai-pla.webp"
 prepTime: "PT20M"
 cookTime: "PT30M"
 totalTime: "PT50M"

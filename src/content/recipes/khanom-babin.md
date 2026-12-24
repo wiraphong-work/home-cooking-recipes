@@ -1,7 +1,7 @@
 ---
 title: "ขนมบ้าบิ่นมะพร้าวอ่อน สูตรโบราณ กรอบนอกนุ่มใน"
 description: "ขนมบ้าบิ่นแป้งข้าวเหนียว ผสมมะพร้าวอ่อนขูดหอมหวาน ทอดในกระทะให้กรอบนอกนุ่มใน หอมกลิ่นใบเตย"
-image: "https://images.unsplash.com/photo-1601567080437-2bdc1c43cb96?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/khanom-babin.webp"
 prepTime: "PT15M"
 cookTime: "PT20M"
 totalTime: "PT35M"

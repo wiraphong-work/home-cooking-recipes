@@ -1,7 +1,7 @@
 ---
 title: "สุกี้แห้งทะเล วุ้นเส้นเหนียวนุ่ม น้ำจิ้มสุกี้เด็ด"
 description: "สูตรสุกี้แห้งทะเลรวมมิตร วุ้นเส้นเหนียวนุ่ม กุ้งปลาหมึกเด้ง ผักบุ้งกรอบ ราดน้ำจิ้มสุกี้สีแดงเข้มข้น"
-image: "https://images.unsplash.com/photo-1611852163728-bbcdb18d6e25?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/suki-haeng-talay.webp"
 prepTime: "PT15M"
 cookTime: "PT10M"
 totalTime: "PT25M"

@@ -1,7 +1,7 @@
 ---
 title: "แกงกะหรี่ญี่ปุ่น สูตรเข้มข้นเหมือนร้าน เนื้อนุ่ม กะหรี่หอม กล้วยหอมเป็นซิกเนเจอร์"
 description: "สูตรแกงกะหรี่ญี่ปุ่นโฮมเมด ใส่กล้วยหอมและแอปเปิ้ลให้หวานธรรมชาติ ทำง่ายอร่อยกินกับข้าว"
-image: "https://cms.dmpcdn.com/food/2021/10/22/c0c758f0-3321-11ec-b32e-1ff051226dd6_original.jpg"
+image: "/home-cooking-recipes/images/covers/kaeng-karee-japan.webp"
 prepTime: "PT20M"
 cookTime: "PT60M"
 totalTime: "PT80M"

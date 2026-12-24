@@ -1,7 +1,7 @@
 ---
 title: "ลอดช่องน้ำกะทิ ของหวานเย็น เส้นเขียวใบเตย กะทิหอมหวาน"
 description: "สูตรลอดช่องน้ำกะทิแบบโบราณ เส้นลอดช่องสีเขียวใบเตยเหนียวนุ่ม ลอยในน้ำกะทิหวานหอม เสิร์ฟกับน้ำแข็งบด"
-image: "https://images.unsplash.com/photo-1601567080437-2bdc1c43cb96?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/lod-chong-namkati.webp"
 prepTime: "PT30M"
 cookTime: "PT20M"
 totalTime: "PT50M"

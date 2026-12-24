@@ -1,7 +1,7 @@
 ---
 title: "ต้มข่าไก่ น้ำกะทิหอม สมุนไพรเต็มหม้อ ซดคล่องคอ"
 description: "สูตรต้มข่าไก่น้ำกะทิข้น หอมข่าตะไคร้ใบมะกรูด รสเปรี้ยวเค็มกลมกล่อม ไก่นุ่ม เห็ดกรุบ ทำง่ายในครึ่งชั่วโมง"
-image: "https://images.unsplash.com/photo-1569562211093-4ed0d0758f12?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/tom-kha-gai.webp"
 prepTime: "PT10M"
 cookTime: "PT20M"
 totalTime: "PT30M"

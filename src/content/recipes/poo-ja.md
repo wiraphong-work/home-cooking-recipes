@@ -1,7 +1,7 @@
 ---
 title: "ปูจ๋า สูตรกระดองปูยัดไส้ ทอดกรอบเนื้อแน่น"
 description: "สูตรปูจ๋าโบราณ ไส้เนื้อปูเยอะ ทอดเหลืองกรอบ เสิร์ฟกับน้ำจิ้มบ๊วยเปรี้ยวหวาน"
-image: "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/poo-ja.webp"
 prepTime: "PT30M"
 cookTime: "PT20M"
 totalTime: "PT50M"

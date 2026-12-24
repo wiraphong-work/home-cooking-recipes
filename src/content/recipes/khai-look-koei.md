@@ -1,7 +1,7 @@
 ---
 title: "ไข่ลูกเขย สูตรน้ำราดมะขามเปียก หวานเปรี้ยวกลมกล่อม"
 description: "สูตรไข่ลูกเขยทอดกรอบ ราดน้ำมะขามเปียกหวานเปรี้ยว โรยหอมเจียวกระเทียมเจียวพริกแห้ง"
-image: "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/khai-look-koei.webp"
 prepTime: "PT10M"
 cookTime: "PT15M"
 totalTime: "PT25M"

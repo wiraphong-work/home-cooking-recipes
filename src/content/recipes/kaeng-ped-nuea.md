@@ -1,7 +1,7 @@
 ---
 title: "แกงเผ็ดเนื้อใส่มะเขือ สูตรกะทิเข้มข้น เนื้อนุ่ม หอมใบโหระพา"
 description: "สูตรแกงเผ็ดเนื้อใส่มะเขือเปราะ เคี่ยวกะทิแตกมัน เนื้อสไลด์บางนุ่ม รสจัดจ้านครบเครื่อง"
-image: "https://cms.dmpcdn.com/food/2021/08/26/1e6dfc30-0644-11ec-b9c1-f12434e29aa6_original.jpg"
+image: "/home-cooking-recipes/images/covers/kaeng-ped-nuea.webp"
 prepTime: "PT15M"
 cookTime: "PT25M"
 totalTime: "PT40M"

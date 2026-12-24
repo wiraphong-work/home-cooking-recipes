@@ -1,7 +1,7 @@
 ---
 title: "ขนมตะโก้ใบเตย หน้ากะทิ สูตรโบราณ หอมใบเตยกลิ่นเย้ายวน"
 description: "ขนมไทยสองชั้น ตัวขนมหอมใบเตยอ่อนนุ่ม ราดหน้ากะทิเค็มมัน เสิร์ฟในกรวยใบเตยน่ารัก สูตรชาววังโบราณ"
-image: "https://images.unsplash.com/photo-1601567080437-2bdc1c43cb96?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/khanom-tako-baitoey.webp"
 prepTime: "PT20M"
 cookTime: "PT25M"
 totalTime: "PT45M"

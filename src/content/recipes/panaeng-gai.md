@@ -1,7 +1,7 @@
 ---
 title: "พะแนงไก่ สูตรกะทิเข้มข้น เนื้อไก่นุ่ม รสมือร้านดัง"
 description: "สูตรพะแนงไก่ทำง่าย พริกแกงพะแนงเข้มข้น กะทิเคี่ยวจนแตกมัน หอมใบมะกรูด"
-image: "https://cms.dmpcdn.com/food/2021/10/12/7ee09ac0-2b36-11ec-bfd9-97090d4e24ba_original.jpg"
+image: "/home-cooking-recipes/images/covers/panaeng-gai.webp"
 prepTime: "PT10M"
 cookTime: "PT25M"
 totalTime: "PT35M"

@@ -1,7 +1,7 @@
 ---
 title: "ไก่ผัดน้ำมันหอย เนื้อนุ่ม ซอสเข้มข้น สูตรร้านข้าวต้ม"
 description: "สูตรไก่ผัดน้ำมันหอยเนื้อนุ่มฉ่ำ ผัดกับเห็ดฟางและผักต่างๆ ซอสเข้มข้นกลมกล่อม ทำง่าย 20 นาที"
-image: "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/pad-namman-hoi-gai.webp"
 prepTime: "PT10M"
 cookTime: "PT10M"
 totalTime: "PT20M"

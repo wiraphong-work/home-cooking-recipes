@@ -1,7 +1,7 @@
 ---
 title: "ลาบเห็ดรวมมิตร สูตรเจ อร่อยจี๊ดเหมือนลาบเนื้อ"
 description: "ลาบเห็ดเจรสจัดจ้านแบบลาบอีสานแท้ๆ ใส่เห็ดรวม 3 ชนิด หอมข้าวคั่ว เผ็ดเปรี้ยวกลมกล่อม ไม่เลี่ยน เหมาะกับคนกินเจ"
-image: "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/larb-het.webp"
 prepTime: "PT15M"
 cookTime: "PT10M"
 totalTime: "PT25M"

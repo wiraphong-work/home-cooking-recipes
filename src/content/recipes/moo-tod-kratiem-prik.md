@@ -1,7 +1,7 @@
 ---
 title: "หมูทอดกระเทียมพริกสด สูตรกรอบนอกนุ่มใน หมูหมักนุ่มเหมือนร้านข้าวต้ม"
 description: "สูตรหมูทอดกระเทียมพริกสด หมูสันคอนุ่มหวาน กระเทียมเจียวกรอบหอม โรยหน้าเต็มๆ"
-image: "https://cms.dmpcdn.com/food/2022/09/06/b5516bd0-2deb-11ed-999a-3b9b9049b539_webp_original.jpg"
+image: "/home-cooking-recipes/images/covers/moo-tod-kratiem-prik.webp"
 prepTime: "PT30M"
 cookTime: "PT15M"
 totalTime: "PT45M"

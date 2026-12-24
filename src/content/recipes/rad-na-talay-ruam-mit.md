@@ -1,7 +1,7 @@
 ---
 title: "ราดหน้าทะเลรวมมิตร สูตรน้ำราดข้นนัว เส้นใหญ่หอมเตา รสจัดจ้าน"
 description: "ราดหน้าเส้นใหญ่ทะเลรวมมิตร ใส่กุ้ง ปลาหมึก และหอยลายสด ๆ น้ำราดข้นด้วยแป้งมัน หอมเต้าเจี้ยว ปรุงรสนุ่มนวล กินคู่พริกน้ำส้มเปรี้ยวจี๊ดจ๊าด"
-image: "https://images.unsplash.com/photo-1611270629569-8b357cb88da9?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/rad-na-talay-ruam-mit.webp"
 prepTime: "PT15M"
 cookTime: "PT15M"
 totalTime: "PT30M"

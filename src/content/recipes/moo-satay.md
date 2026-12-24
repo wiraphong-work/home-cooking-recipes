@@ -1,7 +1,7 @@
 ---
 title: "หมูสะเต๊ะหมักเครื่อง น้ำจิ้มสะเต๊ะข้นเข้มข้น อาจาดเปรี้ยวหวาน"
 description: "สูตรหมูสะเต๊ะแบบโรงแรม หมูหมักเครื่องเทศหอม ย่างไฟถ่านนุ่มฉ่ำ น้ำจิ้มสะเต๊ะกะทิข้นนัว เคียงอาจาด"
-image: "https://images.unsplash.com/photo-1601050690597-df0568f70950?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/moo-satay.webp"
 prepTime: "PT2H"
 cookTime: "PT15M"
 totalTime: "PT2H15M"

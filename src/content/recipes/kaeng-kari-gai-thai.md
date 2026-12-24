@@ -1,7 +1,7 @@
 ---
 title: "แกงกะหรี่ไก่ สูตรไทยโบราณ หอมเครื่องเทศกลมกล่อม"
 description: "แกงกะหรี่ไก่สูตรไทยโบราณ น้ำแกงเข้มข้นด้วยเครื่องเทศคั่วบดเอง หอมหัวกะทิ มันฝรั่งและไก่นุ่มเปื่อย กินกับข้าวสวยร้อน ๆ"
-image: "https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/kaeng-kari-gai-thai.webp"
 prepTime: "PT20M"
 cookTime: "PT40M"
 totalTime: "PT1H"

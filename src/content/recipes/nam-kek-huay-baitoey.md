@@ -1,7 +1,7 @@
 ---
 title: "น้ำเก๊กฮวยใบเตย สูตรหอมเข้มเย็นชื่นใจแก้ร้อนใน"
 description: "เครื่องดื่มสมุนไพรจีน-ไทย กลิ่นหอมเก๊กฮวยผสมใบเตย รสหวานนุ่มน้ำตาลกรวด ดื่มแก้ร้อนใน ลดอาการเจ็บคอ ทำเก็บแช่เย็นได้ทั้งสัปดาห์"
-image: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/nam-kek-huay-baitoey.webp"
 prepTime: "PT5M"
 cookTime: "PT25M"
 totalTime: "PT30M"

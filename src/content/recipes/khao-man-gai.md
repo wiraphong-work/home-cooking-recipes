@@ -1,7 +1,7 @@
 ---
 title: "ข้าวมันไก่ไหหลำ ไก่นุ่มหอม ข้าวมันละมุน น้ำจิ้มเต้าเจี้ยว"
 description: "สูตรข้าวมันไก่ไหหลำต้นตำรับ ไก่ลวกนุ่มหอม ข้าวมันหุงด้วยน้ำซุปไก่ ราดน้ำมันไก่ น้ำจิ้มเต้าเจี้ยวเข้มข้น"
-image: "https://images.unsplash.com/photo-1626804475297-41608ea09aeb?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/khao-man-gai.webp"
 prepTime: "PT15M"
 cookTime: "PT45M"
 totalTime: "PT1H"

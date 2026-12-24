@@ -1,7 +1,7 @@
 ---
 title: "มะม่วงน้ำปลาหวาน สูตรน้ำปลาหวานเหนียวฮัก ไม่ตกผลึก"
 description: "มะม่วงเปรี้ยวจิ้มน้ำปลาหวานเหนียวฮัก โรยกุ้งแห้งและหอมเจียวกรอบ สูตรร้านโบราณรสกลมกล่อม"
-image: "https://images.unsplash.com/photo-1626197031507-c17099753214?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/mamuang-namplaa-wan.webp"
 prepTime: "PT15M"
 cookTime: "PT15M"
 totalTime: "PT30M"

@@ -1,7 +1,7 @@
 ---
 title: "ปลากะพงนึ่งซีอิ๊ว สูตรกวางตุ้ง ปลาเนื้อหวานไม่คาว"
 description: "ปลากะพงขาวนึ่งซีอิ๊วสูตรกวางตุ้ง ราดน้ำมันร้อนซ่าๆ บนต้นหอมขิงสด เนื้อปลาหวานเด้งไม่คาวเลย"
-image: "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/pla-kapong-nueng-see-ew.webp"
 prepTime: "PT15M"
 cookTime: "PT12M"
 totalTime: "PT27M"

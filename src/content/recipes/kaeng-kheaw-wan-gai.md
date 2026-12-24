@@ -1,7 +1,7 @@
 ---
 title: "แกงเขียวหวานไก่ สูตรโบราณ น้ำกะทิข้น เผ็ดหอมเครื่องแกง"
 description: "สูตรแกงเขียวหวานไก่แบบดั้งเดิม น้ำกะทิข้นมัน เครื่องแกงหอมจัด เผ็ดร้อนกำลังดี ใส่มะเขือพวงและใบโหระพา"
-image: "https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/kaeng-kheaw-wan-gai.webp"
 prepTime: "PT15M"
 cookTime: "PT25M"
 totalTime: "PT40M"

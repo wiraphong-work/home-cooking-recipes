@@ -1,7 +1,7 @@
 ---
 title: "ข้าวหมูแดง สูตรเยาวราช หมูนุ่มแดงสวย น้ำราดข้นหวานกลมกล่อม"
 description: "ข้าวหมูแดงสไตล์เยาวราช หมูหมักจนได้สีแดงธรรมชาติ เนื้อนุ่ม น้ำราดข้นหวานหอมเครื่องเทศ ราดข้าวสวยร้อนๆ เสิร์ฟพร้อมไข่ต้มและแตงกวา"
-image: "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=1200&q=80"
+image: "/home-cooking-recipes/images/covers/khao-moo-daeng-boran.webp"
 prepTime: "PT30M"
 cookTime: "PT45M"
 totalTime: "PT75M"
