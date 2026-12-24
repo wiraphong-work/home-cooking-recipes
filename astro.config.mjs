@@ -35,6 +35,9 @@ export default defineConfig({
     '/category/เมนูยำ': '/home-cooking-recipes/category/yum/',
     '/category/ยำ-ส้มตำ': '/home-cooking-recipes/category/yum/',
     '/category/เมนูเส้น': '/home-cooking-recipes/category/noodle/',
+    // สูตรซ้ำที่ลบแล้ว → สูตรที่เก็บไว้
+    '/recipes/khai-look-koei': '/home-cooking-recipes/recipes/khai-look-khoey/',
+    '/recipes/khanom-mor-kaeng-puak': '/home-cooking-recipes/recipes/khanom-mor-gaeng-phueak/',
   },
   trailingSlash: 'always',
   build: {
