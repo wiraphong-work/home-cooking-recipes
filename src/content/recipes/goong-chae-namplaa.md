@@ -6,7 +6,7 @@ prepTime: "PT20M"
 cookTime: "PT5M"
 totalTime: "PT25M"
 servings: 2
-category: "กับข้าว"
+category: "ยำ/ลาบ"
 meal: ["กลางวัน", "เย็น"]
 publishDate: 2026-05-13
 ingredients:

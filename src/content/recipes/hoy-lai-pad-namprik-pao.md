@@ -6,7 +6,7 @@ prepTime: "PT30M"
 cookTime: "PT10M"
 totalTime: "PT40M"
 servings: 3
-category: "ซีฟู้ด"
+category: "อาหารทะเล"
 publishDate: 2026-04-25
 ingredients:
   - name: "หอยลาย"

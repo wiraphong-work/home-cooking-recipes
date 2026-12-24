@@ -6,7 +6,7 @@ prepTime: "PT15M"
 cookTime: "PT15M"
 totalTime: "PT30M"
 servings: 3
-category: "เมนูผัด"
+category: "ผัด"
 publishDate: 2026-04-25
 ingredients:
   - name: "ถั่วแขก"

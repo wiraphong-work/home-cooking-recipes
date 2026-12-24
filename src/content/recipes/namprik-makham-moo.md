@@ -6,7 +6,7 @@ prepTime: "PT15M"
 cookTime: "PT15M"
 totalTime: "PT30M"
 servings: 4
-category: "แกง-น้ำพริก"
+category: "น้ำพริก"
 publishDate: 2026-04-25
 ingredients:
   - name: "มะขามอ่อน"

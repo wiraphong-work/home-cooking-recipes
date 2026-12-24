@@ -6,7 +6,7 @@ prepTime: "PT15M"
 cookTime: "PT20M"
 totalTime: "PT35M"
 servings: 2
-category: "อาหารจานเดียว"
+category: "อาหารเช้า"
 meal: ["เช้า", "ของว่าง"]
 publishDate: 2026-05-18
 ingredients:

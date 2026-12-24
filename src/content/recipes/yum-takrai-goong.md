@@ -6,7 +6,7 @@ prepTime: "PT15M"
 cookTime: "PT5M"
 totalTime: "PT20M"
 servings: 2
-category: "เมนูยำ"
+category: "ยำ/ลาบ"
 publishDate: 2026-04-25
 ingredients:
   - name: "กุ้งสด (ขนาดกลาง)"

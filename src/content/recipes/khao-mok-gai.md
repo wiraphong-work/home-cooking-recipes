@@ -6,7 +6,7 @@ prepTime: "PT20M"
 cookTime: "PT45M"
 totalTime: "PT1H5M"
 servings: 4
-category: "อาหารท้องถิ่น"
+category: "อาหารจานเดียว"
 meal: ["กลางวัน", "เย็น"]
 publishDate: 2026-05-10
 ingredients:

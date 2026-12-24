@@ -6,7 +6,7 @@ prepTime: "PT5M"
 cookTime: "PT10M"
 totalTime: "PT15M"
 servings: 4
-category: "ต้ม-ซุป"
+category: "แกง/ต้ม"
 publishDate: 2026-04-25
 ingredients:
   - name: "ไข่ไก่"

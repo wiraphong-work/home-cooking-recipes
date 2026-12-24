@@ -6,7 +6,7 @@ prepTime: "PT15M"
 cookTime: "PT25M"
 totalTime: "PT40M"
 servings: 4
-category: "แกง-น้ำพริก"
+category: "แกง/ต้ม"
 publishDate: 2026-04-25
 ingredients:
   - name: "เนื้อวัวสไลด์บาง"

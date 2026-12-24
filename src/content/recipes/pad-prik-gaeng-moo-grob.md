@@ -6,7 +6,7 @@ prepTime: "PT5M"
 cookTime: "PT10M"
 totalTime: "PT15M"
 servings: 2
-category: "อาหารจานเดียว"
+category: "ผัด"
 meal: ["กลางวัน", "เย็น"]
 publishDate: 2026-04-26
 ingredients:

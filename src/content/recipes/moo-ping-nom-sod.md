@@ -6,7 +6,7 @@ prepTime: "PT20M"
 cookTime: "PT15M"
 totalTime: "PT35M"
 servings: 4
-category: "ของว่าง"
+category: "ทอด/ย่าง"
 meal: ["เช้า", "ของว่าง"]
 publishDate: 2026-05-19
 ingredients:

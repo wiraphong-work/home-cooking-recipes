@@ -6,7 +6,7 @@ prepTime: "PT10M"
 cookTime: "PT15M"
 totalTime: "PT25M"
 servings: 3
-category: "เมนูหมู"
+category: "ทอด/ย่าง"
 publishDate: 2026-04-25
 ingredients:
   - name: "เนื้อหมูสันคอหั่นบาง"

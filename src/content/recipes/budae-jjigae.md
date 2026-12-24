@@ -6,7 +6,7 @@ prepTime: "PT15M"
 cookTime: "PT15M"
 totalTime: "PT30M"
 servings: 4
-category: "หม้อไฟ"
+category: "แกง/ต้ม"
 publishDate: 2026-04-25
 ingredients:
   - name: "บะหมี่กึ่งสำเร็จรูปเกาหลี (ชินราเมียน)"

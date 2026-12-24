@@ -6,7 +6,7 @@ prepTime: "PT15M"
 cookTime: "PT15M"
 totalTime: "PT30M"
 servings: 6
-category: "เมนูหมู"
+category: "ทอด/ย่าง"
 publishDate: 2026-04-25
 ingredients:
   - name: "หมูสามชั้น"

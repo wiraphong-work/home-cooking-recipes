@@ -6,7 +6,7 @@ prepTime: "PT10M"
 cookTime: "PT5M"
 totalTime: "PT15M"
 servings: 2
-category: "ยำ/ส้มตำ"
+category: "ยำ/ลาบ"
 publishDate: 2026-04-23
 ingredients:
   - name: "มะละกอดิบสับ"

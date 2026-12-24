@@ -83,6 +83,6 @@ export function recipeMatchesCollection(
   recipe: { title: string; description: string; category: string },
   c: SeasonalCollection
 ): boolean {
-  const text = (recipe.title + ' ' + recipe.description + ' ' + recipe.category).toLowerCase();
+  const text = (recipe.title + ' ' + recipe.description + ' ' + (recipe.category === 'ทอด/ย่าง' ? '' : recipe.category)).toLowerCase();
   return c.matchKeywords.some((kw) => text.includes(kw.toLowerCase()));
 }

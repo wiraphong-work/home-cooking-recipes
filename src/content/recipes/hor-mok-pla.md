@@ -6,7 +6,7 @@ prepTime: "PT30M"
 cookTime: "PT30M"
 totalTime: "PT60M"
 servings: 6
-category: "เมนูปลา"
+category: "อาหารทะเล"
 publishDate: 2026-04-25
 ingredients:
   - name: "เนื้อปลาช่อน"

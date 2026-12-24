@@ -6,7 +6,7 @@ prepTime: "PT20M"
 cookTime: "PT15M"
 totalTime: "PT35M"
 servings: 3
-category: "กับข้าว"
+category: "อาหารทะเล"
 meal: ["เย็น", "ของว่าง"]
 publishDate: 2026-05-12
 ingredients:

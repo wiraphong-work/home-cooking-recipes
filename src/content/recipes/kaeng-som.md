@@ -6,7 +6,7 @@ prepTime: "PT20M"
 cookTime: "PT45M"
 totalTime: "PT65M"
 servings: 8
-category: "แกง-น้ำพริก"
+category: "แกง/ต้ม"
 publishDate: 2026-04-25
 ingredients:
   - name: "ปลานิล (เนื้อปลาสำหรับโขลก)"

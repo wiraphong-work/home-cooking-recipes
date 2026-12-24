@@ -6,7 +6,7 @@ prepTime: "PT30M"
 cookTime: "PT15M"
 totalTime: "PT45M"
 servings: 4
-category: "เมนูหมู"
+category: "ทอด/ย่าง"
 publishDate: 2026-04-25
 ingredients:
   - name: "เนื้อหมูสันคอหั่นเส้น"

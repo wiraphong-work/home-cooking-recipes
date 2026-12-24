@@ -6,7 +6,7 @@ prepTime: "PT15M"
 cookTime: "PT120M"
 totalTime: "PT135M"
 servings: 4
-category: "ต้ม-ซุป"
+category: "แกง/ต้ม"
 publishDate: 2026-04-25
 ingredients:
   - name: "ตีนไก่"

@@ -6,7 +6,7 @@ prepTime: "PT10M"
 cookTime: "PT25M"
 totalTime: "PT35M"
 servings: 3
-category: "แกง-น้ำพริก"
+category: "แกง/ต้ม"
 publishDate: 2026-04-25
 ingredients:
   - name: "เนื้อไก่ (สะโพกหรือน่อง)"

@@ -6,7 +6,7 @@ prepTime: "PT20M"
 cookTime: "PT60M"
 totalTime: "PT80M"
 servings: 6
-category: "แกง-น้ำพริก"
+category: "แกง/ต้ม"
 publishDate: 2026-04-25
 ingredients:
   - name: "เนื้อวัวสันคอหั่นชิ้น"

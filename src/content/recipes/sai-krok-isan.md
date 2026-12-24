@@ -6,7 +6,7 @@ prepTime: "PT45M"
 cookTime: "PT25M"
 totalTime: "PT70M"
 servings: 6
-category: "อาหารท้องถิ่น"
+category: "ทอด/ย่าง"
 meal: ["กลางวัน", "เย็น", "ของว่าง"]
 publishDate: 2026-05-11
 ingredients:

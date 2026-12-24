@@ -6,7 +6,7 @@ prepTime: "PT20M"
 cookTime: "PT15M"
 totalTime: "PT35M"
 servings: 3
-category: "ซีฟู้ด"
+category: "อาหารทะเล"
 publishDate: 2026-04-25
 ingredients:
   - name: "ปูม้าสด"

@@ -6,7 +6,7 @@ prepTime: "PT45M"
 cookTime: "PT120M"
 totalTime: "PT165M"
 servings: 6
-category: "เมนูเส้น"
+category: "ก๋วยเตี๋ยว/เส้น"
 publishDate: 2026-04-25
 ingredients:
   - name: "น้ำเปล่า (น้ำซุป)"

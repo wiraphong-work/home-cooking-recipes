@@ -6,7 +6,7 @@ prepTime: "PT20M"
 cookTime: "PT25M"
 totalTime: "PT45M"
 servings: 5
-category: "เมนูกุ้ง"
+category: "อาหารทะเล"
 publishDate: 2026-04-25
 ingredients:
   - name: "กุ้งก้ามกราม"

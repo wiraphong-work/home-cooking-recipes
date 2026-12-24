@@ -6,7 +6,7 @@ prepTime: "PT20M"
 cookTime: "PT15M"
 totalTime: "PT35M"
 servings: 4
-category: "เมนูยำ"
+category: "ยำ/ลาบ"
 publishDate: 2026-04-25
 ingredients:
   - name: "น้ำตาลมะพร้าวอย่างดี"

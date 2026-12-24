@@ -6,7 +6,7 @@ prepTime: "PT15M"
 cookTime: "PT25M"
 totalTime: "PT40M"
 servings: 3
-category: "ต้ม/แกง"
+category: "แกง/ต้ม"
 publishDate: 2026-04-24
 ingredients:
   - name: "กุ้งแม่น้ำ/กุ้งขาวตัวใหญ่"

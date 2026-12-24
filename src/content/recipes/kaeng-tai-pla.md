@@ -6,7 +6,7 @@ prepTime: "PT20M"
 cookTime: "PT30M"
 totalTime: "PT50M"
 servings: 4
-category: "แกง"
+category: "แกง/ต้ม"
 meal: ["กลางวัน", "เย็น"]
 publishDate: 2026-05-18
 ingredients:

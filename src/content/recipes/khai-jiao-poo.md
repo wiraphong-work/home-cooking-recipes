@@ -6,7 +6,7 @@ prepTime: "PT10M"
 cookTime: "PT10M"
 totalTime: "PT20M"
 servings: 2
-category: "ซีฟู้ด"
+category: "อาหารจานเดียว"
 publishDate: 2026-04-25
 ingredients:
   - name: "เนื้อปูแกะ (ปูก้อน)"

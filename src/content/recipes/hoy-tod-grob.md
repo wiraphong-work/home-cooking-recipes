@@ -6,7 +6,7 @@ prepTime: "PT15M"
 cookTime: "PT15M"
 totalTime: "PT30M"
 servings: 2
-category: "ของว่าง"
+category: "อาหารทะเล"
 meal: ["ของว่าง", "เย็น"]
 publishDate: 2026-04-29
 ingredients:

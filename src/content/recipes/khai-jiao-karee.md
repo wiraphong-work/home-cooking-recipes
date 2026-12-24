@@ -6,7 +6,7 @@ prepTime: "PT10M"
 cookTime: "PT15M"
 totalTime: "PT25M"
 servings: 3
-category: "เมนูไข่"
+category: "ผัด"
 publishDate: 2026-04-25
 ingredients:
   - name: "ไข่ไก่"

@@ -6,7 +6,7 @@ prepTime: "PT30M"
 cookTime: "PT120M"
 totalTime: "PT150M"
 servings: 6
-category: "แกง-น้ำพริก"
+category: "แกง/ต้ม"
 publishDate: 2026-04-25
 ingredients:
   - name: "เนื้อวัวสันคอ"

@@ -6,7 +6,7 @@ prepTime: "PT10M"
 cookTime: "PT45M"
 totalTime: "PT55M"
 servings: 3
-category: "อาหารท้องถิ่น"
+category: "แกง/ต้ม"
 meal: ["กลางวัน", "เย็น"]
 publishDate: 2026-05-10
 ingredients:

@@ -6,7 +6,7 @@ prepTime: "PT15M"
 cookTime: "PT90M"
 totalTime: "PT1H45M"
 servings: 6
-category: "กับข้าว"
+category: "แกง/ต้ม"
 meal: ["เช้า", "กลางวัน", "เย็น"]
 publishDate: 2026-05-23
 ingredients:

@@ -6,7 +6,7 @@ prepTime: "PT20M"
 cookTime: "PT25M"
 totalTime: "PT45M"
 servings: 2
-category: "ของว่าง"
+category: "ยำ/ลาบ"
 meal: ["กลางวัน", "เย็น", "ของว่าง"]
 publishDate: 2026-05-11
 ingredients:

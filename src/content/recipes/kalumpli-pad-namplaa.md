@@ -6,7 +6,7 @@ prepTime: "PT5M"
 cookTime: "PT10M"
 totalTime: "PT15M"
 servings: 2
-category: "เมนูผัด"
+category: "ผัด"
 publishDate: 2026-04-25
 ingredients:
   - name: "กะหล่ำปลี"

@@ -6,7 +6,7 @@ prepTime: "PT30M"
 cookTime: "PT15M"
 totalTime: "PT45M"
 servings: 4
-category: "หม้อไฟ"
+category: "แกง/ต้ม"
 publishDate: 2026-04-25
 ingredients:
   - name: "โชยุ (ซอสถั่วเหลืองญี่ปุ่น)"

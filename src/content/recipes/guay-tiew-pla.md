@@ -6,7 +6,7 @@ prepTime: "PT30M"
 cookTime: "PT180M"
 totalTime: "PT210M"
 servings: 10
-category: "ก๋วยเตี๋ยว"
+category: "ก๋วยเตี๋ยว/เส้น"
 publishDate: 2026-04-25
 ingredients:
   - name: "น้ำเปล่า"

@@ -6,7 +6,7 @@ prepTime: "PT15M"
 cookTime: "PT15M"
 totalTime: "PT30M"
 servings: 3
-category: "ซีฟู้ด"
+category: "อาหารทะเล"
 publishDate: 2026-04-25
 ingredients:
   - name: "ปลาหมึกลวกสุก"

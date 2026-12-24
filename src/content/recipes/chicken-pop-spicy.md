@@ -6,7 +6,7 @@ prepTime: "PT15M"
 cookTime: "PT10M"
 totalTime: "PT25M"
 servings: 3
-category: "เมนูไก่"
+category: "ทอด/ย่าง"
 publishDate: 2026-04-25
 ingredients:
   - name: "อกไก่หรือสะโพกไก่ (หั่นเต๋า)"

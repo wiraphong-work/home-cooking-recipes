@@ -6,7 +6,7 @@ prepTime: "PT20M"
 cookTime: "PT150M"
 totalTime: "PT170M"
 servings: 8
-category: "เมนูหมู"
+category: "แกง/ต้ม"
 publishDate: 2026-04-25
 ingredients:
   - name: "ขาหมู"

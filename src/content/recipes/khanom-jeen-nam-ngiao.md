@@ -6,7 +6,7 @@ prepTime: "PT25M"
 cookTime: "PT90M"
 totalTime: "PT115M"
 servings: 4
-category: "อาหารท้องถิ่น"
+category: "ก๋วยเตี๋ยว/เส้น"
 meal: ["กลางวัน", "เย็น"]
 publishDate: 2026-05-05
 ingredients:

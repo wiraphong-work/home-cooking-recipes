@@ -6,7 +6,7 @@ prepTime: "PT20M"
 cookTime: "PT15M"
 totalTime: "PT35M"
 servings: 3
-category: "สเต๊ก"
+category: "ทอด/ย่าง"
 publishDate: 2026-04-25
 ingredients:
   - name: "เนื้อปลาดอลลี่"

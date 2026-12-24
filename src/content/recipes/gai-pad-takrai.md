@@ -6,7 +6,7 @@ prepTime: "PT10M"
 cookTime: "PT15M"
 totalTime: "PT25M"
 servings: 3
-category: "เมนูไก่"
+category: "ผัด"
 publishDate: 2026-04-25
 ingredients:
   - name: "สะโพกไก่ (เลาะกระดูก หั่นชิ้น)"

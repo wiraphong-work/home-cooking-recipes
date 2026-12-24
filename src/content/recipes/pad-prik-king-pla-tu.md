@@ -6,7 +6,7 @@ prepTime: "PT10M"
 cookTime: "PT15M"
 totalTime: "PT25M"
 servings: 3
-category: "กับข้าว"
+category: "ผัด"
 meal: ["กลางวัน", "เย็น"]
 publishDate: 2026-05-24
 ingredients:

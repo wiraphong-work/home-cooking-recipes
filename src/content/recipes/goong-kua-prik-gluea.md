@@ -6,7 +6,7 @@ prepTime: "PT10M"
 cookTime: "PT10M"
 totalTime: "PT20M"
 servings: 3
-category: "เมนูกุ้ง"
+category: "อาหารทะเล"
 publishDate: 2026-04-25
 ingredients:
   - name: "กุ้งสด (ขนาดกลาง)"

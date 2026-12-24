@@ -6,7 +6,7 @@ prepTime: "PT20M"
 cookTime: "PT40M"
 totalTime: "PT60M"
 servings: 2
-category: "อาหารจานเดียว"
+category: "ก๋วยเตี๋ยว/เส้น"
 meal: ["กลางวัน", "เย็น"]
 publishDate: 2026-04-28
 ingredients:

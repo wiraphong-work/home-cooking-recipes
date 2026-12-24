@@ -6,7 +6,7 @@ prepTime: "PT2H"
 cookTime: "PT15M"
 totalTime: "PT2H15M"
 servings: 4
-category: "ของว่าง"
+category: "ทอด/ย่าง"
 meal: ["ของว่าง"]
 publishDate: 2026-04-26
 ingredients:

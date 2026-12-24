@@ -6,7 +6,7 @@ prepTime: "PT30M"
 cookTime: "PT15M"
 totalTime: "PT45M"
 servings: 4
-category: "ของว่าง"
+category: "ทอด/ย่าง"
 meal: ["กลางวัน", "เย็น", "ของว่าง"]
 publishDate: 2026-05-18
 ingredients:

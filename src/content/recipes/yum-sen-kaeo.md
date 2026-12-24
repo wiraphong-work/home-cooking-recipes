@@ -6,7 +6,7 @@ prepTime: "PT15M"
 cookTime: "PT10M"
 totalTime: "PT25M"
 servings: 4
-category: "เมนูยำ"
+category: "ยำ/ลาบ"
 publishDate: 2026-04-25
 ingredients:
   - name: "เส้นแก้ว (วุ้นเส้น)"

@@ -6,7 +6,7 @@ prepTime: "PT15M"
 cookTime: "PT15M"
 totalTime: "PT30M"
 servings: 3
-category: "ของว่าง"
+category: "น้ำพริก"
 meal: ["กลางวัน", "เย็น"]
 publishDate: 2026-04-27
 ingredients:

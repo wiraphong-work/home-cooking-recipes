@@ -6,7 +6,7 @@ prepTime: "PT30M"
 cookTime: "PT25M"
 totalTime: "PT55M"
 servings: 4
-category: "ของว่าง"
+category: "ก๋วยเตี๋ยว/เส้น"
 meal: ["ของว่าง"]
 publishDate: 2026-05-05
 ingredients:
