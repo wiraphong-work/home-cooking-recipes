@@ -18,5 +18,125 @@
   "kaeng-kheaw-wan-gai": {
     "seconds": 76,
     "date": "2026-12-25T11:00:00+07:00"
+  },
+  "bai-liang-pad-khai": {
+    "seconds": 65,
+    "date": "2026-12-25T13:00:00+07:00"
+  },
+  "gai-pad-king": {
+    "seconds": 97,
+    "date": "2026-12-25T13:00:00+07:00"
+  },
+  "gai-pad-met-mamuang-himmaphan": {
+    "seconds": 86,
+    "date": "2026-12-25T13:00:00+07:00"
+  },
+  "gai-pad-takrai": {
+    "seconds": 80,
+    "date": "2026-12-25T13:00:00+07:00"
+  },
+  "kalumpli-pad-namplaa": {
+    "seconds": 66,
+    "date": "2026-12-25T13:00:00+07:00"
+  },
+  "khai-jiao-karee": {
+    "seconds": 83,
+    "date": "2026-12-25T13:00:00+07:00"
+  },
+  "kua-kling-moo": {
+    "seconds": 80,
+    "date": "2026-12-25T13:00:00+07:00"
+  },
+  "pad-cha-talay": {
+    "seconds": 63,
+    "date": "2026-12-25T13:00:00+07:00"
+  },
+  "pad-dok-kajorn-namman-hoi": {
+    "seconds": 76,
+    "date": "2026-12-25T13:00:00+07:00"
+  },
+  "pad-fak-thong-khai-sai": {
+    "seconds": 97,
+    "date": "2026-12-25T13:00:00+07:00"
+  },
+  "pad-makua-yao-moo-sap": {
+    "seconds": 91,
+    "date": "2026-12-25T13:00:00+07:00"
+  },
+  "pad-mara-khai": {
+    "seconds": 101,
+    "date": "2026-12-25T13:00:00+07:00"
+  },
+  "pad-namman-hoi-gai": {
+    "seconds": 60,
+    "date": "2026-12-25T13:00:00+07:00"
+  },
+  "pad-nor-mai-moo-sap": {
+    "seconds": 90,
+    "date": "2026-12-25T13:00:00+07:00"
+  },
+  "pad-pak-bung-fai-daeng": {
+    "seconds": 65,
+    "date": "2026-12-25T13:00:00+07:00"
+  },
+  "pad-ped-moo-pa": {
+    "seconds": 90,
+    "date": "2026-12-25T13:00:00+07:00"
+  },
+  "pad-priao-wan-moo": {
+    "seconds": 82,
+    "date": "2026-12-25T13:00:00+07:00"
+  },
+  "pad-priao-wan-pla": {
+    "seconds": 83,
+    "date": "2026-12-25T13:00:00+07:00"
+  },
+  "pad-prik-gaeng-moo-grob": {
+    "seconds": 63,
+    "date": "2026-12-25T13:00:00+07:00"
+  },
+  "pad-prik-gaeng-pla-duk": {
+    "seconds": 63,
+    "date": "2026-12-25T13:00:00+07:00"
+  },
+  "pad-prik-king-pla-tu": {
+    "seconds": 90,
+    "date": "2026-12-25T13:00:00+07:00"
+  },
+  "pad-prik-pao-moo-grob": {
+    "seconds": 65,
+    "date": "2026-12-25T13:00:00+07:00"
+  },
+  "pad-prik-paw-hed-ruam": {
+    "seconds": 92,
+    "date": "2026-12-25T13:00:00+07:00"
+  },
+  "pad-sataw-goong": {
+    "seconds": 77,
+    "date": "2026-12-25T13:00:00+07:00"
+  },
+  "pad-tua-fak-yao-moo-sap": {
+    "seconds": 69,
+    "date": "2026-12-25T13:00:00+07:00"
+  },
+  "pad-tua-ngok-kuichai": {
+    "seconds": 78,
+    "date": "2026-12-25T13:00:00+07:00"
+  },
+  "pad-woon-sen-moo-sap": {
+    "seconds": 81,
+    "date": "2026-12-25T13:00:00+07:00"
+  },
+  "pla-duk-pad-ped": {
+    "seconds": 86,
+    "date": "2026-12-25T13:00:00+07:00"
+  },
+  "tab-moo-pad-nammanhoy": {
+    "seconds": 92,
+    "date": "2026-12-25T13:00:00+07:00"
+  },
+  "tua-kaek-prik-gluea": {
+    "seconds": 82,
+    "date": "2026-12-25T13:00:00+07:00"
   }
 }
