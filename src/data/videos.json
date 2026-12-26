@@ -138,5 +138,117 @@
   "tua-kaek-prik-gluea": {
     "seconds": 82,
     "date": "2026-12-25T13:00:00+07:00"
+  },
+  "budae-jjigae": {
+    "seconds": 83,
+    "date": "2026-12-26T22:14:56+07:00"
+  },
+  "chu-chee-goong": {
+    "seconds": 96,
+    "date": "2026-12-26T22:14:56+07:00"
+  },
+  "kaeng-ho-moo-sam-chan": {
+    "seconds": 81,
+    "date": "2026-12-26T22:14:56+07:00"
+  },
+  "kaeng-jeud-khainam": {
+    "seconds": 63,
+    "date": "2026-12-26T22:14:56+07:00"
+  },
+  "kaeng-karee-japan": {
+    "seconds": 84,
+    "date": "2026-12-26T22:14:56+07:00"
+  },
+  "kaeng-kari-gai-thai": {
+    "seconds": 80,
+    "date": "2026-12-26T22:14:56+07:00"
+  },
+  "kaeng-khua-hoi-khom-cha-ploo": {
+    "seconds": 67,
+    "date": "2026-12-26T22:14:56+07:00"
+  },
+  "kaeng-liang": {
+    "seconds": 62,
+    "date": "2026-12-26T22:14:56+07:00"
+  },
+  "kaeng-lueang-pla-tai": {
+    "seconds": 78,
+    "date": "2026-12-26T22:14:56+07:00"
+  },
+  "kaeng-pa-gai": {
+    "seconds": 75,
+    "date": "2026-12-26T22:14:56+07:00"
+  },
+  "kaeng-pa-goong": {
+    "seconds": 69,
+    "date": "2026-12-26T22:14:56+07:00"
+  },
+  "kaeng-pa-nuea": {
+    "seconds": 80,
+    "date": "2026-12-26T22:14:56+07:00"
+  },
+  "kaeng-som": {
+    "seconds": 82,
+    "date": "2026-12-26T22:14:56+07:00"
+  },
+  "kaeng-tai-pla": {
+    "seconds": 74,
+    "date": "2026-12-26T22:14:56+07:00"
+  },
+  "kaeng-tay-po-moo": {
+    "seconds": 72,
+    "date": "2026-12-26T22:14:56+07:00"
+  },
+  "kha-moo-palo-boran": {
+    "seconds": 80,
+    "date": "2026-12-26T22:14:56+07:00"
+  },
+  "khai-palo": {
+    "seconds": 78,
+    "date": "2026-12-26T22:14:56+07:00"
+  },
+  "krapor-pla-nam-daeng": {
+    "seconds": 88,
+    "date": "2026-12-26T22:14:56+07:00"
+  },
+  "massaman-nuea": {
+    "seconds": 81,
+    "date": "2026-12-26T22:14:56+07:00"
+  },
+  "namprik-kapi-pla-tu": {
+    "seconds": 64,
+    "date": "2026-12-26T22:14:56+07:00"
+  },
+  "namprik-makham-moo": {
+    "seconds": 73,
+    "date": "2026-12-26T22:14:56+07:00"
+  },
+  "namprik-num-lanna": {
+    "seconds": 73,
+    "date": "2026-12-26T22:14:56+07:00"
+  },
+  "namprik-ong-lanna": {
+    "seconds": 79,
+    "date": "2026-12-26T22:14:56+07:00"
+  },
+  "panaeng-gai": {
+    "seconds": 72,
+    "date": "2026-12-26T22:14:56+07:00"
+  },
+  "pla-tu-tom-kem": {
+    "seconds": 85,
+    "date": "2026-12-26T22:14:56+07:00"
+  },
+  "soup-kimchi-tofu": {
+    "seconds": 62,
+    "date": "2026-12-26T22:14:56+07:00"
+  },
+  "sukiyaki-shabu-namdam": {
+    "seconds": 75,
+    "date": "2026-12-26T22:14:56+07:00"
+  },
+  "tom-kha-gai": {
+    "seconds": 64,
+    "date": "2026-12-26T22:14:56+07:00"
   }
 }
